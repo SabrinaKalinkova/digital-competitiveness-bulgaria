@@ -1,26 +1,14 @@
 <!DOCTYPE html>
+
 <html lang="bg">
-
 <head>
-
-  <meta charset="UTF-8">
-
-  <meta
-    name="viewport"
-    content="width=device-width, initial-scale=1.0"
-  >
-
-  <title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>
     Организационен анализ | Дигитална конкурентоспособност на България
   </title>
-
-  <meta
-    name="description"
-    content="Организационен анализ на дигиталната конкурентоспособност в образованието, здравеопазването и бизнеса по научноизследователски проект № 6/2024."
-  >
-
-
-  <style>
+<meta content="Организационен анализ на дигиталната конкурентоспособност в образованието, здравеопазването и бизнеса по научноизследователски проект № 6/2024." name="description"/>
+<style>
 
     :root {
 
@@ -2525,651 +2513,250 @@
 
     }
 
-  </style>
-
+  
+:root{--max-width:1320px;--navy:#192e49;--navy-dark:#132039;--blue:#3455a3;--cyan:#327e98;--turquoise:#6ec7bd;--muted:#536879;--background:#f4f7fa}
+.page-hero{background:linear-gradient(116deg,#132039,#1d3552 60%,#30516c)}.page-hero-inner{min-height:0;padding:36px 0;gap:40px;grid-template-columns:1.15fr .85fr}.page-hero h1{font-size:clamp(34px,4vw,53px);margin-bottom:12px;letter-spacing:-1.3px}.hero-description{font-size:16px;line-height:1.55}.hero-eyebrow{margin-bottom:10px}.hero-card{padding:16px;border-radius:15px}.hero-card-label{font-size:11px;margin-bottom:8px}.hero-stat{min-height:0;padding:10px 12px}.hero-stat strong{font-size:25px}.hero-stat span{font-size:12px}.jump-links,.next-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.jump-links a{border:1px solid #718a9f;border-radius:7px;padding:7px 10px;color:#eaf5f8;font-size:13px;font-weight:700}.jump-links a:hover{background:#36536c}.next-links a,.note a{color:var(--blue);font-size:14px;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.standard-section{padding:34px 0;scroll-margin-top:94px}.section-title{font-size:clamp(24px,2.7vw,34px);max-width:none;letter-spacing:-.7px}.section-label{font-size:11px;margin-bottom:5px}.section-description{margin-top:7px;font-size:14px;max-width:1100px;line-height:1.55}.sub-title{font-size:23px;margin-top:24px;scroll-margin-top:100px}.sub-description{font-size:14px;margin-top:7px;line-height:1.55}.tabs{margin-top:20px;gap:5px}.tab-button{font-size:14px;min-height:40px}.tab-panel{margin-top:18px}.summary-grid,.profile-grid,.sample-grid,.result-grid,.correlation-grid,.synthesis-grid,.perspective-grid{gap:12px;margin-top:14px}.summary-card,.profile-card,.sample-card,.result-card,.correlation-card,.synthesis-card,.perspective-card{min-height:0;padding:16px;min-width:0}.summary-card span,.sample-card span,.profile-code,.result-card .code,.correlation-card span,.synthesis-card span,.perspective-card span{font-size:11px;color:var(--muted);min-height:0}.summary-card strong,.result-card .number,.correlation-card strong{margin-top:7px;font-size:26px}.summary-card p,.sample-card p,.profile-card p,.result-card p,.correlation-card p,.synthesis-card p,.perspective-card p{font-size:14px;line-height:1.55}.profile-card h3,.result-card h3,.correlation-card h3,.synthesis-card h3,.perspective-card h3{margin-top:7px;font-size:17px;line-height:1.35}.profile-code{margin-bottom:7px}.status{font-size:11px;margin-top:8px}.education-intro .summary-card{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}.education-intro .summary-card p{flex:1;min-width:180px;margin:0}.education-intro .summary-card strong{margin:0}.note{margin-top:14px;padding:15px;gap:12px;grid-template-columns:36px 1fr}.note-icon{width:34px;height:34px}.note strong{font-size:15px}.note p{font-size:13px}.corr-track{margin-top:10px}.table-wrap{margin-top:12px}th,td{font-size:13px;padding:10px}th{font-size:11px}.table-wrap table{min-width:620px}.business-intro{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap;color:var(--muted);font-size:14px}.business-intro strong{font-size:29px;color:var(--navy)}.business-intro p{font-size:12px;flex:1;min-width:220px}.coeff-panel{margin-top:14px;padding:20px;background:white;border:1px solid var(--border);border-radius:14px}.coeff-head{display:flex;align-items:flex-start;justify-content:space-between;gap:15px}.coeff-head h3{font-size:19px;color:var(--navy)}.coeff-head p,.chart-note{font-size:13px;color:var(--muted)}.model-stat{text-align:right;flex-shrink:0}.model-stat strong{font-size:27px;color:var(--navy);display:block;line-height:1.2}.model-stat span{font-size:12px;color:var(--muted)}.coef-chart{margin:17px 0 8px;display:grid;gap:13px}.coef-row{display:grid;grid-template-columns:minmax(155px,1fr) minmax(140px,2fr) 68px;gap:13px;align-items:center;font-size:14px}.coef-label{font-weight:700}.coef-label small{display:block;color:var(--muted);font-size:12px;font-weight:400}.coef-track{position:relative;background:#edf2f5;height:23px;border-radius:5px}.coef-zero{position:absolute;left:50%;height:100%;border-left:1px solid #536879;z-index:1}.coef-bar{position:absolute;height:100%;border-radius:4px;background:#217f77}.coef-bar.neg{background:#a15151}.coef-row strong{font-variant-numeric:tabular-nums;text-align:right}.axis div{display:flex;justify-content:space-between;font-size:11px;color:var(--muted)}.fold{background:white;border:1px solid var(--border);border-radius:12px;margin-top:13px}.fold summary{cursor:pointer;font-size:15px;font-weight:700;color:var(--blue);padding:14px 18px}.fold-body{padding:0 16px 16px}.fold-body .sub-title{font-size:19px}.shell{margin-top:15px;border-radius:15px}.toolbar{padding:15px 19px}.control label{font-size:12px;color:var(--muted)}.control select{font-size:14px;min-width:0}.control{min-width:0}.shell-main{padding:18px}.benchmark-banner{margin-bottom:12px;padding:14px}.benchmark-banner strong{font-size:17px}.benchmark-banner p{font-size:13px}.benchmark-kpis{gap:9px;grid-template-columns:repeat(5,minmax(0,1fr))}.benchmark-kpi{padding:12px;min-width:0}.benchmark-kpi span{font-size:11px;color:var(--muted);min-height:0}.benchmark-kpi strong{font-size:clamp(16px,1.7vw,24px);overflow-wrap:anywhere}.benchmark-kpi small,.bar-label,.bar-value,.source-link{font-size:13px}.bars{margin-top:18px;gap:9px}.bar-row{padding:6px;border:1px solid transparent;border-radius:5px}.bar-row.selected-size{background:#eaf4f6;border-color:#a9cdd5}.track{height:13px}.bar-scale{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);margin:7px 102px 0 157px}.load-error{font-size:14px}.footer-project p,.footer-links a{font-size:12px}footer{padding:30px 0 20px}.mobile-menu{max-height:calc(100dvh - 70px);overflow-y:auto}a:focus-visible,button:focus-visible,summary:focus-visible,select:focus-visible{outline:2px solid #327e98;outline-offset:3px}
+@media(max-width:1100px){.benchmark-kpis{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:950px){.page-hero-inner{grid-template-columns:1fr;gap:14px;padding:28px 0}.hero-stats{grid-template-columns:repeat(4,minmax(0,1fr))}.profile-grid,.summary-grid,.sample-grid,.result-grid,.correlation-grid,.synthesis-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.standard-section{padding:25px 0;scroll-margin-top:80px}.brand{min-width:0;flex-shrink:1;gap:8px}.brand-text strong{font-size:12px;overflow-wrap:anywhere}.logo-mark,.mobile-toggle{flex-shrink:0}.navbar{gap:12px;min-height:70px}.page-hero h1{font-size:34px}.hero-stats,.benchmark-kpis,.sample-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.result-grid,.correlation-grid,.profile-grid,.synthesis-grid,.perspective-grid{grid-template-columns:1fr}.tabs{flex-direction:row;flex-wrap:wrap;width:100%}.tab-button{width:auto;flex:1;min-width:90px;padding:0 10px;font-size:13px}.coeff-head{flex-wrap:wrap}.model-stat{text-align:left}.coef-row{grid-template-columns:minmax(0,1fr) 64px;gap:5px}.coef-label{grid-column:1/-1}.coef-row.axis>span:first-child{display:none}.coef-row.axis>div{grid-column:1}.shell-main,.toolbar{padding:12px}.note{grid-template-columns:1fr}.bar-row{grid-template-columns:95px minmax(0,1fr)}.bar-scale{margin:5px 0 0 107px}.footer-grid{gap:20px}.fold-body{padding:0 10px 10px}.coeff-panel{padding:13px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
-
-
 <body>
-
-
 <!-- =========================================================
      HEADER
 ========================================================= -->
-
-
 <header>
-
-  <div class="container navbar">
-
-
-    <a
-      href="index.html"
-      class="brand"
-      aria-label="Начална страница"
-    >
-
-      <div
-        class="logo-mark"
-        aria-hidden="true"
-      >
-
-        <span></span>
-        <span></span>
-        <span></span>
-        <span></span>
-
-      </div>
-
-
-      <div class="brand-text">
-
-        <strong>
-          Дигитална<br>
+<div class="container navbar">
+<a aria-label="Начална страница" class="brand" href="index.html">
+<div aria-hidden="true" class="logo-mark">
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+</div>
+<div class="brand-text">
+<strong>
+          Дигитална<br/>
           конкурентоспособност
         </strong>
-
-        <small>
+<small>
           на социално-икономическата система на България
         </small>
-
-      </div>
-
-    </a>
-
-
-    <nav
-      class="desktop-nav"
-      aria-label="Основна навигация"
-    >
-
-      <a href="index.html">
+</div>
+</a>
+<nav aria-label="Основна навигация" class="desktop-nav">
+<a href="index.html">
         Начало
       </a>
-
-      <a href="about.html">
+<a href="about.html">
         За проекта
       </a>
-
-      <a href="methodology.html">
+<a href="methodology.html">
         Методология
       </a>
-
-
-      <div class="nav-dropdown active">
-
-        <button
-          type="button"
-          aria-haspopup="true"
-        >
+<div class="nav-dropdown active">
+<button aria-haspopup="true" type="button">
 
           Данни и анализи
 
           <span class="dropdown-arrow">
             ▼
           </span>
-
-        </button>
-
-
-        <div class="dropdown-menu">
-
-          <a href="data-indices.html">
+</button>
+<div class="dropdown-menu">
+<a href="data-indices.html">
             Данни и измерители
           </a>
-
-          <a href="national.html">
+<a href="national.html">
             Национален анализ
           </a>
-
-          <a href="regions.html">
+<a href="regions.html">
             Регионален анализ
           </a>
-
-          <a href="sectors.html">
+<a href="sectors.html">
             Секторен анализ
           </a>
-
-          <a
-            href="organizations.html"
-            class="active"
-          >
+<a class="active" href="organizations.html">
             Организационен анализ
           </a>
-
-          <a href="benchmark.html">
+<a href="benchmark.html">
             European Benchmark
           </a>
-
-        </div>
-
-      </div>
-
-
-      <a href="results.html">
+</div>
+</div>
+<a href="results.html">
         Резултати
       </a>
-
-      <a href="publications.html">
+<a href="publications.html">
         Публикации
       </a>
-
-      <a href="team.html">
+<a href="team.html">
         Екип
       </a>
-
-    </nav>
-
-
-    <div class="language">
+</nav>
+<div class="language">
       BG | EN
     </div>
-
-
-    <button
-      class="mobile-toggle"
-      id="mobileToggle"
-      type="button"
-      aria-label="Отвори меню"
-      aria-expanded="false"
-    >
+<button aria-expanded="false" aria-label="Отвори меню" class="mobile-toggle" id="mobileToggle" type="button">
       ☰
     </button>
-
-  </div>
-
-
-  <div
-    class="mobile-menu"
-    id="mobileMenu"
-  >
-
-    <a href="index.html">
+</div>
+<div class="mobile-menu" id="mobileMenu">
+<a href="index.html">
       Начало
     </a>
-
-    <a href="about.html">
+<a href="about.html">
       За проекта
     </a>
-
-    <a href="methodology.html">
+<a href="methodology.html">
       Методология
     </a>
-
-
-    <div class="mobile-group-label">
+<div class="mobile-group-label">
       Данни и анализи
     </div>
-
-
-    <a
-      class="mobile-sub"
-      href="data-indices.html"
-    >
+<a class="mobile-sub" href="data-indices.html">
       Данни и измерители
     </a>
-
-    <a
-      class="mobile-sub"
-      href="national.html"
-    >
+<a class="mobile-sub" href="national.html">
       Национален анализ
     </a>
-
-    <a
-      class="mobile-sub"
-      href="regions.html"
-    >
+<a class="mobile-sub" href="regions.html">
       Регионален анализ
     </a>
-
-    <a
-      class="mobile-sub"
-      href="sectors.html"
-    >
+<a class="mobile-sub" href="sectors.html">
       Секторен анализ
     </a>
-
-    <a
-      class="mobile-sub active"
-      href="organizations.html"
-    >
+<a class="mobile-sub active" href="organizations.html">
       Организационен анализ
     </a>
-
-    <a
-      class="mobile-sub"
-      href="benchmark.html"
-    >
+<a class="mobile-sub" href="benchmark.html">
       European Benchmark
     </a>
-
-
-    <a href="results.html">
+<a href="results.html">
       Резултати
     </a>
-
-    <a href="publications.html">
+<a href="publications.html">
       Публикации
     </a>
-
-    <a href="team.html">
+<a href="team.html">
       Екип
     </a>
-
-  </div>
-
+</div>
 </header>
-
-
 <main>
-
-
 <!-- =========================================================
      HERO
 ========================================================= -->
-
-
 <section class="page-hero">
-
-  <div class="container page-hero-inner">
-
-
-    <div>
-
-      <div class="hero-eyebrow">
+<div class="container page-hero-inner">
+<div>
+<div class="hero-eyebrow">
         Аналитично равнище 04
       </div>
-
-
-      <h1>
+<h1>
         Организационен анализ
       </h1>
-
-
-      <p class="hero-description">
-        Организационният разрез
-        изследва как дигиталните ресурси,
-        човешките способности,
-        технологичната интеграция
-        и управленските практики
-        се трансформират
-        в организационни резултати.
-        Анализът използва
-        първични данни от проекта
-        и официални статистически ориентири,
-        когато те са методологично съпоставими.
-      </p>
-
-    </div>
-
-
-    <aside class="hero-card">
-
-      <div class="hero-card-label">
+<p class="hero-description">Как технологичните ресурси, човешките способности и стратегическата интеграция се свързват с организационните резултати в образованието, здравеопазването и бизнеса.</p><div class="jump-links"><a data-open-panel="businessPanel" href="#empirical">Бизнес резултати</a><a data-open-panel="healthPanel" href="#empirical">Здравеопазване</a><a data-open-panel="educationPanel" href="#empirical">Образование</a><a data-open-panel="businessPanel" href="#nsi">НСИ benchmark</a></div>
+</div>
+<aside class="hero-card">
+<div class="hero-card-label">
         Емпиричен обхват
       </div>
-
-
-      <div class="hero-stats">
-
-
-        <div class="hero-stat">
-
-          <strong>
+<div class="hero-stats">
+<div class="hero-stat">
+<strong>
             4 206
           </strong>
-
-          <span>
+<span>
             наблюдения
             в образованието
           </span>
-
-        </div>
-
-
-        <div class="hero-stat">
-
-          <strong>
+</div>
+<div class="hero-stat">
+<strong>
             286
           </strong>
-
-          <span>
+<span>
             респонденти
             в здравеопазването
           </span>
-
-        </div>
-
-
-        <div class="hero-stat">
-
-          <strong>
+</div>
+<div class="hero-stat">
+<strong>
             633
           </strong>
-
-          <span>
+<span>
             валидни наблюдения
             в бизнес изследването
           </span>
-
-        </div>
-
-
-        <div class="hero-stat">
-
-          <strong>
+</div>
+<div class="hero-stat">
+<strong>
             10
           </strong>
-
-          <span>
+<span>
             официални NSI
             business benchmark показателя
           </span>
-
-        </div>
-
-
-      </div>
-
-    </aside>
-
-  </div>
-
+</div>
+</div>
+</aside>
+</div>
 </section>
-
-
 <!-- =========================================================
      ORGANIZATIONAL LOGIC
 ========================================================= -->
 
-
-<section class="standard-section">
-
-  <div class="container">
-
-
-    <div class="section-label">
-      Организационна логика
-    </div>
-
-
-    <h2 class="section-title">
-      От наличните ресурси
-      към организационния резултат
-    </h2>
-
-
-    <p class="section-description">
-      Наличието на технологии
-      е начална предпоставка.
-      Организационната дигитална конкурентоспособност
-      зависи и от способностите
-      за използването им,
-      интеграцията им в процесите
-      и резултатите,
-      които организацията
-      успява да постигне.
-    </p>
-
-
-    <div class="logic-flow">
-
-
-      <article class="logic-step">
-
-        <div class="logic-code">
-          01
-        </div>
-
-        <h3>
-          Дигитални ресурси
-        </h3>
-
-        <p>
-          Инфраструктура,
-          устройства,
-          информационни системи,
-          интернет
-          и достъп до технологии.
-        </p>
-
-      </article>
-
-
-      <article class="logic-step">
-
-        <div class="logic-code">
-          02
-        </div>
-
-        <h3>
-          Дигитални способности
-        </h3>
-
-        <p>
-          Умения,
-          обучение,
-          управленски капацитет
-          и организационна способност
-          за адаптация.
-        </p>
-
-      </article>
-
-
-      <article class="logic-step">
-
-        <div class="logic-code">
-          03
-        </div>
-
-        <h3>
-          Ефективно използване
-        </h3>
-
-        <p>
-          Интеграция
-          на технологиите
-          в основните процеси,
-          управлението
-          и вземането на решения.
-        </p>
-
-      </article>
-
-
-      <article class="logic-step">
-
-        <div class="logic-code">
-          04
-        </div>
-
-        <h3>
-          Организационни резултати
-        </h3>
-
-        <p>
-          Иновации,
-          ефективност,
-          удовлетвореност,
-          качество
-          и пазарна адаптивност.
-        </p>
-
-      </article>
-
-
-    </div>
-
-  </div>
-
-</section>
-
-
 <!-- =========================================================
      EMPIRICAL ANALYSIS
 ========================================================= -->
-
-
-<section class="standard-section section-alt">
-
-  <div class="container">
-
-
-    <div class="section-label">
+<section class="standard-section section-alt" id="empirical">
+<div class="container">
+<div class="section-label">
       Емпирични направления
     </div>
-
-
-    <h2 class="section-title">
-      Организационният профил
-      в три различни системи
-    </h2>
-
-
-    <p class="section-description">
-      Изследванията в образованието,
-      здравеопазването
-      и бизнеса използват
-      различни инструменти,
-      единици на наблюдение
-      и резултатни показатели.
-      Поради това те се анализират
-      самостоятелно,
-      без механично обединяване
-      в един универсален организационен индекс.
-    </p>
-
-
-    <div class="tabs">
-
-
-      <button
-        class="tab-button active"
-        type="button"
-        data-tab="educationPanel"
-      >
+<h2 class="section-title">Емпирични резултати по направления</h2>
+<p class="section-description">Трите изследвания използват различни единици на наблюдение и измервателни инструменти. Резултатите се разглеждат самостоятелно, без обединяване в универсален организационен индекс.</p>
+<div aria-label="Емпирични направления" class="tabs" role="tablist"><button aria-controls="businessPanel" aria-selected="true" class="tab-button active" data-tab="businessPanel" id="tab-businessPanel" role="tab" tabindex="0" type="button">
+        Бизнес
+      </button>
+<button aria-controls="educationPanel" aria-selected="false" class="tab-button" data-tab="educationPanel" id="tab-educationPanel" role="tab" tabindex="-1" type="button">
         Образование
       </button>
-
-
-      <button
-        class="tab-button"
-        type="button"
-        data-tab="healthPanel"
-      >
+<button aria-controls="healthPanel" aria-selected="false" class="tab-button" data-tab="healthPanel" id="tab-healthPanel" role="tab" tabindex="-1" type="button">
         Здравеопазване
       </button>
 
-
-      <button
-        class="tab-button"
-        type="button"
-        data-tab="businessPanel"
-      >
-        Бизнес
-      </button>
-
-
-    </div>
-
-
-    <!-- =====================================================
+</div>
+<!-- =====================================================
          EDUCATION
     ====================================================== -->
-
-
-    <div
-      class="tab-panel active"
-      id="educationPanel"
-    >
-
-
-      <div class="summary-grid">
-
-
-        <article class="summary-card">
-
-          <span>
+<div aria-labelledby="tab-educationPanel" class="tab-panel" id="educationPanel" role="tabpanel" tabindex="0">
+<div class="education-intro">
+<article class="summary-card">
+<span>
             Емпирична база
           </span>
-
-          <strong>
+<strong>
             4 206
           </strong>
-
-          <p>
+<p>
             Наблюдения
             в изследването
             на образователната система.
           </p>
-
-        </article>
-
-
-        <article class="summary-card">
-
-          <span>
-            Аналитичен компонент
-          </span>
-
-          <strong>
-            DII
-          </strong>
-
-          <p>
-            Дигитална инфраструктура.
-          </p>
-
-        </article>
+<p>Четири аналитични компонента: DII, DEI, DCI и DOI. Регионалните стойности на RDRI са достъпни в регионалния модул.</p></article>
 
 
-        <article class="summary-card">
 
-          <span>
-            Аналитичен компонент
-          </span>
-
-          <strong>
-            DCI
-          </strong>
-
-          <p>
-            Дигитални компетентности.
-          </p>
-
-        </article>
-
-
-        <article class="summary-card">
-
-          <span>
-            Аналитичен компонент
-          </span>
-
-          <strong>
-            DOI
-          </strong>
-
-          <p>
-            Организационни
-            дигитални препятствия.
-          </p>
-
-        </article>
-
-
-      </div>
-
-
-      <h3 class="sub-title">
+</div>
+<h3 class="sub-title">
         Организационни измерения
         в образованието
       </h3>
-
-
-      <p class="sub-description">
+<p class="sub-description">
         На организационно равнище
         изследването проследява
         условията,
@@ -3179,110 +2766,68 @@
         на цифровите технологии
         в образователните институции.
       </p>
-
-
-      <div class="profile-grid">
-
-
-        <article class="profile-card">
-
-          <div class="profile-code">
-            EDU 01
-          </div>
-
-          <h3>
+<div class="profile-grid">
+<article class="profile-card">
+<div class="profile-code">DII · EDU 01</div>
+<h3>
             Дигитална инфраструктура
           </h3>
-
-          <p>
+<p>
             Технологична обезпеченост,
             достъп до цифрови ресурси
             и наличие
             на необходимата инфраструктура.
           </p>
-
-        </article>
-
-
-        <article class="profile-card">
-
-          <div class="profile-code">
-            EDU 02
-          </div>
-
-          <h3>
+</article>
+<article class="profile-card">
+<div class="profile-code">DEI · EDU 02</div>
+<h3>
             Дигитална ангажираност
           </h3>
-
-          <p>
+<p>
             Реално използване
             на цифровите инструменти
             в учебния процес,
             комуникацията
             и организационната работа.
           </p>
-
-        </article>
-
-
-        <article class="profile-card">
-
-          <div class="profile-code">
-            EDU 03
-          </div>
-
-          <h3>
+</article>
+<article class="profile-card">
+<div class="profile-code">DCI · EDU 03</div>
+<h3>
             Дигитални компетентности
           </h3>
-
-          <p>
+<p>
             Способности
             за ефективно
             и устойчиво използване
             на цифрови технологии.
           </p>
-
-        </article>
-
-
-        <article class="profile-card">
-
-          <div class="profile-code">
-            EDU 04
-          </div>
-
-          <h3>
+</article>
+<article class="profile-card">
+<div class="profile-code">DOI · EDU 04</div>
+<h3>
             Дигитални препятствия
           </h3>
-
-          <p>
+<p>
             Организационни,
             технологични
             и човешки ограничения,
             които възпрепятстват
             дигиталната трансформация.
           </p>
-
-        </article>
-
-
-      </div>
-
-
-      <div class="note">
-
-        <div class="note-icon">
+</article>
+</div>
+<div class="note">
+<div class="note-icon">
           i
         </div>
-
-        <div>
-
-          <strong>
+<div>
+<strong>
             Организационният разрез
             не е регионалният RDRI
           </strong>
-
-          <p>
+<p>
             На тази страница
             фокусът е върху
             организационните измерения.
@@ -3291,330 +2836,171 @@
             шестте района
             са представени
             в отделния регионален анализ.
-          </p>
-
-        </div>
-
-      </div>
-
-
-    </div>
-
-
-    <!-- =====================================================
+           <a href="regions.html">Към регионалния анализ →</a></p>
+</div>
+</div>
+</div>
+<!-- =====================================================
          HEALTH
     ====================================================== -->
-
-
-    <div
-      class="tab-panel"
-      id="healthPanel"
-    >
-
-
-      <div class="summary-grid">
-
-
-        <article class="summary-card">
-
-          <span>
+<div aria-labelledby="tab-healthPanel" class="tab-panel" id="healthPanel" role="tabpanel" tabindex="0">
+<div class="education-intro">
+<article class="summary-card">
+<span>
             Емпирична база
           </span>
-
-          <strong>
+<strong>
             286
           </strong>
-
-          <p>
+<p>
             Респонденти
             в изследването
             на здравеопазването.
           </p>
-
-        </article>
-
-
-        <article class="summary-card">
-
-          <span>
-            Технологии ↔ удовлетвореност
-          </span>
-
-          <strong>
-            0,510
-          </strong>
-
-          <p>
-            Pearson r.
-          </p>
-
-        </article>
+</article>
 
 
-        <article class="summary-card">
 
-          <span>
-            Обучение ↔ удовлетвореност
-          </span>
-
-          <strong>
-            0,495
-          </strong>
-
-          <p>
-            Pearson r.
-          </p>
-
-        </article>
-
-
-        <article class="summary-card">
-
-          <span>
-            Умения ↔ технологични проблеми
-          </span>
-
-          <strong>
-            0,488
-          </strong>
-
-          <p>
-            Pearson r.
-          </p>
-
-        </article>
-
-
-      </div>
-
-
-      <h3 class="sub-title">
-        Организационни измерения
-        в здравеопазването
-      </h3>
-
-
-      <div class="profile-grid">
-
-
-        <article class="profile-card">
-
-          <div class="profile-code">
-            HLT 01
-          </div>
-
-          <h3>
-            Технологична среда
-          </h3>
-
-          <p>
-            Наличие
-            и използване
-            на цифрови решения
-            в организационната дейност.
-          </p>
-
-        </article>
-
-
-        <article class="profile-card">
-
-          <div class="profile-code">
-            HLT 02
-          </div>
-
-          <h3>
-            Обучение
-          </h3>
-
-          <p>
-            Подготовка
-            и развитие
-            на човешкия капитал
-            за работа
-            в цифрова среда.
-          </p>
-
-        </article>
-
-
-        <article class="profile-card">
-
-          <div class="profile-code">
-            HLT 03
-          </div>
-
-          <h3>
-            Дигитални умения
-          </h3>
-
-          <p>
-            Практически способности
-            за използване
-            на технологиите
-            в работния процес.
-          </p>
-
-        </article>
-
-
-        <article class="profile-card">
-
-          <div class="profile-code">
-            HLT 04
-          </div>
-
-          <h3>
-            Организационен резултат
-          </h3>
-
-          <p>
-            Удовлетвореност,
-            технологични проблеми
-            и възприемана ефективност
-            на дигиталната среда.
-          </p>
-
-        </article>
-
-
-      </div>
-
-
-      <h3 class="sub-title">
+</div><h3 class="sub-title">
         Наблюдавани зависимости
-      </h3>
-
-
-      <p class="sub-description">
-        Корелационните коефициенти
-        описват силата
-        и посоката на статистическата връзка.
-        Те не представляват
-        самостоятелно доказателство
-        за причинно-следствен ефект.
-      </p>
-
-
-      <div class="correlation-grid">
-
-
-        <article class="correlation-card">
-
-          <span>
+      </h3><div class="correlation-grid">
+<article class="correlation-card">
+<span>
             HLT / C01
           </span>
-
-          <strong>
+<strong>
             r = 0,510
           </strong>
-
-          <h3>
+<h3>
             Технологии и удовлетвореност
           </h3>
-
-          <p>
+<p>
             Положителна
             статистическа асоциация
             между технологичния компонент
             и удовлетвореността.
           </p>
-
-          <div class="corr-track">
-
-            <div
-              class="corr-fill"
-              style="width:51%;"
-            ></div>
-
-          </div>
-
-        </article>
-
-
-        <article class="correlation-card">
-
-          <span>
+<div aria-hidden="true" class="corr-track">
+<div class="corr-fill" style="width:51%;"></div>
+</div>
+</article>
+<article class="correlation-card">
+<span>
             HLT / C02
           </span>
-
-          <strong>
+<strong>
             r = 0,495
           </strong>
-
-          <h3>
+<h3>
             Обучение и удовлетвореност
           </h3>
-
-          <p>
+<p>
             По-високите стойности
             на компонента за обучение
             са положително свързани
             с удовлетвореността.
           </p>
-
-          <div class="corr-track">
-
-            <div
-              class="corr-fill"
-              style="width:49.5%;"
-            ></div>
-
-          </div>
-
-        </article>
-
-
-        <article class="correlation-card">
-
-          <span>
+<div aria-hidden="true" class="corr-track">
+<div class="corr-fill" style="width:49.5%;"></div>
+</div>
+</article>
+<article class="correlation-card">
+<span>
             HLT / C03
           </span>
-
-          <strong>
+<strong>
             r = 0,488
           </strong>
-
-          <h3>
+<h3>
             Умения и технологични проблеми
           </h3>
-
-          <p>
+<p>
             Интерпретацията
             зависи от посоката
             на кодиране
             на използваната скала
             за технологични проблеми.
           </p>
-
-          <div class="corr-track">
-
-            <div
-              class="corr-fill"
-              style="width:48.8%;"
-            ></div>
-
+<div aria-hidden="true" class="corr-track">
+<div class="corr-fill" style="width:48.8%;"></div>
+</div>
+</article>
+</div>
+<h3 class="sub-title">
+        Организационни измерения
+        в здравеопазването
+      </h3>
+<div class="profile-grid">
+<article class="profile-card">
+<div class="profile-code">
+            HLT 01
           </div>
+<h3>
+            Технологична среда
+          </h3>
+<p>
+            Наличие
+            и използване
+            на цифрови решения
+            в организационната дейност.
+          </p>
+</article>
+<article class="profile-card">
+<div class="profile-code">
+            HLT 02
+          </div>
+<h3>
+            Обучение
+          </h3>
+<p>
+            Подготовка
+            и развитие
+            на човешкия капитал
+            за работа
+            в цифрова среда.
+          </p>
+</article>
+<article class="profile-card">
+<div class="profile-code">
+            HLT 03
+          </div>
+<h3>
+            Дигитални умения
+          </h3>
+<p>
+            Практически способности
+            за използване
+            на технологиите
+            в работния процес.
+          </p>
+</article>
+<article class="profile-card">
+<div class="profile-code">
+            HLT 04
+          </div>
+<h3>
+            Организационен резултат
+          </h3>
+<p>
+            Удовлетвореност,
+            технологични проблеми
+            и възприемана ефективност
+            на дигиталната среда.
+          </p>
+</article>
+</div>
 
-        </article>
 
 
-      </div>
-
-
-      <div class="note">
-
-        <div class="note-icon">
+<div class="note">
+<div class="note-icon">
           r
         </div>
-
-        <div>
-
-          <strong>
+<div>
+<strong>
             Корелация ≠ причинност
           </strong>
-
-          <p>
+<p>
             Наблюдаваните зависимости
             показват статистическа асоциация.
             За причинна интерпретация
@@ -3622,194 +3008,183 @@
             допълнителни идентификационни
             и моделни предпоставки.
           </p>
-
-        </div>
-
-      </div>
-
-
-    </div>
-
-
-    <!-- =====================================================
+</div>
+</div>
+</div>
+<!-- =====================================================
          BUSINESS
     ====================================================== -->
-
-
-    <div
-      class="tab-panel"
-      id="businessPanel"
-    >
-
-
-      <div class="summary-grid">
-
-
-        <article class="summary-card">
-
-          <span>
+<div aria-labelledby="tab-businessPanel" class="tab-panel active" id="businessPanel" role="tabpanel" tabindex="0"><div class="business-intro"><strong>633</strong><span>валидни наблюдения в бизнес изследването</span><p>Хипотезите H1–H4 тук принадлежат на бизнес изследването, а не на общите работни хипотези на проекта.</p></div><h3 class="sub-title">Основни резултати от бизнес изследването</h3><div class="coeff-panel"><div class="coeff-head"><div><h3>Инвестиции, интеграция и иновации</h3><p>Регресионни коефициенти β от представените спецификации</p></div><div class="model-stat"><strong>0,232</strong><span>Коригиран R² · модел H3</span></div></div><div aria-label="Инвестиционен интензитет минус 0,135; стратегическа интеграция плюс 0,264; взаимодействие зрялост по интеграция минус 0,049" class="coef-chart" role="img"><div class="coef-row"><div class="coef-label">Инвестиционен интензитет<small>p &lt; 0,001</small></div><div class="coef-track"><i class="coef-zero"></i><i class="coef-bar neg" style="left:27.500%;width:22.500%"></i></div><strong>-0.135</strong></div><div class="coef-row"><div class="coef-label">Стратегическа интеграция<small>p &lt; 0,001</small></div><div class="coef-track"><i class="coef-zero"></i><i class="coef-bar pos" style="left:50.000%;width:44.000%"></i></div><strong>+0.264</strong></div><div class="coef-row"><div class="coef-label">Зрялост × интеграция<small>p &lt; 0,01</small></div><div class="coef-track"><i class="coef-zero"></i><i class="coef-bar neg" style="left:41.833%;width:8.167%"></i></div><strong>-0.049</strong></div><div class="coef-row axis"><span></span><div><span>−0,30</span><span>0</span><span>+0,30</span></div><span></span></div></div><p class="chart-note">Коефициентите са от представените регресионни спецификации, не непременно от един модел. Наблюдаваните зависимости не доказват причинност.</p></div><div class="result-grid">
+<article class="result-card">
+<span class="code">Бизнес H1</span>
+<span class="number">
+            β = −0,135
+          </span>
+<h3>
+            Инвестиции и иновационен резултат
+          </h3>
+<p>Дигиталният инвестиционен интензитет има отрицателна статистически значима връзка с иновационния резултат. p &lt; 0,001.</p>
+<div class="status">Бизнес H1 не е подкрепена</div>
+</article>
+<article class="result-card">
+<span class="code">Бизнес H2</span>
+<span class="number">
+            p &lt; 0,05
+          </span>
+<h3>
+            Дигитален бюджет и бизнес резултати
+          </h3>
+<p>По-високият дял на бюджета за дигитализация е положително и статистически значимо свързан с оперативното и пазарното представяне.</p>
+<div class="status">Бизнес H2 е подкрепена</div>
+</article>
+<article class="result-card">
+<span class="code">Бизнес H3 / DIRECT</span>
+<span class="number">
+            β = 0,264
+          </span>
+<h3>
+            Стратегическа интеграция
+          </h3>
+<p>Стратегическата дигитална интеграция има положителна и статистически значима връзка с иновационния резултат. p &lt; 0,001.</p>
+<div class="status">Положителна връзка</div>
+</article>
+<article class="result-card">
+<span class="code">Бизнес H3 / INTERACTION</span>
+<span class="number">
+            β = −0,049
+          </span>
+<h3>
+            Зрялост × стратегическа интеграция
+          </h3>
+<p>Коефициентът на взаимодействие е статистически значим при p &lt; 0,01. Отрицателният знак е индикация за възможен ефект на насищане; необходимо е допълнително изследване.</p>
+<div class="status">Условна подкрепа</div>
+</article>
+<article class="result-card">
+<span class="code">Бизнес H4</span>
+<span class="number">
+            β = 0,111
+          </span>
+<h3>
+            Способности и иновационна култура
+          </h3>
+<p>Коефициентът на взаимодействие е положителен, но след робастна корекция не е статистически значим. p = 0,193.</p>
+<div class="status">Частична и неустойчива подкрепа</div>
+</article>
+<article class="result-card">
+<span class="code">Бизнес H3 MODEL</span>
+<span class="number">
+            Adj. R² = 0,232
+          </span>
+<h3>
+            Обяснителна способност
+          </h3>
+<p>Моделът с дигитална зрялост, стратегическа интеграция и член на взаимодействие има коригиран коефициент на детерминация 0,232 за вариацията на иновационния резултат.</p>
+<div class="status">Модел с взаимодействие</div>
+</article>
+</div><details class="fold"><summary>Извадка и измервателни инструменти</summary><div class="fold-body"><div class="summary-grid">
+<article class="summary-card">
+<span>
             Валидни наблюдения
           </span>
-
-          <strong>
+<strong>
             633
           </strong>
-
-          <p>
+<p>
             Организации
             в бизнес изследването.
           </p>
-
-        </article>
-
-
-        <article class="summary-card">
-
-          <span>
+</article>
+<article class="summary-card">
+<span>
             Национален пазар
           </span>
-
-          <strong>
+<strong>
             48,5%
           </strong>
-
-          <p>
+<p>
             Основен пазарен обхват
             на почти половината
             от наблюдаваните организации.
           </p>
-
-        </article>
-
-
-        <article class="summary-card">
-
-          <span>
+</article>
+<article class="summary-card">
+<span>
             Международен пазар
           </span>
-
-          <strong>
+<strong>
             30,6%
           </strong>
-
-          <p>
+<p>
             Организации
             с международен
             пазарен обхват.
           </p>
-
-        </article>
-
-
-        <article class="summary-card">
-
-          <span>
+</article>
+<article class="summary-card">
+<span>
             Локален / регионален
           </span>
-
-          <strong>
+<strong>
             20,9%
           </strong>
-
-          <p>
+<p>
             Организации
             с локален
             или регионален обхват.
           </p>
-
-        </article>
-
-
-      </div>
-
-
-      <h3 class="sub-title">
+</article>
+</div><h3 class="sub-title">
         Структура на извадката
         по размер
-      </h3>
-
-
-      <div class="sample-grid">
-
-
-        <article class="sample-card">
-
-          <span>
+      </h3><div class="sample-grid">
+<article class="sample-card">
+<span>
             Micro
           </span>
-
-          <strong>
+<strong>
             10,0%
           </strong>
-
-          <p>
+<p>
             Микроорганизации.
           </p>
-
-        </article>
-
-
-        <article class="sample-card">
-
-          <span>
+</article>
+<article class="sample-card">
+<span>
             Small
           </span>
-
-          <strong>
+<strong>
             27,5%
           </strong>
-
-          <p>
+<p>
             Малки организации.
           </p>
-
-        </article>
-
-
-        <article class="sample-card">
-
-          <span>
+</article>
+<article class="sample-card">
+<span>
             Medium
           </span>
-
-          <strong>
+<strong>
             37,8%
           </strong>
-
-          <p>
+<p>
             Най-голямата
             размерова група.
           </p>
-
-        </article>
-
-
-        <article class="sample-card">
-
-          <span>
+</article>
+<article class="sample-card">
+<span>
             Large
           </span>
-
-          <strong>
+<strong>
             24,8%
           </strong>
-
-          <p>
+<p>
             Големи организации.
           </p>
-
-        </article>
-
-
-      </div>
-
-
-      <h3 class="sub-title">
+</article>
+</div><h3 class="sub-title">
         Какво измерва бизнес изследването?
-      </h3>
-
-
-      <p class="sub-description">
+      </h3><p class="sub-description">
         Основните конструкти
         са операционализирани
         чрез стандартизирани
@@ -3822,435 +3197,174 @@
         се свързват
         с иновационните
         и бизнес резултатите.
-      </p>
-
-
-      <div class="profile-grid">
-
-
-        <article class="profile-card">
-
-          <div class="profile-code">
+      </p><div class="profile-grid">
+<article class="profile-card">
+<div class="profile-code">
             BUS 01
           </div>
-
-          <h3>
+<h3>
             Дигитален инвестиционен интензитет
           </h3>
-
-          <p>
+<p>
             Обхват,
             регулярност
             и стратегическа насоченост
             на разходите
             за дигитални технологии.
           </p>
-
-        </article>
-
-
-        <article class="profile-card">
-
-          <div class="profile-code">
+</article>
+<article class="profile-card">
+<div class="profile-code">
             BUS 02
           </div>
-
-          <h3>
+<h3>
             Дигитална зрялост
           </h3>
-
-          <p>
+<p>
             Наличие
             и използване
             на цифрови технологии
             в организационните процеси.
           </p>
-
-        </article>
-
-
-        <article class="profile-card">
-
-          <div class="profile-code">
+</article>
+<article class="profile-card">
+<div class="profile-code">
             BUS 03
           </div>
-
-          <h3>
+<h3>
             Стратегическа интеграция
           </h3>
-
-          <p>
+<p>
             Свързване
             на дигитализацията
             със стратегическите цели,
             иновационните приоритети
             и управленските решения.
           </p>
-
-        </article>
-
-
-        <article class="profile-card">
-
-          <div class="profile-code">
+</article>
+<article class="profile-card">
+<div class="profile-code">
             BUS 04
           </div>
-
-          <h3>
+<h3>
             Способности и иновационна култура
           </h3>
-
-          <p>
+<p>
             Дигитални компетентности,
             управленска визия
             и организационна отвореност
             към иновации.
           </p>
-
-        </article>
-
-
-      </div>
-
-
-      <!-- EMPIRICAL RESULTS -->
-
-
-      <h3 class="sub-title">
-        Основни емпирични резултати
-      </h3>
-
-
-      <div class="result-grid">
-
-
-        <article class="result-card">
-
-          <span class="code">
-            H1
-          </span>
-
-          <span class="number">
-            β = −0,135
-          </span>
-
-          <h3>
-            Инвестиции и иновационен резултат
-          </h3>
-
-          <p>
-            Дигиталният инвестиционен
-            интензитет има
-            статистически значим,
-            но отрицателен
-            пряк ефект
-            върху иновационния резултат.
-
-            p &lt; 0,001.
-          </p>
-
-          <div class="status">
-            H1 не е подкрепена
-          </div>
-
-        </article>
-
-
-        <article class="result-card">
-
-          <span class="code">
-            H2
-          </span>
-
-          <span class="number">
-            p &lt; 0,05
-          </span>
-
-          <h3>
-            Дигитален бюджет и бизнес резултати
-          </h3>
-
-          <p>
-            По-високият дял
-            на бюджета
-            за дигитализация
-            е положително
-            и статистически значимо
-            свързан
-            с оперативното
-            и пазарното представяне.
-          </p>
-
-          <div class="status">
-            H2 е подкрепена
-          </div>
-
-        </article>
-
-
-        <article class="result-card">
-
-          <span class="code">
-            H3 / DIRECT
-          </span>
-
-          <span class="number">
-            β = 0,264
-          </span>
-
-          <h3>
-            Стратегическа интеграция
-          </h3>
-
-          <p>
-            Стратегическата
-            дигитална интеграция
-            има положителен
-            и статистически значим
-            пряк ефект
-            върху иновационния резултат.
-
-            p &lt; 0,001.
-          </p>
-
-          <div class="status">
-            Положителен пряк ефект
-          </div>
-
-        </article>
-
-
-        <article class="result-card">
-
-          <span class="code">
-            H3 / INTERACTION
-          </span>
-
-          <span class="number">
-            β = −0,049
-          </span>
-
-          <h3>
-            Зрялост × стратегическа интеграция
-          </h3>
-
-          <p>
-            Interaction effect
-            е статистически значим
-            при p &lt; 0,01.
-            Отрицателният знак
-            е интерпретиран
-            като индикация
-            за saturation effect.
-          </p>
-
-          <div class="status">
-            Условна подкрепа
-          </div>
-
-        </article>
-
-
-        <article class="result-card">
-
-          <span class="code">
-            H4
-          </span>
-
-          <span class="number">
-            β = 0,111
-          </span>
-
-          <h3>
-            Способности и иновационна култура
-          </h3>
-
-          <p>
-            Interaction coefficient
-            е положителен,
-            но след robust adjustment
-            не остава
-            статистически значим.
-
-            p = 0,193.
-          </p>
-
-          <div class="status">
-            Частична и неустойчива подкрепа
-          </div>
-
-        </article>
-
-
-        <article class="result-card">
-
-          <span class="code">
-            H3 MODEL
-          </span>
-
-          <span class="number">
-            Adj. R² = 0,232
-          </span>
-
-          <h3>
-            Обяснителна способност
-          </h3>
-
-          <p>
-            Моделът с дигитална зрялост,
-            стратегическа интеграция
-            и interaction term
-            обяснява съществена част
-            от вариацията
-            на иновационния резултат.
-          </p>
-
-          <div class="status">
-            Модел с interaction
-          </div>
-
-        </article>
-
-
-      </div>
-
-
-      <!-- CORRELATIONS -->
-
-
-      <h3 class="sub-title">
+</article>
+</div></div></details><details class="fold"><summary>Корелационна матрица · всички 10 двойки</summary><div class="fold-body"><h3 class="sub-title">
         Корелационна структура
         на основните индекси
-      </h3>
-
-
-      <p class="sub-description">
+      </h3><p class="sub-description">
         Всички представени
         бизнес индекси са стандартизирани.
         Таблицата показва
         Pearson correlation coefficients
         за N = 633.
-      </p>
-
-
-      <div class="table-wrap">
-
-        <table>
-
-          <thead>
-
-            <tr>
-
-              <th>
+      </p><div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>
                 Променлива X
               </th>
-
-              <th>
+<th>
                 Променлива Y
               </th>
-
-              <th>
+<th>
                 Pearson r
               </th>
-
-              <th>
+<th>
                 Значимост
               </th>
-
-            </tr>
-
-          </thead>
-
-
-          <tbody>
-
-            <tr>
-              <td>Дигитален инвестиционен интензитет</td>
-              <td>Дигитална зрялост</td>
-              <td class="number-cell">0,648</td>
-              <td>p &lt; 0,001</td>
-            </tr>
-
-            <tr>
-              <td>Дигитален инвестиционен интензитет</td>
-              <td>Стратегическа дигитална интеграция</td>
-              <td class="number-cell">−0,235</td>
-              <td>p &lt; 0,001</td>
-            </tr>
-
-            <tr>
-              <td>Дигитален инвестиционен интензитет</td>
-              <td>Дигитални способности и иновационна култура</td>
-              <td class="number-cell">0,036</td>
-              <td>n.s.</td>
-            </tr>
-
-            <tr>
-              <td>Дигитален инвестиционен интензитет</td>
-              <td>Иновационен резултат</td>
-              <td class="number-cell">−0,128</td>
-              <td>p &lt; 0,01</td>
-            </tr>
-
-            <tr>
-              <td>Дигитална зрялост</td>
-              <td>Стратегическа дигитална интеграция</td>
-              <td class="number-cell">−0,293</td>
-              <td>p &lt; 0,001</td>
-            </tr>
-
-            <tr>
-              <td>Дигитална зрялост</td>
-              <td>Дигитални способности и иновационна култура</td>
-              <td class="number-cell">0,131</td>
-              <td>p &lt; 0,01</td>
-            </tr>
-
-            <tr>
-              <td>Дигитална зрялост</td>
-              <td>Иновационен резултат</td>
-              <td class="number-cell">−0,150</td>
-              <td>p &lt; 0,001</td>
-            </tr>
-
-            <tr>
-              <td>Стратегическа дигитална интеграция</td>
-              <td>Дигитални способности и иновационна култура</td>
-              <td class="number-cell">0,000</td>
-              <td>n.s.</td>
-            </tr>
-
-            <tr>
-              <td>Стратегическа дигитална интеграция</td>
-              <td>Иновационен резултат</td>
-              <td class="number-cell">0,448</td>
-              <td>p &lt; 0,001</td>
-            </tr>
-
-            <tr>
-              <td>Дигитални способности и иновационна култура</td>
-              <td>Иновационен резултат</td>
-              <td class="number-cell">0,057</td>
-              <td>n.s.</td>
-            </tr>
-
-          </tbody>
-
-        </table>
-
-      </div>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Дигитален инвестиционен интензитет</td>
+<td>Дигитална зрялост</td>
+<td class="number-cell">0,648</td>
+<td>p &lt; 0,001</td>
+</tr>
+<tr>
+<td>Дигитален инвестиционен интензитет</td>
+<td>Стратегическа дигитална интеграция</td>
+<td class="number-cell">−0,235</td>
+<td>p &lt; 0,001</td>
+</tr>
+<tr>
+<td>Дигитален инвестиционен интензитет</td>
+<td>Дигитални способности и иновационна култура</td>
+<td class="number-cell">0,036</td>
+<td>n.s.</td>
+</tr>
+<tr>
+<td>Дигитален инвестиционен интензитет</td>
+<td>Иновационен резултат</td>
+<td class="number-cell">−0,128</td>
+<td>p &lt; 0,01</td>
+</tr>
+<tr>
+<td>Дигитална зрялост</td>
+<td>Стратегическа дигитална интеграция</td>
+<td class="number-cell">−0,293</td>
+<td>p &lt; 0,001</td>
+</tr>
+<tr>
+<td>Дигитална зрялост</td>
+<td>Дигитални способности и иновационна култура</td>
+<td class="number-cell">0,131</td>
+<td>p &lt; 0,01</td>
+</tr>
+<tr>
+<td>Дигитална зрялост</td>
+<td>Иновационен резултат</td>
+<td class="number-cell">−0,150</td>
+<td>p &lt; 0,001</td>
+</tr>
+<tr>
+<td>Стратегическа дигитална интеграция</td>
+<td>Дигитални способности и иновационна култура</td>
+<td class="number-cell">0,000</td>
+<td>n.s.</td>
+</tr>
+<tr>
+<td>Стратегическа дигитална интеграция</td>
+<td>Иновационен резултат</td>
+<td class="number-cell">0,448</td>
+<td>p &lt; 0,001</td>
+</tr>
+<tr>
+<td>Дигитални способности и иновационна култура</td>
+<td>Иновационен резултат</td>
+<td class="number-cell">0,057</td>
+<td>n.s.</td>
+</tr>
+</tbody>
+</table>
+</div></div></details>
 
 
-      <!-- PROJECT + NSI -->
 
 
-      <h3 class="sub-title">
+
+
+<!-- EMPIRICAL RESULTS -->
+
+
+<!-- CORRELATIONS -->
+
+
+
+<!-- PROJECT + NSI -->
+<details class="fold"><summary>Проектно изследване и официална статистика: съпоставимост</summary><div class="fold-body"><h3 class="sub-title">
         Проектно изследване
         и официален NSI benchmark
-      </h3>
-
-
-      <p class="sub-description">
+      </h3><p class="sub-description">
         Двете бази
         имат различна аналитична функция.
         Проектното изследване
@@ -4261,24 +3375,16 @@
         на конкретни технологии
         според размера
         на предприятията.
-      </p>
-
-
-      <div class="perspective-grid">
-
-
-        <article class="perspective-card">
-
-          <span>
+      </p><div class="perspective-grid">
+<article class="perspective-card">
+<span>
             PROJECT SURVEY
           </span>
-
-          <h3>
+<h3>
             Как организациите
             управляват дигитализацията?
           </h3>
-
-          <p>
+<p>
             Инвестиционен интензитет,
             дигитален бюджет,
             дигитална зрялост,
@@ -4287,22 +3393,16 @@
             иновационен резултат
             и бизнес представяне.
           </p>
-
-        </article>
-
-
-        <article class="perspective-card">
-
-          <span>
+</article>
+<article class="perspective-card">
+<span>
             NSI BENCHMARK
           </span>
-
-          <h3>
+<h3>
             Какви технологии
             използват предприятията?
           </h3>
-
-          <p>
+<p>
             Интернет,
             уебсайт,
             социални медии,
@@ -4314,22 +3414,13 @@
             CRM
             и обучение по ИКТ.
           </p>
-
-        </article>
-
-
-      </div>
+</article>
+</div></div></details><h3 class="sub-title" id="nsi">Организационно сравнение по данни на НСИ</h3>
 
 
-      <!-- NSI INTERACTIVE -->
+<!-- NSI INTERACTIVE -->
 
-
-      <h3 class="sub-title">
-        NSI Organizational Benchmark
-      </h3>
-
-
-      <p class="sub-description">
+<p class="sub-description">
         Избери официален показател
         и размерова група.
         Панелът показва
@@ -4337,82 +3428,48 @@
         на предприятията
         с 10 и повече заети лица.
       </p>
-
-
-      <div class="shell">
-
-
-        <div class="toolbar">
-
-
-          <div class="control">
-
-            <label for="businessIndicator">
+<div class="shell">
+<div class="toolbar">
+<div class="control">
+<label for="businessIndicator">
               NSI показател
             </label>
-
-            <select id="businessIndicator">
-            </select>
-
-          </div>
-
-
-          <div class="control">
-
-            <label for="businessSize">
+<select id="businessIndicator">
+</select>
+</div>
+<div class="control">
+<label for="businessSize">
               Размер на предприятието
             </label>
-
-            <select id="businessSize">
-
-              <option value="total">
+<select id="businessSize">
+<option value="total">
                 Общо
               </option>
-
-              <option value="small_10_49">
+<option value="small_10_49">
                 10 до 49 заети
               </option>
-
-              <option value="medium_50_249">
+<option value="medium_50_249">
                 50 до 249 заети
               </option>
-
-              <option value="large_250_plus">
+<option value="large_250_plus">
                 250 и повече заети
               </option>
-
-            </select>
-
-          </div>
-
-
-        </div>
-
-
-        <div
-          class="shell-main"
-          id="businessBenchmark"
-        >
+</select>
+</div>
+</div>
+<div aria-live="polite" class="shell-main" id="businessBenchmark">
           Зареждане...
         </div>
-
-
-      </div>
-
-
-      <div class="note">
-
-        <div class="note-icon">
+</div>
+<div class="note">
+<div class="note-icon">
           10+
         </div>
-
-        <div>
-
-          <strong>
+<div>
+<strong>
             Ограничение на NSI benchmark
           </strong>
-
-          <p>
+<p>
             Официалният benchmark
             за използване на ИКТ
             обхваща предприятия
@@ -4426,27 +3483,19 @@
             съпоставима група
             в използвания NSI benchmark.
           </p>
-
-        </div>
-
-      </div>
-
-
-      <div class="note">
-
-        <div class="note-icon">
+</div>
+</div>
+<div class="note">
+<div class="note-icon">
           ≠
         </div>
-
-        <div>
-
-          <strong>
+<div>
+<strong>
             Проектните индекси
             и NSI показателите
             не са идентични измерители
           </strong>
-
-          <p>
+<p>
             Не се изчислява
             директен числов gap
             между проектната извадка
@@ -4460,69 +3509,30 @@
             като допълващи се
             емпирични перспективи.
           </p>
-
-        </div>
-
-      </div>
-
-
-    </div>
-
-
-  </div>
-
+</div>
+</div>
+</div>
+</div>
 </section>
-
-
 <!-- =========================================================
      SYNTHESIS
 ========================================================= -->
-
-
-<section class="standard-section">
-
-  <div class="container">
-
-
-    <div class="section-label">
+<section class="standard-section" id="synthesis">
+<div class="container">
+<div class="section-label">
       Организационен синтез
     </div>
-
-
-    <h2 class="section-title">
-      Какво добавя
-      организационното равнище?
-    </h2>
-
-
-    <p class="section-description">
-      Организационният анализ
-      показва механизма,
-      чрез който технологичните ресурси
-      се превръщат
-      в реално използване
-      и организационен резултат.
-      Така се допълват
-      националният,
-      регионалният
-      и секторният разрез.
-    </p>
-
-
-    <div class="synthesis-grid">
-
-
-      <article class="synthesis-card">
-
-        <span>
+<h2 class="section-title">Какво показва организационният анализ?</h2>
+<p class="section-description">Организационните способности и стратегическата интеграция са важни за интерпретацията на дигитализацията и нейните резултати.</p>
+<div class="synthesis-grid">
+<article class="synthesis-card">
+<span>
           O01
         </span>
-
-        <h3>
+<h3>
           Ресурсът не е резултат
         </h3>
-
-        <p>
+<p>
           Наличието
           на технологии
           е необходимо,
@@ -4530,21 +3540,15 @@
           не определя
           организационното представяне.
         </p>
-
-      </article>
-
-
-      <article class="synthesis-card">
-
-        <span>
+</article>
+<article class="synthesis-card">
+<span>
           O02
         </span>
-
-        <h3>
+<h3>
           Способностите имат трансформираща роля
         </h3>
-
-        <p>
+<p>
           Уменията,
           обучението,
           управленската визия
@@ -4553,21 +3557,15 @@
           по който технологиите
           се използват.
         </p>
-
-      </article>
-
-
-      <article class="synthesis-card">
-
-        <span>
+</article>
+<article class="synthesis-card">
+<span>
           O03
         </span>
-
-        <h3>
+<h3>
           Организационният контекст има значение
         </h3>
-
-        <p>
+<p>
           Размерът,
           секторът,
           възрастта,
@@ -4577,160 +3575,77 @@
           наблюдавания ефект
           на дигитализацията.
         </p>
-
-      </article>
-
-
-    </div>
-
-  </div>
-
+</article>
+</div>
+<div class="next-links"><a href="results.html">Към обобщените резултати →</a><a href="benchmark.html">Европейско сравнително измерение →</a></div></div>
 </section>
-
-
 <!-- =========================================================
      FINAL CTA
 ========================================================= -->
 
-
-<section class="final-cta">
-
-  <div class="container final-cta-inner">
-
-
-    <div>
-
-      <h2>
-        От отделните равнища
-        към общия резултат
-      </h2>
-
-      <p>
-        Разделът „Резултати“
-        интегрира националния,
-        регионалния,
-        секторния
-        и организационния анализ
-        в обща системна интерпретация
-        на дигиталната конкурентоспособност
-        на България.
-      </p>
-
-    </div>
-
-
-    <a
-      class="btn"
-      href="results.html"
-    >
-      Към резултатите
-    </a>
-
-
-  </div>
-
-</section>
-
-
 </main>
-
-
 <!-- =========================================================
      FOOTER
 ========================================================= -->
-
-
 <footer>
-
-  <div class="container">
-
-
-    <div class="footer-grid">
-
-
-      <div class="footer-project">
-
-        <strong>
+<div class="container">
+<div class="footer-grid">
+<div class="footer-project">
+<strong>
           Университет за национално и световно стопанство
         </strong>
-
-        <p>
+<p>
           Научноизследователски проект № 6/2024
-          <br>
+          <br/>
           „Дигитална конкурентоспособност
           на социално-икономическата система на България“
         </p>
-
-      </div>
-
-
-      <div class="footer-links">
-
-        <a href="index.html">
+</div>
+<div class="footer-links">
+<a href="index.html">
           Начало
         </a>
-
-        <a href="about.html">
+<a href="about.html">
           За проекта
         </a>
-
-        <a href="methodology.html">
+<a href="methodology.html">
           Методология
         </a>
-
-        <a href="data-indices.html">
+<a href="data-indices.html">
           Данни и измерители
         </a>
-
-        <a href="national.html">
+<a href="national.html">
           Национален анализ
         </a>
-
-        <a href="regions.html">
+<a href="regions.html">
           Регионален анализ
         </a>
-
-        <a href="sectors.html">
+<a href="sectors.html">
           Секторен анализ
         </a>
-
-        <a href="organizations.html">
+<a href="organizations.html">
           Организационен анализ
         </a>
-
-        <a href="benchmark.html">
+<a href="benchmark.html">
           European Benchmark
         </a>
-
-        <a href="results.html">
+<a href="results.html">
           Резултати
         </a>
-
-        <a href="publications.html">
+<a href="publications.html">
           Публикации
         </a>
-
-        <a href="team.html">
+<a href="team.html">
           Екип
         </a>
-
-      </div>
-
-
-    </div>
-
-
-    <div class="copyright">
+</div>
+</div>
+<div class="copyright">
       © 2026 Дигитална конкурентоспособност
       на социално-икономическата система на България
     </div>
-
-
-  </div>
-
+</div>
 </footer>
-
-
 <script>
 
 (function(){
@@ -4820,46 +3735,16 @@
     );
 
 
-  tabButtons.forEach(
-    function(button){
-
-      button.addEventListener(
-        "click",
-        function(){
-
-          tabButtons.forEach(
-            item =>
-              item.classList.remove(
-                "active"
-              )
-          );
-
-
-          tabPanels.forEach(
-            item =>
-              item.classList.remove(
-                "active"
-              )
-          );
-
-
-          button.classList.add(
-            "active"
-          );
-
-
-          $(
-            button.dataset.tab
-          ).classList.add(
-            "active"
-          );
-
-        }
-      );
-
-    }
-  );
-
+  function activatePanel(id, focus=false){
+    tabButtons.forEach(b=>{const active=b.dataset.tab===id;b.classList.toggle('active',active);b.setAttribute('aria-selected',String(active));b.tabIndex=active?0:-1;if(active&&focus)b.focus();});
+    tabPanels.forEach(p=>p.classList.toggle('active',p.id===id));
+  }
+  tabButtons.forEach((b,i)=>{
+    b.addEventListener('click',()=>activatePanel(b.dataset.tab));
+    b.addEventListener('keydown',e=>{let j;if(e.key==='ArrowRight')j=(i+1)%tabButtons.length;else if(e.key==='ArrowLeft')j=(i+tabButtons.length-1)%tabButtons.length;else if(e.key==='Home')j=0;else if(e.key==='End')j=tabButtons.length-1;else return;e.preventDefault();activatePanel(tabButtons[j].dataset.tab,true);});
+  });
+  document.querySelectorAll('[data-open-panel]').forEach(a=>a.addEventListener('click',()=>activatePanel(a.dataset.openPanel)));
+  if(location.hash==='#nsi')activatePanel('businessPanel');
 
   /* =========================================================
      NSI BUSINESS BENCHMARK
@@ -4944,6 +3829,8 @@
   }
 
 
+  function esc(value){return String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+  function sourceURL(value){try{const u=new URL(value);return ['https:','http:'].includes(u.protocol)?esc(u.href):'';}catch{return '';}}
   function renderBusinessBenchmark(){
 
     if(!businessData){
@@ -5040,6 +3927,7 @@
       {
         label:
           "Общо",
+        code: "total",
 
         value:
           total
@@ -5048,6 +3936,7 @@
       {
         label:
           "10 до 49",
+        code: "small_10_49",
 
         value:
           small
@@ -5056,6 +3945,7 @@
       {
         label:
           "50 до 249",
+        code: "medium_50_249",
 
         value:
           medium
@@ -5064,6 +3954,7 @@
       {
         label:
           "250+",
+        code: "large_250_plus",
 
         value:
           large
@@ -5072,18 +3963,7 @@
     ];
 
 
-    const max =
-      Math.max(
-        ...rows
-          .map(
-            item =>
-              item.value
-          )
-          .filter(
-            safe
-          ),
-        0
-      );
+    const max = 100;
 
 
     $("businessBenchmark").innerHTML = `
@@ -5091,22 +3971,22 @@
       <div class="benchmark-banner">
 
         <strong>
-          ${indicator.label}
+          ${esc(indicator.label)}
         </strong>
 
         <p>
           ${
-            indicator.dimension ||
-            "Организационен benchmark"
+            esc(indicator.dimension ||
+            "Организационен benchmark")
           }
 
-          · ${indicator.year} г.
+          · ${esc(indicator.year)} г.
 
           ${
             indicator.reference_note
             ? (
                 "<br>" +
-                indicator.reference_note
+                esc(indicator.reference_note)
               )
             : ""
           }
@@ -5257,7 +4137,7 @@
             .map(
               item => `
 
-                <div class="bar-row">
+                <div class="bar-row ${item.code === selectedSize ? "selected-size" : ""}">
 
                   <div class="bar-label">
                     ${item.label}
@@ -5273,9 +4153,7 @@
                           safe(item.value) &&
                           max
                           ? (
-                              item.value /
-                              max *
-                              100
+                              Math.max(0, Math.min(100, item.value))
                             )
                           : 0
                         }%
@@ -5309,6 +4187,7 @@
       </div>
 
 
+      <div class="bar-scale" aria-hidden="true"><span>0%</span><span>50%</span><span>100%</span></div>
       <div class="note">
 
         <div class="note-icon">
@@ -5351,12 +4230,12 @@
 
 
       ${
-        indicator.source_url
+        sourceURL(indicator.source_url)
         ? `
 
             <a
               class="source-link"
-              href="${indicator.source_url}"
+              href="${sourceURL(indicator.source_url)}"
               target="_blank"
               rel="noopener"
             >
@@ -5392,8 +4271,9 @@
       }
 
 
-      businessData =
-        await response.json();
+      const payload = await response.json();
+      if(!Array.isArray(payload.indicators) || !payload.indicators.length || payload.indicators.some(i=>!i || typeof i.code!=='string' || !i.values || typeof i.values!=='object')) throw new Error('Invalid indicators');
+      businessData = payload;
 
 
       businessIndicator.innerHTML =
@@ -5516,6 +4396,7 @@
       );
 
 
+      businessData = null;
       renderBusinessBenchmark();
 
     }
@@ -5529,8 +4410,5 @@
 })();
 
 </script>
-
-
 </body>
-
 </html>
