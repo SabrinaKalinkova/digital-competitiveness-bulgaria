@@ -1,26 +1,14 @@
 <!DOCTYPE html>
+
 <html lang="bg">
-
 <head>
-
-  <meta charset="UTF-8">
-
-  <meta
-    name="viewport"
-    content="width=device-width, initial-scale=1.0"
-  >
-
-  <title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>
     Секторен анализ | Дигитална конкурентоспособност на България
   </title>
-
-  <meta
-    name="description"
-    content="Интерактивен секторен анализ на 21 икономически дейности по A*21 и NACE Rev. 2 за България в рамките на научноизследователски проект № 6/2024."
-  >
-
-
-  <style>
+<meta content="Интерактивен секторен анализ на 21 икономически дейности по A*21 и NACE Rev. 2 за България в рамките на научноизследователски проект № 6/2024." name="description"/>
+<style>
 
     :root {
 
@@ -3166,1358 +3154,494 @@
 
     }
 
-  </style>
-
+  
+/* Compact visual layout – same project identity */
+:root{--max-width:1320px;--navy:#192e49;--navy-dark:#132039;--blue:#3455a3;--cyan:#327e98;--turquoise:#6ec7bd;--muted:#536879;--background:#f4f7fa;}
+.page-hero{background:linear-gradient(116deg,#132039,#1d3552 60%,#30516c);}.page-hero-inner{min-height:0;padding:36px 0;gap:40px;grid-template-columns:1.15fr .85fr}.page-hero h1{font-size:clamp(34px,4vw,53px);margin-bottom:12px;letter-spacing:-1.3px}.hero-description{font-size:16px;line-height:1.55}.hero-eyebrow{margin-bottom:10px}.hero-card{padding:16px;border-radius:15px}.hero-card-label{font-size:11px;margin-bottom:8px}.hero-stat{min-height:0;padding:10px 12px}.hero-stat strong{font-size:25px}.hero-stat span{font-size:12px}.jump-links,.next-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.jump-links a{border:1px solid #718a9f;border-radius:7px;padding:7px 10px;color:#eaf5f8;font-size:13px;font-weight:700}.jump-links a:hover{background:#36536c}.next-links a{color:var(--blue);font-size:14px;font-weight:700;padding:8px 0;margin-right:15px;text-decoration:underline;text-underline-offset:3px}
+.standard-section{padding:34px 0;scroll-margin-top:94px}.section-title{font-size:clamp(24px,2.7vw,34px);max-width:none;letter-spacing:-.7px}.section-label{font-size:11px;margin-bottom:5px}.section-description{margin-top:7px;font-size:14px;max-width:1100px;line-height:1.55}.inline-note{font-size:13px;color:var(--muted);margin-top:9px;line-height:1.55}.shell,.history-shell{margin-top:17px;border-radius:15px}.toolbar{padding:15px 19px;gap:12px}.control label{font-size:11px;color:var(--muted)}.control select{font-size:14px;min-height:42px;min-width:0}.control{min-width:0}.shell-main,.history-shell{padding:19px}.passport-toggle{padding:12px 19px}.passport-toggle strong{font-size:14px}.passport-toggle small,.passport-note,.source-link{font-size:13px}.passport-body{padding:0 19px 16px}.passport-item span{font-size:11px;color:var(--muted)}.passport-item strong{font-size:13px;overflow-wrap:anywhere}.selection-title{margin-bottom:14px}.selection-title h3{font-size:23px;line-height:1.35}.selection-title p{font-size:14px}.selection-title .code,.phase-badge{font-size:11px}.kpi-grid,.compare-kpis,.stat-grid{gap:9px;margin-bottom:16px;grid-template-columns:repeat(5,minmax(0,1fr))}.kpi,.compare-kpi,.stat{padding:12px;min-width:0}.kpi span,.compare-kpi span,.stat span{font-size:11px;color:var(--muted);line-height:1.35}.kpi strong,.compare-kpi strong,.stat strong{font-size:clamp(16px,1.5vw,22px);overflow-wrap:anywhere}.kpi small,.stat small{font-size:12px}.visual-grid,.dependency-visual-grid{gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}.card{padding:15px}.card-head strong{font-size:17px}.card-head span{font-size:12px}.svg-wrap{min-height:245px}.svg-wrap svg{height:auto;min-height:245px;max-height:330px}.svg-wrap svg text{font-size:11px!important;fill:#536879}.comparison-list{max-height:300px;gap:4px}.comparison-row{width:100%;border:1px solid transparent;background:white;text-align:left;cursor:pointer;padding:5px;border-radius:5px;grid-template-columns:23px minmax(85px,1fr) minmax(50px,1fr) minmax(76px,.75fr);gap:6px}.comparison-row.selected-sector{background:#eaf4f6;border-color:#a9cdd5}.comparison-row:hover{border-color:var(--cyan)}.comparison-row .name,.comparison-row .code,.comparison-row .value{font-size:12px}.comparison-row .value{overflow-wrap:anywhere}.track,.year-track{position:relative;height:12px}.bar-negative{background:#a15151!important}.zero-line{position:absolute;height:100%;left:50%;border-left:1px solid #536879}.missing-bar{position:absolute;inset:0;text-align:center;color:#536879;font-size:10px;line-height:12px}.metric-panel{margin-top:16px;padding-top:12px}.metric-panel summary{font-weight:700;color:var(--blue);cursor:pointer;padding:9px 0}.metric-head{margin:12px 0}.metric-head span,.metric-group h5{font-size:12px}.metric-name,.metric-value.na{font-size:12px}.metric-card{padding:11px}.metric-value{font-size:17px}.year-bars{padding:12px;margin-bottom:16px}.year-label,.year-value{font-size:13px}.data-table th,.data-table td,.history-table th,.history-table td,.observation-table th,.observation-table td{font-size:12px;padding:9px 10px}.history-table{min-width:1150px}.history-current{padding:14px;margin-bottom:15px}.history-current span,.history-current small,.history-meta span,.history-card .dim{font-size:11px}.history-card summary strong{font-size:15px}.history-body td,.history-body th{font-size:12px}.history-body{overflow-x:auto}.history-grid{gap:10px;margin-top:15px}.causality,.interpret p,.equation span,.interpret span{font-size:13px}.equation strong{font-size:16px}.causality{padding:13px;margin-top:12px}.positive,.negative{color:var(--navy)!important}.empty,.load-error{font-size:14px}.footer-project p,.footer-links a{font-size:12px}footer{padding:30px 0 20px}.compact-end{padding:25px 0}.mobile-menu{max-height:calc(100dvh - 70px);overflow-y:auto}a:focus-visible,button:focus-visible,summary:focus-visible,select:focus-visible{outline:2px solid #327e98;outline-offset:3px}
+@media(max-width:1100px){.kpi-grid,.compare-kpis,.stat-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:950px){.page-hero-inner,.visual-grid,.dependency-visual-grid{grid-template-columns:1fr;gap:14px}.page-hero-inner{padding:28px 0}.hero-stats{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:700px){.standard-section{padding:25px 0;scroll-margin-top:80px}.brand{min-width:0;flex-shrink:1;gap:8px}.brand-text strong{font-size:12px;overflow-wrap:anywhere}.logo-mark,.mobile-toggle{flex-shrink:0}.navbar{gap:12px;min-height:70px}.page-hero h1{font-size:34px}.hero-stats,.kpi-grid,.compare-kpis,.stat-grid,.metric-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.shell-main,.history-shell,.toolbar{padding:12px}.card{padding:10px}.comparison-row{grid-template-columns:19px minmax(65px,1fr) minmax(30px,.8fr) minmax(60px,.8fr)}.comparison-row .value,.comparison-row .name{font-size:11px}.passport-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.history-current{gap:8px}.observation-scroll{overflow:auto}.footer-grid{gap:20px}.kpi strong,.stat strong,.compare-kpi strong{font-size:17px}.svg-wrap svg{min-height:160px}.svg-wrap{min-height:160px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
-
-
 <body>
-
-
 <!-- =========================================================
      HEADER
 ========================================================= -->
-
-
 <header>
-
-  <div class="container navbar">
-
-
-    <a
-      href="index.html"
-      class="brand"
-      aria-label="Начална страница"
-    >
-
-      <div
-        class="logo-mark"
-        aria-hidden="true"
-      >
-
-        <span></span>
-        <span></span>
-        <span></span>
-        <span></span>
-
-      </div>
-
-
-      <div class="brand-text">
-
-        <strong>
-          Дигитална<br>
+<div class="container navbar">
+<a aria-label="Начална страница" class="brand" href="index.html">
+<div aria-hidden="true" class="logo-mark">
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+</div>
+<div class="brand-text">
+<strong>
+          Дигитална<br/>
           конкурентоспособност
         </strong>
-
-        <small>
+<small>
           на социално-икономическата система на България
         </small>
-
-      </div>
-
-    </a>
-
-
-    <nav
-      class="desktop-nav"
-      aria-label="Основна навигация"
-    >
-
-      <a href="index.html">
+</div>
+</a>
+<nav aria-label="Основна навигация" class="desktop-nav">
+<a href="index.html">
         Начало
       </a>
-
-      <a href="about.html">
+<a href="about.html">
         За проекта
       </a>
-
-      <a href="methodology.html">
+<a href="methodology.html">
         Методология
       </a>
-
-
-      <div class="nav-dropdown active">
-
-        <button
-          type="button"
-          aria-haspopup="true"
-        >
+<div class="nav-dropdown active">
+<button aria-haspopup="true" type="button">
 
           Данни и анализи
 
           <span class="dropdown-arrow">
             ▼
           </span>
-
-        </button>
-
-
-        <div class="dropdown-menu">
-
-          <a href="data-indices.html">
+</button>
+<div class="dropdown-menu">
+<a href="data-indices.html">
             Данни и измерители
           </a>
-
-          <a href="national.html">
+<a href="national.html">
             Национален анализ
           </a>
-
-          <a href="regions.html">
+<a href="regions.html">
             Регионален анализ
           </a>
-
-          <a
-            href="sectors.html"
-            class="active"
-          >
+<a class="active" href="sectors.html">
             Секторен анализ
           </a>
-
-          <a href="organizations.html">
+<a href="organizations.html">
             Организационен анализ
           </a>
-
-          <a href="benchmark.html">
+<a href="benchmark.html">
             European Benchmark
           </a>
-
-        </div>
-
-      </div>
-
-
-      <a href="results.html">
+</div>
+</div>
+<a href="results.html">
         Резултати
       </a>
-
-      <a href="publications.html">
+<a href="publications.html">
         Публикации
       </a>
-
-      <a href="team.html">
+<a href="team.html">
         Екип
       </a>
-
-    </nav>
-
-
-    <div class="language">
+</nav>
+<div class="language">
       BG | EN
     </div>
-
-
-    <button
-      class="mobile-toggle"
-      id="mobileToggle"
-      type="button"
-      aria-label="Отвори меню"
-      aria-expanded="false"
-    >
+<button aria-expanded="false" aria-label="Отвори меню" class="mobile-toggle" id="mobileToggle" type="button">
       ☰
     </button>
-
-  </div>
-
-
-  <div
-    class="mobile-menu"
-    id="mobileMenu"
-  >
-
-    <a href="index.html">
+</div>
+<div class="mobile-menu" id="mobileMenu">
+<a href="index.html">
       Начало
     </a>
-
-    <a href="about.html">
+<a href="about.html">
       За проекта
     </a>
-
-    <a href="methodology.html">
+<a href="methodology.html">
       Методология
     </a>
-
-
-    <div class="mobile-group-label">
+<div class="mobile-group-label">
       Данни и анализи
     </div>
-
-
-    <a
-      class="mobile-sub"
-      href="data-indices.html"
-    >
+<a class="mobile-sub" href="data-indices.html">
       Данни и измерители
     </a>
-
-    <a
-      class="mobile-sub"
-      href="national.html"
-    >
+<a class="mobile-sub" href="national.html">
       Национален анализ
     </a>
-
-    <a
-      class="mobile-sub"
-      href="regions.html"
-    >
+<a class="mobile-sub" href="regions.html">
       Регионален анализ
     </a>
-
-    <a
-      class="mobile-sub active"
-      href="sectors.html"
-    >
+<a class="mobile-sub active" href="sectors.html">
       Секторен анализ
     </a>
-
-    <a
-      class="mobile-sub"
-      href="organizations.html"
-    >
+<a class="mobile-sub" href="organizations.html">
       Организационен анализ
     </a>
-
-    <a
-      class="mobile-sub"
-      href="benchmark.html"
-    >
+<a class="mobile-sub" href="benchmark.html">
       European Benchmark
     </a>
-
-
-    <a href="results.html">
+<a href="results.html">
       Резултати
     </a>
-
-    <a href="publications.html">
+<a href="publications.html">
       Публикации
     </a>
-
-    <a href="team.html">
+<a href="team.html">
       Екип
     </a>
-
-  </div>
-
+</div>
 </header>
-
-
 <main>
-
-
 <!-- =========================================================
      HERO
 ========================================================= -->
-
-
 <section class="page-hero">
-
-  <div class="container page-hero-inner">
-
-
-    <div>
-
-      <div class="hero-eyebrow">
+<div class="container page-hero-inner">
+<div>
+<div class="hero-eyebrow">
         Аналитично равнище 03
       </div>
-
-
-      <h1>
+<h1>
         Секторен анализ
       </h1>
-
-
-      <p class="hero-description">
-        Секторният разрез проследява
-        структурните,
-        трудовите,
-        инвестиционните
-        и цифровите характеристики
-        на 21 икономически дейности
-        в България.
-        Анализът позволява
-        проследяване на динамиката,
-        сравнение между сектори
-        и изследване
-        на статистически зависимости.
-      </p>
-
-    </div>
-
-
-    <aside class="hero-card">
-
-      <div class="hero-card-label">
-        A*21 секторен панел
-      </div>
-
-
-      <div class="hero-stats">
-
-
-        <div class="hero-stat">
-
-          <strong>
+<p class="hero-description">Интерактивен анализ на икономическите, трудовите, инвестиционните и дигиталните характеристики на 21 икономически дейности в България.</p><nav aria-label="Аналитични модули" class="jump-links"><a href="#sectorExplorer">Секторен профил</a><a href="#yearComparison">Сравнение във времето</a><a href="#dependencyAnalysis">Зависимости</a><a href="#historicalData">Исторически данни</a></nav>
+</div>
+<aside class="hero-card">
+<div class="hero-card-label">Обхват на секторната база</div>
+<div class="hero-stats">
+<div class="hero-stat">
+<strong>
             21
           </strong>
-
-          <span>
+<span>
             икономически дейности
             A до U
           </span>
-
-        </div>
-
-
-        <div class="hero-stat">
-
-          <strong>
+</div>
+<div class="hero-stat">
+<strong>
             29
           </strong>
-
-          <span>
+<span>
             показателя
             в секторната рамка
           </span>
-
-        </div>
-
-
-        <div class="hero-stat">
-
-          <strong>
+</div>
+<div class="hero-stat">
+<strong>
             2010
           </strong>
-
-          <span>
+<span>
             начало на общия
             времеви хоризонт
           </span>
-
-        </div>
-
-
-        <div class="hero-stat">
-
-          <strong>
+</div>
+<div class="hero-stat">
+<strong>
             2025
           </strong>
-
-          <span>
+<span>
             последна година
             в текущия панел
           </span>
-
-        </div>
-
-
-      </div>
-
-    </aside>
-
-  </div>
-
+</div>
+</div>
+</aside>
+</div>
 </section>
-
-
 <!-- =========================================================
      ANALYTICAL FRAME
 ========================================================= -->
 
-
-<section class="standard-section">
-
-  <div class="container">
-
-
-    <div class="section-label">
-      Аналитична рамка
-    </div>
-
-
-    <h2 class="section-title">
-      Какво измерва секторният анализ?
-    </h2>
-
-
-    <p class="section-description">
-      Икономическите дейности
-      се разглеждат чрез система
-      от взаимно допълващи се показатели.
-      Различните мерни единици
-      и различното статистическо покритие
-      не позволяват механичното им обединяване
-      в общ универсален секторен рейтинг.
-    </p>
-
-
-    <div class="frame-grid">
-
-
-      <article class="frame-card">
-
-        <div class="frame-code">
-          S01 / ИКОНОМИЧЕСКА БАЗА
-        </div>
-
-        <h3>
-          Производство и производителност
-        </h3>
-
-        <p>
-          Брутна добавена стойност,
-          заетост,
-          отработени часове,
-          производителност
-          и инвестиционен контекст.
-        </p>
-
-      </article>
-
-
-      <article class="frame-card">
-
-        <div class="frame-code">
-          S02 / ДИГИТАЛНА ИНТЕНЗИВНОСТ
-        </div>
-
-        <h3>
-          Използване на цифрови технологии
-        </h3>
-
-        <p>
-          Интернет,
-          cloud,
-          ERP,
-          CRM,
-          BI,
-          IoT,
-          AI,
-          data analytics
-          и електронна търговия.
-        </p>
-
-      </article>
-
-
-      <article class="frame-card">
-
-        <div class="frame-code">
-          S03 / ЧОВЕШКИ КАПИТАЛ
-        </div>
-
-        <h3>
-          ИКТ специалисти и обучение
-        </h3>
-
-        <p>
-          Дял и брой на ИКТ специалистите,
-          обучение на персонала
-          и организационен капацитет
-          за работа с цифрови технологии.
-        </p>
-
-      </article>
-
-
-    </div>
-
-
-    <div class="coverage-box">
-
-      <div class="coverage-icon">
-        i
-      </div>
-
-      <div>
-
-        <strong>
-          Времевият обхват не означава пълна серия за всеки показател
-        </strong>
-
-        <p>
-          Периодът 2010 до 2025 г.
-          е общият хоризонт на секторната база.
-          Наличността зависи
-          от конкретния показател,
-          икономическата дейност
-          и статистическата година.
-          Липсващите стойности
-          не се заменят с нула
-          и не се интерполират автоматично.
-        </p>
-
-      </div>
-
-    </div>
-
-
-  </div>
-
-</section>
-
-
 <!-- =========================================================
      SECTOR EXPLORER
 ========================================================= -->
-
-
-<section
-  class="standard-section section-alt"
-  id="sectorExplorer"
->
-
-  <div class="container">
-
-
-    <div class="section-label">
+<section class="standard-section section-alt" id="sectorExplorer">
+<div class="container">
+<div class="section-label">
       A*21 Sector Explorer
     </div>
-
-
-    <h2 class="section-title">
+<h2 class="section-title">
       Интерактивен секторен профил
     </h2>
-
-
-    <p class="section-description">
-      Избери икономическа дейност,
-      показател
-      и година.
-      Панелът показва
-      текущата стойност,
-      времевата динамика,
-      сравнението с останалите сектори
-      и пълния профил
-      на избраната икономическа дейност.
-    </p>
-
-
-    <div class="shell">
-
-
-      <div class="toolbar three">
-
-
-        <div class="control">
-
-          <label for="sectorSelect">
+<p class="section-description">Избери дейност, показател и година. Проследи динамиката, сравни секторите и разгледай пълния профил.</p><p class="inline-note">Периодът 2010–2025 г. е общ хоризонт, а не гаранция за пълна серия. NA означава липсващо наблюдение, не нула. Сравненията са по конкретен показател, а не общ рейтинг.</p>
+<div class="shell">
+<div class="toolbar three">
+<div class="control">
+<label for="sectorSelect">
             Икономическа дейност
           </label>
-
-          <select id="sectorSelect">
-          </select>
-
-        </div>
-
-
-        <div class="control">
-
-          <label for="indicatorSelect">
+<select id="sectorSelect">
+</select>
+</div>
+<div class="control">
+<label for="indicatorSelect">
             Показател
           </label>
-
-          <select id="indicatorSelect">
-          </select>
-
-        </div>
-
-
-        <div class="control">
-
-          <label for="yearSelect">
+<select id="indicatorSelect">
+</select>
+</div>
+<div class="control">
+<label for="yearSelect">
             Година
           </label>
-
-          <select id="yearSelect">
-          </select>
-
-        </div>
-
-
-      </div>
-
-
-      <div
-        class="passport"
-        id="passport"
-      >
-
-        <button
-          class="passport-toggle"
-          id="passportToggle"
-          type="button"
-        >
-
-          <div class="passport-left">
-
-            <div class="passport-icon">
+<select id="yearSelect">
+</select>
+</div>
+</div>
+<div class="passport" id="passport">
+<button aria-controls="passportContent" aria-expanded="false" class="passport-toggle" id="passportToggle" type="button">
+<div class="passport-left">
+<div class="passport-icon">
               i
             </div>
-
-            <div>
-
-              <strong>
+<div>
+<strong>
                 Паспорт на показателя
               </strong>
-
-              <small id="passportShort">
+<small id="passportShort">
                 Методология и източник
               </small>
-
-            </div>
-
-          </div>
-
-          <span class="passport-arrow">
+</div>
+</div>
+<span class="passport-arrow">
             ▼
           </span>
-
-        </button>
-
-
-        <div
-          class="passport-body"
-          id="passportContent"
-        >
-        </div>
-
-      </div>
-
-
-      <div
-        class="shell-main"
-        id="explorerContent"
-      >
+</button>
+<div class="passport-body" id="passportContent">
+</div>
+</div>
+<div class="shell-main" id="explorerContent">
         Зареждане...
       </div>
-
-
-    </div>
-
-  </div>
-
+</div>
+</div>
 </section>
-
-
 <!-- =========================================================
      YEAR COMPARISON
 ========================================================= -->
-
-
-<section
-  class="standard-section"
-  id="yearComparison"
->
-
-  <div class="container">
-
-
-    <div class="section-label">
+<section class="standard-section" id="yearComparison">
+<div class="container">
+<div class="section-label">
       Динамичен анализ
     </div>
-
-
-    <h2 class="section-title">
+<h2 class="section-title">
       Сравнение между години
     </h2>
-
-
-    <p class="section-description">
-      Избери две години
-      за текущия сектор.
-      При процентните показатели
-      абсолютната промяна
-      се представя
-      в процентни пункта,
-      а относителната промяна
-      в проценти.
-    </p>
-
-
-    <div class="shell">
-
-
-      <div class="toolbar two">
-
-
-        <div class="control">
-
-          <label for="baseYearSelect">
+<p class="section-description">Сравнение за текущо избраните сектор и показател. Абсолютната промяна при процентни показатели е в процентни пункта; относителната – в проценти.</p>
+<div class="shell">
+<div class="toolbar two">
+<div class="control">
+<label for="baseYearSelect">
             Базова година
           </label>
-
-          <select id="baseYearSelect">
-          </select>
-
-        </div>
-
-
-        <div class="control">
-
-          <label for="compareYearSelect">
+<select id="baseYearSelect">
+</select>
+</div>
+<div class="control">
+<label for="compareYearSelect">
             Сравнителна година
           </label>
-
-          <select id="compareYearSelect">
-          </select>
-
-        </div>
-
-
-      </div>
-
-
-      <div
-        class="shell-main"
-        id="yearCompareContent"
-      >
-      </div>
-
-
-    </div>
-
-  </div>
-
+<select id="compareYearSelect">
+</select>
+</div>
+</div>
+<div class="shell-main" id="yearCompareContent">
+</div>
+</div>
+</div>
 </section>
-
-
 <!-- =========================================================
      EUROPEAN BENCHMARK LINK
 ========================================================= -->
 
-
-<section class="standard-section section-alt">
-
-  <div class="container">
-
-
-    <div class="section-label">
-      Европейско сравнително измерение
-    </div>
-
-
-    <h2 class="section-title">
-      Секторен European Benchmark
-    </h2>
-
-
-    <p class="section-description">
-      Международното сравнение
-      е отделено от българския секторен анализ,
-      за да се разграничат
-      националната секторна динамика
-      и хармонизираното сравнение
-      с ЕС-27
-      и държавите членки.
-    </p>
-
-
-    <div class="benchmark-callout">
-
-
-      <div class="benchmark-left">
-
-        <span>
-          BG → EU27
-        </span>
-
-        <h3>
-          Един и същ сектор,
-          показател
-          и година
-        </h3>
-
-        <p>
-          Европейското сравнение
-          се извършва само когато
-          съществува хармонизирана стойност
-          за съответната комбинация.
-          Не се използват proxy стойности
-          за липсващи секторни наблюдения.
-        </p>
-
-      </div>
-
-
-      <div class="benchmark-right">
-
-        <h3>
-          European Benchmark
-        </h3>
-
-        <p>
-          В отделната страница
-          могат да бъдат сравнени
-          България,
-          официалният агрегат ЕС-27
-          и отделни държави членки.
-          Всяка позиция се отнася
-          единствено до избрания показател,
-          сектор
-          и година.
-        </p>
-
-
-        <a
-          class="benchmark-link"
-          href="benchmark.html"
-        >
-          Към European Benchmark →
-        </a>
-
-      </div>
-
-
-    </div>
-
-  </div>
-
-</section>
-
-
 <!-- =========================================================
      DEPENDENCY ANALYSIS
 ========================================================= -->
-
-
-<section
-  class="standard-section"
-  id="dependencyAnalysis"
->
-
-  <div class="container">
-
-
-    <div class="section-label">
+<section class="standard-section" id="dependencyAnalysis">
+<div class="container">
+<div class="section-label">
       Статистически зависимости
     </div>
-
-
-    <h2 class="section-title">
+<h2 class="section-title">
       Връзка между показатели
     </h2>
-
-
-    <p class="section-description">
-      Модулът позволява
-      анализ на секторни зависимости
-      между две избрани променливи.
-      Налични са анализ на нива,
-      изменения между години
-      и лагова зависимост.
-    </p>
-
-
-    <div class="shell">
-
-
-      <div class="toolbar">
-
-
-        <div class="dependency-controls">
-
-
-          <div class="control">
-
-            <label for="dependencyMode">
+<p class="section-description">Изследвай Pearson r и проста линейна регресия между две променливи по сектори: нива, относителни изменения (%) или лаг. Използват се само наличните двойки.</p>
+<div class="shell">
+<div class="toolbar">
+<div class="dependency-controls">
+<div class="control">
+<label for="dependencyMode">
               Тип анализ
             </label>
-
-            <select id="dependencyMode">
-
-              <option value="levels">
+<select id="dependencyMode">
+<option value="levels">
                 Нива в една година
               </option>
-
-              <option value="changes">
+<option value="changes">
                 Изменения между години
               </option>
-
-              <option value="lag">
+<option value="lag">
                 Лагова зависимост
               </option>
-
-            </select>
-
-          </div>
-
-
-          <div class="control">
-
-            <label for="xIndicator">
-              Независима променлива X
-            </label>
-
-            <select id="xIndicator">
-            </select>
-
-          </div>
-
-
-          <div class="control">
-
-            <label for="yIndicator">
+</select>
+</div>
+<div class="control">
+<label for="xIndicator">Обясняваща променлива X</label>
+<select id="xIndicator">
+</select>
+</div>
+<div class="control">
+<label for="yIndicator">
               Зависима променлива Y
             </label>
-
-            <select id="yIndicator">
-            </select>
-
-          </div>
-
-
-        </div>
-
-
-        <div
-          class="sub-controls"
-          id="levelsControls"
-        >
-
-          <div class="control">
-
-            <label for="dependencyYear">
+<select id="yIndicator">
+</select>
+</div>
+</div>
+<div class="sub-controls" id="levelsControls">
+<div class="control">
+<label for="dependencyYear">
               Година
             </label>
-
-            <select id="dependencyYear">
-            </select>
-
-          </div>
-
-        </div>
-
-
-        <div
-          class="sub-controls hidden"
-          id="changesControls"
-        >
-
-          <div class="control">
-
-            <label for="changeBaseYear">
+<select id="dependencyYear">
+</select>
+</div>
+</div>
+<div class="sub-controls hidden" id="changesControls">
+<div class="control">
+<label for="changeBaseYear">
               Базова година
             </label>
-
-            <select id="changeBaseYear">
-            </select>
-
-          </div>
-
-
-          <div class="control">
-
-            <label for="changeCompareYear">
+<select id="changeBaseYear">
+</select>
+</div>
+<div class="control">
+<label for="changeCompareYear">
               Сравнителна година
             </label>
-
-            <select id="changeCompareYear">
-            </select>
-
-          </div>
-
-        </div>
-
-
-        <div
-          class="sub-controls hidden"
-          id="lagControls"
-        >
-
-          <div class="control">
-
-            <label for="lagXYear">
+<select id="changeCompareYear">
+</select>
+</div>
+</div>
+<div class="sub-controls hidden" id="lagControls">
+<div class="control">
+<label for="lagXYear">
               Година на X
             </label>
-
-            <select id="lagXYear">
-            </select>
-
-          </div>
-
-
-          <div class="control">
-
-            <label for="lagLength">
+<select id="lagXYear">
+</select>
+</div>
+<div class="control">
+<label for="lagLength">
               Лаг
             </label>
-
-            <select id="lagLength">
-
-              <option value="1">
+<select id="lagLength">
+<option value="1">
                 +1 година
               </option>
-
-              <option value="2">
+<option value="2">
                 +2 години
               </option>
-
-              <option value="3">
+<option value="3">
                 +3 години
               </option>
-
-            </select>
-
-          </div>
-
-
-        </div>
-
-
-      </div>
-
-
-      <div
-        class="shell-main"
-        id="dependencyContent"
-      >
-      </div>
-
-
-    </div>
-
-
-    <div class="causality">
-
-      <strong>
-        Корелация ≠ причинност.
-      </strong>
-
-      Корелационният коефициент
-      и простата линейна регресия
-      описват статистическа асоциация
-      между секторните наблюдения.
-      Те не идентифицират
-      самостоятелно причинно-следствен ефект.
-
-    </div>
-
-
-  </div>
-
+</select>
+</div>
+</div>
+</div>
+<div class="shell-main" id="dependencyContent">
+</div>
+</div>
+<div class="causality">Корелация ≠ причинност. Моделът е изследователски: p-стойностите са номинални, без корекция за множество сравнения; възможни са влияния на трети фактори, размер на сектора и крайни наблюдения. При лаг се сравняват X(t) и Y(t+k), а не се доказва причинен ефект.</div>
+</div>
 </section>
-
-
 <!-- =========================================================
      HISTORICAL DATA
 ========================================================= -->
-
-
-<section
-  class="standard-section section-alt"
-  id="historicalData"
->
-
-  <div class="container">
-
-
-    <div class="section-label">
+<section class="standard-section section-alt" id="historicalData">
+<div class="container">
+<div class="section-label">
       Исторически данни
     </div>
-
-
-    <h2 class="section-title">
+<h2 class="section-title">
       Секторни показатели от 2010 до 2019 г.
     </h2>
-
-
-    <p class="section-description">
-      Историческият модул показва
-      само действително наличните
-      числови наблюдения
-      за избрания сектор.
-      Методологичните разриви
-      не се прикриват
-      чрез интерполация,
-      backcasting
-      или автоматични proxy стойности.
-    </p>
-
-
-    <div class="history-shell">
-
-      <div id="historyContent">
+<p class="section-description">Действително налични наблюдения за избрания сектор. Не се използват интерполация, backcasting или заместващи стойности. Проверявай паспорта на показателя за методологически прекъсвания.</p>
+<div class="history-shell">
+<div id="historyContent">
         Зареждане...
       </div>
-
-    </div>
-
-
-  </div>
-
+</div>
+</div>
 </section>
-
-
 <!-- =========================================================
      INTERPRETATION
 ========================================================= -->
-
-
-<section class="standard-section">
-
-  <div class="container">
-
-
-    <div class="section-label">
-      Интерпретация
-    </div>
-
-
-    <h2 class="section-title">
-      Как да се четат секторните резултати?
-    </h2>
-
-
-    <div class="interpretation-grid">
-
-
-      <div class="interpretation-main">
-
-        <h3>
-          Ниво → динамика → сравнение → зависимости
-        </h3>
-
-        <p>
-          Секторният профил
-          показва състоянието
-          на конкретна икономическа дейност.
-          Сравнението между години
-          показва промяната във времето.
-          Сравнението между секторите
-          разкрива структурни различия,
-          а статистическият модул
-          изследва взаимовръзките
-          между показателите.
-        </p>
-
-      </div>
-
-
-      <div class="rules">
-
-
-        <div class="rule">
-
-          <strong>
-            NA не е нула
-          </strong>
-
-          <p>
-            Липсваща,
-            непубликувана
-            или несъпоставима стойност
-            не се интерпретира
-            като отсъствие на явлението.
-          </p>
-
-        </div>
-
-
-        <div class="rule">
-
-          <strong>
-            Пр.п. ≠ %
-          </strong>
-
-          <p>
-            При процентните показатели
-            абсолютната промяна
-            е в процентни пункта,
-            а относителната промяна
-            е в проценти.
-          </p>
-
-        </div>
-
-
-        <div class="rule">
-
-          <strong>
-            Периодът е показателно специфичен
-          </strong>
-
-          <p>
-            Не всеки показател
-            има наблюдения
-            за всички години
-            от 2010 до 2025 г.
-          </p>
-
-        </div>
-
-
-        <div class="rule">
-
-          <strong>
-            Съпоставимост преди изчисление
-          </strong>
-
-          <p>
-            Различията
-            в дефиниции,
-            методология
-            и секторно покритие
-            се отчитат
-            преди анализа.
-          </p>
-
-        </div>
-
-
-      </div>
-
-
-    </div>
-
-  </div>
-
-</section>
-
 
 <!-- =========================================================
      FINAL CTA
 ========================================================= -->
 
-
-<section class="final-cta">
-
-  <div class="container final-cta-inner">
-
-
-    <div>
-
-      <h2>
-        Следващо аналитично равнище:
-        организациите
-      </h2>
-
-      <p>
-        Организационният анализ
-        преминава от икономическите дейности
-        към вътрешните ресурси,
-        способности,
-        използване на технологии
-        и резултати
-        на организационно равнище.
-      </p>
-
-    </div>
-
-
-    <a
-      class="btn"
-      href="organizations.html"
-    >
-      Към организационния анализ
-    </a>
-
-
-  </div>
-
-</section>
-
-
-</main>
-
-
+<section class="standard-section compact-end"><div class="container"><h2 class="section-title">Продължи анализа</h2><p class="inline-note">Европейските сравнения използват хармонизирани стойности за конкретен сектор, показател и година. Не се използват proxy стойности.</p><div class="next-links"><a href="benchmark.html">Европейско сравнение →</a><a href="organizations.html">Организационен анализ →</a><a href="data-indices.html">Данни и измерители →</a></div></div></section></main>
 <!-- =========================================================
      FOOTER
 ========================================================= -->
-
-
 <footer>
-
-  <div class="container">
-
-
-    <div class="footer-grid">
-
-
-      <div class="footer-project">
-
-        <strong>
+<div class="container">
+<div class="footer-grid">
+<div class="footer-project">
+<strong>
           Университет за национално и световно стопанство
         </strong>
-
-        <p>
+<p>
           Научноизследователски проект № 6/2024
-          <br>
+          <br/>
           „Дигитална конкурентоспособност
           на социално-икономическата система на България“
         </p>
-
-      </div>
-
-
-      <div class="footer-links">
-
-        <a href="index.html">
+</div>
+<div class="footer-links">
+<a href="index.html">
           Начало
         </a>
-
-        <a href="about.html">
+<a href="about.html">
           За проекта
         </a>
-
-        <a href="methodology.html">
+<a href="methodology.html">
           Методология
         </a>
-
-        <a href="data-indices.html">
+<a href="data-indices.html">
           Данни и измерители
         </a>
-
-        <a href="national.html">
+<a href="national.html">
           Национален анализ
         </a>
-
-        <a href="regions.html">
+<a href="regions.html">
           Регионален анализ
         </a>
-
-        <a href="sectors.html">
+<a href="sectors.html">
           Секторен анализ
         </a>
-
-        <a href="organizations.html">
+<a href="organizations.html">
           Организационен анализ
         </a>
-
-        <a href="benchmark.html">
+<a href="benchmark.html">
           European Benchmark
         </a>
-
-        <a href="results.html">
+<a href="results.html">
           Резултати
         </a>
-
-        <a href="publications.html">
+<a href="publications.html">
           Публикации
         </a>
-
-        <a href="team.html">
+<a href="team.html">
           Екип
         </a>
-
-      </div>
-
-
-    </div>
-
-
-    <div class="copyright">
+</div>
+</div>
+<div class="copyright">
       © 2026 Дигитална конкурентоспособност
       на социално-икономическата система на България
     </div>
-
-
-  </div>
-
+</div>
 </footer>
-
-
 <script>
 
 (function(){
@@ -4680,9 +3804,8 @@
     "click",
     function(){
 
-      els.passport.classList.toggle(
-        "open"
-      );
+      const opened=els.passport.classList.toggle("open");
+      els.passportToggle.setAttribute("aria-expanded",String(opened));
 
     }
   );
@@ -5304,7 +4427,7 @@
       );
 
 
-    if(valid.length < 2){
+    if(valid.length < 1){
 
       return `
         <div class="empty">
@@ -5462,17 +4585,15 @@
         .join("");
 
 
-    const pointsString =
-      valid
-        .map(
-          point =>
-            (
-              X(point.year) +
-              "," +
-              Y(point.value)
-            )
-        )
-        .join(" ");
+    const segments = [];
+    let run = [];
+    for (const point of points) {
+      if (!safe(point.value)) { if (run.length) segments.push(run); run = []; continue; }
+      if (run.length && point.year !== run[run.length-1].year + 1) { segments.push(run); run = []; }
+      run.push(point);
+    }
+    if (run.length) segments.push(run);
+    const lineSegments = segments.filter(s => s.length > 1).map(s => `<polyline points="${s.map(p=>X(p.year)+','+Y(p.value)).join(' ')}" fill="none" stroke="#2457c5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></polyline>`).join('');
 
 
     const markers =
@@ -5542,14 +4663,7 @@
 
           ${grid}
 
-          <polyline
-            points="${pointsString}"
-            fill="none"
-            stroke="#2457c5"
-            stroke-width="3"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          ></polyline>
+          ${lineSegments}
 
           ${markers}
           ${labels}
@@ -5568,6 +4682,13 @@
   ========================================================= */
 
 
+  function signedBar(val, max, signed, className) {
+    if (!safe(val)) return '<span class="missing-bar">NA</span>';
+    const fraction = max ? Math.abs(val)/max*100 : 0;
+    const width = signed ? fraction/2 : fraction;
+    const left = signed ? (val < 0 ? 50-width : 50) : 0;
+    return `<div class="${className}${val<0?' bar-negative':''}" style="position:absolute;left:${left}%;width:${width}%"></div>${signed?'<i class="zero-line" aria-hidden="true"></i>':''}`;
+  }
   function sectorComparison(
     code,
     year,
@@ -5637,7 +4758,7 @@
             .map(
               item => `
 
-                <div class="comparison-row">
+                <button type="button" class="comparison-row ${item.code===els.sector.value?'selected-sector':''}" data-sector="${item.code}" aria-pressed="${item.code===els.sector.value}">
 
                   <div class="code">
                     ${item.code}
@@ -5650,31 +4771,13 @@
                     ${item.name}
                   </div>
 
-                  <div class="track">
-
-                    <div
-                      class="bar"
-                      style="
-                        width:
-                        ${
-                          max
-                          ? (
-                              Math.abs(item.value) /
-                              max *
-                              100
-                            )
-                          : 0
-                        }%
-                      "
-                    ></div>
-
-                  </div>
+                  <div class="track">${signedBar(item.value, max, values.some(v=>v.value<0), "bar")}</div>
 
                   <div class="value">
                     ${fmtCompact(item.value, ind.unit)}
                   </div>
 
-                </div>
+                </button>
 
               `
             )
@@ -5969,7 +5072,7 @@
         <div class="kpi">
 
           <span>
-            Абсолютна промяна
+            Абсолютна промяна (цялата серия)
           </span>
 
           <strong>
@@ -5986,7 +5089,7 @@
         <div class="kpi">
 
           <span>
-            Относителна промяна
+            Относителна промяна (цялата серия)
           </span>
 
           <strong>
@@ -6069,7 +5172,7 @@
             </strong>
 
             <span>
-              показват се само наличните наблюдения
+              налични наблюдения; линията се прекъсва при липсващи години
             </span>
 
           </div>
@@ -6112,7 +5215,8 @@
       </div>
 
 
-      <div class="metric-panel">
+      <details class="metric-panel">
+<summary>Пълен секторен профил · ${dataset.indicators.length} показателя</summary>
 
         <div class="metric-head">
 
@@ -6139,7 +5243,7 @@
 
         </div>
 
-      </div>
+      </details>
 
     `;
 
@@ -6384,25 +5488,7 @@
               ${year}
             </div>
 
-            <div class="year-track">
-
-              <div
-                class="year-fill"
-                style="
-                  width:
-                  ${
-                    safe(val) && max
-                    ? (
-                        Math.abs(val) /
-                        max *
-                        100
-                      )
-                    : 0
-                  }%
-                "
-              ></div>
-
-            </div>
+            <div class="year-track">${signedBar(val, max, validValues.some(v=>v<0), "year-fill")}</div>
 
             <div class="year-value">
               ${fmt(val, ind.unit)}
@@ -7020,12 +6106,7 @@
     }
 
 
-    const r =
-      sxy /
-      Math.sqrt(
-        sxx *
-        syy
-      );
+    const r = Math.max(-1, Math.min(1, sxy / Math.sqrt(sxx * syy)));
 
 
     const slope =
@@ -7713,10 +6794,7 @@
       );
 
 
-    if(
-      !model ||
-      points.length < 5
-    ){
+    if(points.length < 5){
 
       els.dependency.innerHTML = `
 
@@ -7734,6 +6812,10 @@
     }
 
 
+    if (!model) {
+      els.dependency.innerHTML = '<div class="empty">Регресията е неопределена: поне една променлива няма вариация или изчислението е невалидно.</div>';
+      return;
+    }
     const xIndicator =
       indicator(
         els.x.value
@@ -8893,6 +7975,13 @@
   ========================================================= */
 
 
+  els.explorer.addEventListener('click', event => {
+    const row = event.target.closest('button[data-sector]');
+    if (!row) return;
+    els.sector.value = row.dataset.sector;
+    renderExplorer(); renderHistory();
+    els.explorer.querySelector('button[aria-pressed="true"]')?.focus({preventScroll:true});
+  });
   function populate(){
 
     dataset.sectors.forEach(
@@ -9019,6 +8108,8 @@
       );
 
 
+    const available = series(els.sector.value, els.indicator.value).filter(p=>safe(p.value));
+    if(available.length) els.year.value=String(available[available.length-1].year);
     /* Year comparison */
 
     els.base.value =
@@ -9263,8 +8354,5 @@
 })();
 
 </script>
-
-
 </body>
-
 </html>
