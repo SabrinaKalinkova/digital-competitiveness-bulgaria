@@ -1,26 +1,14 @@
 <!DOCTYPE html>
+
 <html lang="bg">
-
 <head>
-
-  <meta charset="UTF-8">
-
-  <meta
-    name="viewport"
-    content="width=device-width, initial-scale=1.0"
-  >
-
-  <title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>
     Регионален анализ | Дигитална конкурентоспособност на България
   </title>
-
-  <meta
-    name="description"
-    content="Регионален анализ на дигиталната готовност и дигитализацията в България по научноизследователски проект № 6/2024."
-  >
-
-
-  <style>
+<meta content="Регионален анализ на дигиталната готовност и дигитализацията в България по научноизследователски проект № 6/2024." name="description"/>
+<style>
 
     :root {
 
@@ -2417,798 +2405,374 @@
 
     }
 
-  </style>
-
+  
+/* Compact regional analytical layout */
+:root{--max-width:1260px;--navy:#192e49;--muted:#536879;--cyan:#327d96;--turquoise:#6bc5bb;}
+html{scroll-padding-top:96px;}body{font-size:15px;}a:focus-visible,button:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:3px solid #347ba4;outline-offset:3px;}
+.page-hero{background:linear-gradient(115deg,#132039,#1e3652 60%,#30516c);}.page-hero-inner{min-height:0;padding:40px 0;gap:40px;grid-template-columns:1.15fr .85fr;}.page-hero h1{font-size:clamp(34px,4vw,53px);letter-spacing:-1.3px;margin-bottom:12px;}.hero-description{font-size:16px;line-height:1.55;}.hero-eyebrow{font-size:11px;margin-bottom:11px;}.hero-card{padding:18px;border-radius:16px;}.hero-card-label{font-size:11px;margin-bottom:10px;}.hero-stat{padding:11px;}.hero-stat span{font-size:12px;}.hero-stat strong{font-size:23px;}
+.jump-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px;}.jump-links a{border:1px solid #718a9f;border-radius:7px;padding:7px 12px;color:#eaf5f8;font-size:13px;font-weight:700;}.jump-links a:hover{background:#36536c;}
+.standard-section{padding:38px 0;}.section-label{font-size:11px;margin-bottom:5px;}.section-title{font-size:clamp(24px,2.7vw,34px);letter-spacing:-.7px;max-width:none;}.section-description{margin-top:9px;max-width:1100px;font-size:14px;line-height:1.55;}
+.compare-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:18px;}.compare-card{text-align:left;display:flex;flex-direction:column;align-items:flex-start;gap:5px;border:1px solid var(--border);border-radius:14px;background:white;padding:18px 22px;cursor:pointer;color:var(--navy);}.compare-card:hover{border-color:var(--cyan);background:#f5fbfc;}.compare-card>span{font-size:11px;font-weight:800;letter-spacing:.5px;color:var(--cyan);}.compare-card>strong{font-size:35px;line-height:1.25;color:var(--positive);}.compare-card:nth-child(2)>strong{color:var(--muted);}.compare-card>b{font-size:15px;}.compare-card>small{font-size:13px;color:var(--muted);}.inline-note{font-size:13px;line-height:1.55;color:var(--muted);margin-top:10px;}
+.analysis-tabs{margin-top:18px;}.tab-button{font-size:14px;min-height:38px;}.summary-grid,.health-overview{margin-top:14px;gap:10px;}.summary-card,.health-stat{min-height:0;padding:15px;}.summary-card span,.health-stat span{min-height:30px;font-size:11px;color:var(--muted);}.summary-card strong,.health-stat strong{font-size:28px;margin-top:6px;}.summary-card p,.health-stat p{font-size:13px;margin-top:6px;}
+.ranking-panel{background:white;border:1px solid var(--border);border-radius:16px;padding:20px;margin-top:16px;}.ranking-heading{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:13px;}.ranking-heading h3,.table-heading{font-size:19px;color:var(--navy);}.ranking-heading p,.scale-note{font-size:13px;color:var(--muted);}.ranking-list{display:grid;gap:4px;}.rank-row{display:grid;grid-template-columns:170px minmax(0,1fr) 65px;gap:14px;align-items:center;border:1px solid transparent;border-radius:7px;background:white;text-align:left;padding:7px 9px;color:var(--navy);cursor:pointer;font-size:14px;}.rank-row[aria-pressed=true]{background:#eaf4f6;border-color:#b9dce1;}.rank-row:hover{border-color:var(--cyan);}.rank-row strong{text-align:right;font-variant-numeric:tabular-nums;}.rank-track{display:block;background:#e8eff3;border-radius:5px;height:13px;overflow:hidden;}.rank-track>span{display:block;height:100%;background:#90b8c8;border-radius:5px;}.rank-row[aria-pressed=true] .rank-track>span{background:#217c93;}
+.profile-layout,.health-findings{margin-top:16px;gap:14px;grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);}.profile-control,.component-panel,.health-main,.pair-list{padding:20px;min-width:0;}.profile-control p,.component-panel>p,.health-main p,.pair-list-note{font-size:13px;line-height:1.55;margin-bottom:12px;}.profile-control label{font-size:11px;color:var(--muted);}.profile-control select{font-size:14px;min-height:39px;}.selected-rdri{margin-top:14px;padding:16px;}.selected-rdri span,.selected-rdri p{font-size:12px;}.selected-rdri strong{font-size:40px;}.component-list{gap:12px;}.component-row{grid-template-columns:minmax(125px,1fr) minmax(80px,1fr) 60px;gap:10px;}.component-label strong,.component-value{font-size:13px;}.component-label span{font-size:12px;color:var(--muted);}.bar-track{height:11px;}.table-heading{margin-top:18px;}.table-wrap{margin-top:9px;}.table-wrap table{min-width:690px;}th,td{font-size:13px;padding:10px 12px;}th{font-size:11px;}.statistics-grid,.synthesis-grid{margin-top:16px;gap:10px;}.two-cards{grid-template-columns:repeat(2,minmax(0,1fr));}.statistics-card,.synthesis-card{min-height:0;padding:16px;}.statistics-code,.synthesis-code{margin-bottom:5px;font-size:10px;}.statistics-card h3,.synthesis-card h3{font-size:17px;margin-bottom:6px;}.statistics-card p,.synthesis-card p{font-size:13px;}.statistics-value{font-size:24px;margin:6px 0;}.context-note{margin-top:14px;padding:16px;}.context-note p{font-size:13px;}.context-note strong{font-size:14px;}.health-main span{font-size:11px;}.health-main h3{font-size:23px;}.pair-list-title{font-size:17px;}.pair-item{padding:9px 11px;grid-template-columns:minmax(0,1fr) 85px;gap:9px;}.pair-item strong,.pair-p{font-size:13px;}.pair-p{background:#eef2f5;color:#536879;}.final-cta{padding:25px 0;background:linear-gradient(110deg,#192e49,#30516c);}.final-cta h2{font-size:24px;}.final-cta p{font-size:14px;}footer{padding:30px 0 20px;}.footer-project p,.footer-links a{font-size:12px;}
+@media(max-width:950px){.page-hero-inner,.profile-layout,.health-findings{grid-template-columns:1fr;gap:18px;}.page-hero-inner{padding:30px 0;}.summary-grid,.health-overview{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:700px){.standard-section{padding:28px 0;}.hero-stats{grid-template-columns:repeat(2,minmax(0,1fr));}.hero-stat strong{font-size:20px;}.hero-stat span{font-size:11px;}.page-hero h1{font-size:34px;}.brand{min-width:0;flex-shrink:1;gap:8px;}.brand-text strong{font-size:12px;overflow-wrap:anywhere;}.logo-mark{flex-shrink:0;}.navbar{gap:12px;min-height:70px;}.mobile-toggle{flex-shrink:0;}.mobile-menu{max-height:calc(100dvh - 70px);overflow-y:auto;}.compare-grid,.statistics-grid,.synthesis-grid{grid-template-columns:1fr;}.summary-grid,.health-overview{grid-template-columns:repeat(2,minmax(0,1fr));}.summary-card,.health-stat{padding:11px;}.summary-card strong,.health-stat strong{font-size:23px;}.analysis-tabs{flex-direction:row;}.tab-button{padding:0 10px;}.ranking-panel{padding:12px;}.ranking-heading{display:block;}.rank-row{grid-template-columns:minmax(90px,1fr) minmax(35px,1fr) 52px;font-size:12px;gap:7px;padding:7px 4px;}.component-row{grid-template-columns:1fr 60px;}.component-label{grid-column:1/-1;}.component-value{text-align:right;}.context-note{grid-template-columns:1fr;}.context-icon{display:none;}.footer-grid{gap:20px;}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto;}}
+</style>
 </head>
-
-
 <body>
-
-
 <!-- =========================================================
      HEADER
 ========================================================= -->
-
-
 <header>
-
-  <div class="container navbar">
-
-
-    <a
-      href="index.html"
-      class="brand"
-      aria-label="Начална страница"
-    >
-
-      <div
-        class="logo-mark"
-        aria-hidden="true"
-      >
-
-        <span></span>
-        <span></span>
-        <span></span>
-        <span></span>
-
-      </div>
-
-
-      <div class="brand-text">
-
-        <strong>
-          Дигитална<br>
+<div class="container navbar">
+<a aria-label="Начална страница" class="brand" href="index.html">
+<div aria-hidden="true" class="logo-mark">
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+</div>
+<div class="brand-text">
+<strong>
+          Дигитална<br/>
           конкурентоспособност
         </strong>
-
-        <small>
+<small>
           на социално-икономическата система на България
         </small>
-
-      </div>
-
-    </a>
-
-
-    <nav
-      class="desktop-nav"
-      aria-label="Основна навигация"
-    >
-
-      <a href="index.html">
+</div>
+</a>
+<nav aria-label="Основна навигация" class="desktop-nav">
+<a href="index.html">
         Начало
       </a>
-
-      <a href="about.html">
+<a href="about.html">
         За проекта
       </a>
-
-      <a href="methodology.html">
+<a href="methodology.html">
         Методология
       </a>
-
-
-      <div class="nav-dropdown active">
-
-        <button
-          type="button"
-          aria-haspopup="true"
-        >
+<div class="nav-dropdown active">
+<button aria-haspopup="true" type="button">
 
           Данни и анализи
 
           <span class="dropdown-arrow">
             ▼
           </span>
-
-        </button>
-
-
-        <div class="dropdown-menu">
-
-          <a href="data-indices.html">
+</button>
+<div class="dropdown-menu">
+<a href="data-indices.html">
             Данни и измерители
           </a>
-
-          <a href="national.html">
+<a href="national.html">
             Национален анализ
           </a>
-
-          <a
-            href="regions.html"
-            class="active"
-          >
+<a class="active" href="regions.html">
             Регионален анализ
           </a>
-
-          <a href="sectors.html">
+<a href="sectors.html">
             Секторен анализ
           </a>
-
-          <a href="organizations.html">
+<a href="organizations.html">
             Организационен анализ
           </a>
-
-          <a href="benchmark.html">
+<a href="benchmark.html">
             European Benchmark
           </a>
-
-        </div>
-
-      </div>
-
-
-      <a href="results.html">
+</div>
+</div>
+<a href="results.html">
         Резултати
       </a>
-
-      <a href="publications.html">
+<a href="publications.html">
         Публикации
       </a>
-
-      <a href="team.html">
+<a href="team.html">
         Екип
       </a>
-
-    </nav>
-
-
-    <div class="language">
+</nav>
+<div class="language">
       BG | EN
     </div>
-
-
-    <button
-      class="mobile-toggle"
-      id="mobileToggle"
-      type="button"
-      aria-label="Отвори меню"
-      aria-expanded="false"
-    >
+<button aria-expanded="false" aria-label="Отвори меню" class="mobile-toggle" id="mobileToggle" type="button">
       ☰
     </button>
-
-  </div>
-
-
-  <div
-    class="mobile-menu"
-    id="mobileMenu"
-  >
-
-    <a href="index.html">
+</div>
+<div class="mobile-menu" id="mobileMenu">
+<a href="index.html">
       Начало
     </a>
-
-    <a href="about.html">
+<a href="about.html">
       За проекта
     </a>
-
-    <a href="methodology.html">
+<a href="methodology.html">
       Методология
     </a>
-
-
-    <div class="mobile-group-label">
+<div class="mobile-group-label">
       Данни и анализи
     </div>
-
-
-    <a
-      class="mobile-sub"
-      href="data-indices.html"
-    >
+<a class="mobile-sub" href="data-indices.html">
       Данни и измерители
     </a>
-
-    <a
-      class="mobile-sub"
-      href="national.html"
-    >
+<a class="mobile-sub" href="national.html">
       Национален анализ
     </a>
-
-    <a
-      class="mobile-sub active"
-      href="regions.html"
-    >
+<a class="mobile-sub active" href="regions.html">
       Регионален анализ
     </a>
-
-    <a
-      class="mobile-sub"
-      href="sectors.html"
-    >
+<a class="mobile-sub" href="sectors.html">
       Секторен анализ
     </a>
-
-    <a
-      class="mobile-sub"
-      href="organizations.html"
-    >
+<a class="mobile-sub" href="organizations.html">
       Организационен анализ
     </a>
-
-    <a
-      class="mobile-sub"
-      href="benchmark.html"
-    >
+<a class="mobile-sub" href="benchmark.html">
       European Benchmark
     </a>
-
-
-    <a href="results.html">
+<a href="results.html">
       Резултати
     </a>
-
-    <a href="publications.html">
+<a href="publications.html">
       Публикации
     </a>
-
-    <a href="team.html">
+<a href="team.html">
       Екип
     </a>
-
-  </div>
-
+</div>
 </header>
-
-
 <main>
-
-
 <!-- =========================================================
      HERO
 ========================================================= -->
-
-
-<section class="page-hero">
-
-  <div class="container page-hero-inner">
-
-
-    <div>
-
-      <div class="hero-eyebrow">
-        Аналитично равнище 02
-      </div>
-
-
-      <h1>
+<section class="page-hero" id="overview">
+<div class="container page-hero-inner">
+<div>
+<div class="hero-eyebrow">АНАЛИТИЧНО РАВНИЩЕ 02 · НИ-6/2024 · УНСС</div>
+<h1>
         Регионален анализ
       </h1>
-
-
-      <p class="hero-description">
-        Регионалният разрез изследва
-        териториалните различия
-        в дигиталната трансформация
-        на България.
-        Анализът е контекстуален:
-        различните изследователски направления
-        използват собствени данни,
-        показатели
-        и статистически инструменти.
-      </p>
-
-    </div>
-
-
-    <aside class="hero-card">
-
-      <div class="hero-card-label">
+<p class="hero-description">Териториалните различия в дигитализацията на образованието и здравеопазването — две емпирични перспективи с различни измерители.</p>
+<nav aria-label="В тази страница" class="jump-links"><a href="#comparison">Съпоставка</a><a data-open-tab="education" href="#regional-data">Образование</a><a data-open-tab="health" href="#regional-data">Здравеопазване</a><a href="#findings">Изводи</a></nav></div>
+<aside class="hero-card">
+<div class="hero-card-label">
         Регионален обхват
       </div>
-
-
-      <div class="hero-stats">
-
-
-        <div class="hero-stat">
-
-          <strong>
+<div class="hero-stats">
+<div class="hero-stat">
+<strong>
             6
           </strong>
-
-          <span>
+<span>
             района за планиране
             в образователния анализ
           </span>
-
-        </div>
-
-
-        <div class="hero-stat">
-
-          <strong>
+</div>
+<div class="hero-stat">
+<strong>
             4 206
           </strong>
-
-          <span>
+<span>
             наблюдения
             в образованието
           </span>
-
-        </div>
-
-
-        <div class="hero-stat">
-
-          <strong>
+</div>
+<div class="hero-stat">
+<strong>
             286
           </strong>
-
-          <span>
+<span>
             респонденти
             в здравеопазването
           </span>
-
-        </div>
-
-
-        <div class="hero-stat">
-
-          <strong>
+</div>
+<div class="hero-stat">
+<strong>
             2
           </strong>
-
-          <span>
+<span>
             емпирични регионални перспективи
           </span>
-
-        </div>
-
-
-      </div>
-
-    </aside>
-
-  </div>
-
+</div>
+</div>
+</aside>
+</div>
 </section>
-
-
 <!-- =========================================================
      PRINCIPLE
 ========================================================= -->
-
-
-<section class="standard-section">
-
-  <div class="container">
-
-
-    <div class="section-label">
-      Аналитичен принцип
-    </div>
-
-
-    <h2 class="section-title">
-      Няма един универсален
-      регионален индекс
-    </h2>
-
-
-    <p class="section-description">
-      Регионалното равнище
-      не се интерпретира
-      като обща класация
-      на шестте района.
-      Териториалните различия
-      се оценяват
-      в рамките на конкретната система,
-      за която са налични
-      подходящи емпирични данни.
-    </p>
-
-
-    <div class="principle-box">
-
-
-      <div class="principle-left">
-
-        <span>
-          Regional perspective
-        </span>
-
-        <h3>
-          Територията е контекст,
-          а не самостоятелно обяснение
-        </h3>
-
-        <p>
-          Регионалното местоположение
-          може да бъде свързано
-          с различия в дигитализацията,
-          но наблюдаваните резултати
-          зависят и от инфраструктура,
-          човешки капитал,
-          организационни способности
-          и други социално-икономически условия.
-        </p>
-
-      </div>
-
-
-      <div class="principle-right">
-
-
-        <div class="principle-item">
-
-          <strong>
-            Образование
-          </strong>
-
-          <p>
-            Шест района за планиране,
-            RDRI
-            и четири компонента
-            на дигиталната готовност.
-          </p>
-
-        </div>
-
-
-        <div class="principle-item">
-
-          <strong>
-            Здравеопазване
-          </strong>
-
-          <p>
-            Шест района за планиране
-            плюс отделен профил
-            за София-град
-            за целите на изследването.
-          </p>
-
-        </div>
-
-
-        <div class="principle-item">
-
-          <strong>
-            Различни инструменти
-          </strong>
-
-          <p>
-            RDRI,
-            непараметрични тестове
-            и секторно специфични
-            измерители.
-          </p>
-
-        </div>
-
-
-        <div class="principle-item">
-
-          <strong>
-            Контекстуална интерпретация
-          </strong>
-
-          <p>
-            Резултатите между направленията
-            не се сравняват
-            чрез механично общо класиране.
-          </p>
-
-        </div>
-
-
-      </div>
-
-    </div>
-
-  </div>
-
-</section>
-
-
+<section class="standard-section" id="comparison"><div class="container"><div class="section-label">Основен резултат</div><h2 class="section-title">Регионалните различия в две обществени системи</h2><div class="compare-grid"><button class="compare-card" data-open-tab="education" type="button"><span>ОБРАЗОВАНИЕ · KRUSKAL–WALLIS</span><strong>p = 0,033</strong><b>Установена статистически значима обща разлика</b><small>4 206 наблюдения · 6 района →</small></button><button class="compare-card" data-open-tab="health" type="button"><span>ЗДРАВЕОПАЗВАНЕ · KRUSKAL–WALLIS</span><strong>p = 0,122</strong><b>Не е установена статистически значима обща разлика</b><small>286 респонденти · 7 териториални групи →</small></button></div><p class="inline-note">При праг α = 0,05. Различните извадки и измерители не позволяват пряко сравнение на силата на регионалния ефект чрез p-стойностите. Не се формира универсална класация на районите.</p></div></section>
 <!-- =========================================================
      REGIONAL ANALYSIS
 ========================================================= -->
-
-
-<section class="standard-section section-alt">
-
-  <div class="container">
-
-
-    <div class="section-label">
+<section class="standard-section section-alt" id="regional-data">
+<div class="container">
+<div class="section-label">
       Емпирични разрези
     </div>
-
-
-    <h2 class="section-title">
-      Избери изследователско направление
-    </h2>
-
-
-    <p class="section-description">
-      Образованието
-      и здравеопазването
-      се представят отделно,
-      защото използват
-      различни единици на наблюдение,
-      различни измерители
-      и различна статистическа логика.
-    </p>
-
-
-    <div class="analysis-tabs">
-
-      <button
-        class="tab-button active"
-        type="button"
-        data-tab="education"
-      >
+<h2 class="section-title">Регионални профили и емпирични резултати</h2>
+<p class="section-description">Избери направление. Измерителите и единиците на наблюдение са специфични за всяко изследване.</p>
+<div aria-label="Изследователски направления" class="analysis-tabs" role="tablist">
+<button aria-controls="education" aria-selected="true" class="tab-button active" data-tab="education" id="tab-education" role="tab" tabindex="0" type="button">
         Образование
       </button>
-
-      <button
-        class="tab-button"
-        type="button"
-        data-tab="health"
-      >
+<button aria-controls="health" aria-selected="false" class="tab-button" data-tab="health" id="tab-health" role="tab" tabindex="-1" type="button">
         Здравеопазване
       </button>
-
-    </div>
-
-
-    <!-- =====================================================
+</div>
+<!-- =====================================================
          EDUCATION
     ====================================================== -->
-
-
-    <div
-      class="tab-panel active"
-      id="education"
-    >
-
-
-      <div class="summary-grid">
-
-
-        <article class="summary-card">
-
-          <span>
+<div aria-labelledby="tab-education" class="tab-panel active" id="education" role="tabpanel">
+<div class="summary-grid">
+<article class="summary-card">
+<span>
             Емпирична база
           </span>
-
-          <strong>
+<strong>
             4 206
           </strong>
-
-          <p>
+<p>
             Наблюдения,
             агрегирани
             в шест района за планиране.
           </p>
-
-        </article>
-
-
-        <article class="summary-card">
-
-          <span>
+</article>
+<article class="summary-card">
+<span>
             Най-висока публикувана RDRI стойност
           </span>
-
-          <strong>
+<strong>
             0,8791
           </strong>
-
-          <p>
+<p>
             Югозападен район.
           </p>
-
-        </article>
-
-
-        <article class="summary-card">
-
-          <span>
+</article>
+<article class="summary-card">
+<span>
             Най-ниска публикувана RDRI стойност
           </span>
-
-          <strong>
+<strong>
             0,7921
           </strong>
-
-          <p>
+<p>
             Югоизточен район.
           </p>
-
-        </article>
-
-
-        <article class="summary-card">
-
-          <span>
+</article>
+<article class="summary-card">
+<span>
             Kruskal-Wallis
           </span>
-
-          <strong>
+<strong>
             p = 0,033
           </strong>
-
-          <p>
+<p>
             Тест за различия
             в нивото на дигитализация
             между районите.
           </p>
-
-        </article>
-
-
-      </div>
-
-
-      <div class="profile-layout">
-
-
-        <div class="profile-control">
-
-          <h3>
+</article>
+</div>
+<div class="ranking-panel"><div class="ranking-heading"><div><h3>RDRI по райони за планиране</h3><p>Публикувани стойности · избери район за подробен профил.</p></div><span class="scale-note">Графична скала 0–1</span></div><div class="ranking-list" id="regionRanking"></div></div><div class="profile-layout">
+<div class="profile-control">
+<h3>
             Регионален профил
           </h3>
-
-          <p>
+<p>
             Избери район,
             за да видиш
             публикуваните стойности
             на четирите компонента
             и RDRI.
           </p>
-
-
-          <label for="regionSelect">
+<label for="regionSelect">
             Район за планиране
           </label>
-
-
-          <select id="regionSelect">
-
-            <option value="SWR">
+<select id="regionSelect">
+<option value="SWR">
               Югозападен
             </option>
-
-            <option value="SCR">
+<option value="SCR">
               Южен централен
             </option>
-
-            <option value="SER">
+<option value="SER">
               Югоизточен
             </option>
-
-            <option value="NWR">
+<option value="NWR">
               Северозападен
             </option>
-
-            <option value="NCR">
+<option value="NCR">
               Северен централен
             </option>
-
-            <option value="NER">
+<option value="NER">
               Североизточен
             </option>
-
-          </select>
-
-
-          <div class="selected-rdri">
-
-            <span>
+</select>
+<div class="selected-rdri">
+<span>
               Публикувана RDRI стойност
             </span>
-
-            <strong id="selectedRdri">
+<strong id="selectedRdri">
               0,8791
             </strong>
-
-            <p id="selectedRegionName">
+<p id="selectedRegionName">
               Югозападен район
             </p>
-
-          </div>
-
-        </div>
-
-
-        <div class="component-panel">
-
-          <h3>
+</div>
+</div>
+<div class="component-panel">
+<h3>
             Компоненти на регионалния профил
           </h3>
-
-          <p>
-            При DOI по-ниската стойност
-            означава по-ниска интензивност
-            на наблюдаваните препятствия.
-          </p>
-
-
-          <div
-            class="component-list"
-            id="componentList"
-          >
-          </div>
-
-        </div>
-
-
-      </div>
-
-
-      <div class="table-wrap">
-
-        <table>
-
-          <thead>
-
-            <tr>
-
-              <th>
+<p>Обща графична скала 0–1,2. При DOI по-ниската стойност означава по-ниска интензивност на препятствията. DII тук означава дигитална инфраструктура, а не европейския Digital Intensity Index.</p>
+<div class="component-list" id="componentList">
+</div>
+</div>
+</div>
+<h3 class="table-heading">Пълни данни по райони</h3><div aria-label="Таблица с регионалните показатели" class="table-wrap" role="region" tabindex="0">
+<table>
+<thead>
+<tr>
+<th>
                 Район
               </th>
-
-              <th>
+<th>
                 DII
               </th>
-
-              <th>
+<th>
                 DEI
               </th>
-
-              <th>
+<th>
                 DCI
               </th>
-
-              <th>
+<th>
                 DOI
               </th>
-
-              <th>
+<th>
                 RDRI
               </th>
-
-              <th>
+<th>
                 Наблюдения
               </th>
-
-            </tr>
-
-          </thead>
-
-
-          <tbody id="educationTable">
-          </tbody>
-
-        </table>
-
-      </div>
-
-
-      <div class="statistics-grid">
-
-
-        <article class="statistics-card">
-
-          <div class="statistics-code">
+</tr>
+</thead>
+<tbody id="educationTable">
+</tbody>
+</table>
+</div><p class="inline-note">Стойностите на RDRI са възпроизведени от проектната таблица, без преизчисляване. За Югоизточния район (0,7921) оригиналният код отбелязва необходимост от проверка спрямо формулата на индекса.</p>
+<div class="statistics-grid two-cards">
+<article class="statistics-card">
+<div class="statistics-code">
             EDU 01
           </div>
-
-          <h3>
-            Инфраструктурният профил не следва RDRI механично
-          </h3>
-
-          <div class="statistics-value">
+<h3>Инфраструктурата не определя сама RDRI</h3>
+<div class="statistics-value">
             DII
           </div>
-
-          <p>
+<p>
             Североизточният район
             има най-високата
             публикувана стойност
@@ -3217,51 +2781,19 @@
             обща RDRI стойност
             е в Югозападния район.
           </p>
+</article>
 
-        </article>
-
-
-        <article class="statistics-card">
-
-          <div class="statistics-code">
-            EDU 02
-          </div>
-
-          <h3>
-            Наблюдават се статистически различия
-          </h3>
-
-          <div class="statistics-value">
-            p = 0,033
-          </div>
-
-          <p>
-            Kruskal-Wallis тестът
-            за нивото на дигитализация
-            показва наличие
-            на различия
-            между поне част
-            от районите.
-          </p>
-
-        </article>
-
-
-        <article class="statistics-card">
-
-          <div class="statistics-code">
+<article class="statistics-card">
+<div class="statistics-code">
             EDU 03
           </div>
-
-          <h3>
+<h3>
             Различията са компонентно обусловени
           </h3>
-
-          <div class="statistics-value">
+<div class="statistics-value">
             4
           </div>
-
-          <p>
+<p>
             Инфраструктура,
             дигитална ангажираност,
             компетентности
@@ -3269,26 +2801,17 @@
             формират различни
             регионални профили.
           </p>
-
-        </article>
-
-
-      </div>
-
-
-      <div class="context-note">
-
-        <div class="context-icon">
+</article>
+</div>
+<div class="context-note">
+<div class="context-icon">
           i
         </div>
-
-        <div>
-
-          <strong>
+<div>
+<strong>
             RDRI е индекс за образователното изследване
           </strong>
-
-          <p>
+<p>
             Стойностите не трябва
             да се интерпретират
             като общ индекс
@@ -3299,233 +2822,127 @@
             в рамките на изследваната
             образователна система.
           </p>
-
-        </div>
-
-      </div>
-
-
-    </div>
-
-
-    <!-- =====================================================
+</div>
+</div>
+</div>
+<!-- =====================================================
          HEALTHCARE
     ====================================================== -->
-
-
-    <div
-      class="tab-panel"
-      id="health"
-    >
-
-
-      <div class="health-overview">
-
-
-        <article class="health-stat">
-
-          <span>
+<div aria-labelledby="tab-health" class="tab-panel" id="health" role="tabpanel">
+<div class="health-overview">
+<article class="health-stat">
+<span>
             Емпирична база
           </span>
-
-          <strong>
+<strong>
             286
           </strong>
-
-          <p>
+<p>
             Респонденти,
             работещи
             в здравния сектор.
           </p>
-
-        </article>
-
-
-        <article class="health-stat">
-
-          <span>
+</article>
+<article class="health-stat">
+<span>
             Териториални групи
           </span>
-
-          <strong>
+<strong>
             7
           </strong>
-
-          <p>
+<p>
             Шестте района
             плюс отделена група
             София-град.
           </p>
-
-        </article>
-
-
-        <article class="health-stat">
-
-          <span>
+</article>
+<article class="health-stat">
+<span>
             Kruskal-Wallis
           </span>
-
-          <strong>
+<strong>
             p = 0,122
           </strong>
-
-          <p>
+<p>
             Общият тест
             не установява
             статистически значима
             регионална разлика.
           </p>
-
-        </article>
-
-
-        <article class="health-stat">
-
-          <span>
+</article>
+<article class="health-stat">
+<span>
             Северозападен район
           </span>
-
-          <strong>
+<strong>
             75%
           </strong>
-
-          <p>
+<p>
             Отговорите за общо ниво
             на дигитализация
             са „средно“
             или „ниско“.
           </p>
-
-        </article>
-
-
-      </div>
-
-
-      <div class="health-findings">
-
-
-        <div class="health-main">
-
-          <span>
+</article>
+</div>
+<div class="health-findings">
+<div class="health-main">
+<span>
             Основен резултат
           </span>
-
-          <h3>
-            Географското местоположение
-            не обяснява самостоятелно
-            различията в дигитализацията
-          </h3>
-
-          <p>
-            Общият тест
-            не показва статистически значима
-            разлика между седемте
-            териториални групи.
-            Двойковите сравнения
-            обаче идентифицират
-            конкретни различия,
-            концентрирани около
-            Северозападния район.
-            Това насочва анализа
-            към комбинация
-            от географски,
-            технологични,
-            човешки
-            и организационни фактори.
-          </p>
-
-        </div>
-
-
-        <div class="pair-list">
-
-          <div class="pair-list-title">
-            Статистически значими двойкови различия
-          </div>
-
-          <div class="pair-list-note">
-            Mann-Whitney U,
-            p &lt; 0,05
-          </div>
-
-
-          <div class="pair-item">
-
-            <strong>
+<h3>Не е установена обща регионална разлика</h3>
+<p>Общият тест за седемте териториални групи дава p = 0,122. Двойковите сравнения насочват вниманието към Северозападния район, но са проучвателни при този общ резултат. Не може да се заключи, че географският фактор няма значение.</p>
+</div>
+<div class="pair-list">
+<div class="pair-list-title">Двойкови сравнения · Mann–Whitney U</div>
+<div class="pair-list-note">Отчетени p-стойности под 0,05. В предоставения код не е посочена корекция за множествени сравнения; резултатите не са потвърдителни.</div>
+<div class="pair-item">
+<strong>
               София-град
               и Северозападен район
             </strong>
-
-            <div class="pair-p">
+<div class="pair-p">
               p = 0,005
             </div>
-
-          </div>
-
-
-          <div class="pair-item">
-
-            <strong>
+</div>
+<div class="pair-item">
+<strong>
               Северозападен
               и Южен централен район
             </strong>
-
-            <div class="pair-p">
+<div class="pair-p">
               p = 0,022
             </div>
-
-          </div>
-
-
-          <div class="pair-item">
-
-            <strong>
+</div>
+<div class="pair-item">
+<strong>
               Северозападен
               и Северен централен район
             </strong>
-
-            <div class="pair-p">
+<div class="pair-p">
               p = 0,035
             </div>
-
-          </div>
-
-
-          <div class="pair-item">
-
-            <strong>
+</div>
+<div class="pair-item">
+<strong>
               Северозападен
               и Североизточен район
             </strong>
-
-            <div class="pair-p">
+<div class="pair-p">
               p = 0,003
             </div>
-
-          </div>
-
-
-        </div>
-
-
-      </div>
-
-
-      <div class="context-note">
-
-        <div class="context-icon">
+</div>
+</div>
+</div>
+<div class="context-note">
+<div class="context-icon">
           i
         </div>
-
-        <div>
-
-          <strong>
+<div>
+<strong>
             Защо София-град е отделена?
           </strong>
-
-          <p>
+<p>
             В здравното изследване
             София-град е отделена
             от останалата част
@@ -3539,67 +2956,30 @@
             а не промяна
             на официалното териториално деление.
           </p>
-
-        </div>
-
-      </div>
-
-
-    </div>
-
-
-  </div>
-
+</div>
+</div>
+</div>
+</div>
 </section>
-
-
 <!-- =========================================================
      SYNTHESIS
 ========================================================= -->
-
-
-<section class="standard-section">
-
-  <div class="container">
-
-
-    <div class="section-label">
+<section class="standard-section" id="findings">
+<div class="container">
+<div class="section-label">
       Регионален синтез
     </div>
-
-
-    <h2 class="section-title">
+<h2 class="section-title">
       Какво добавя териториалният разрез?
     </h2>
-
-
-    <p class="section-description">
-      Сравнението между образованието
-      и здравеопазването показва,
-      че регионалните различия
-      не се проявяват еднакво
-      във всички системи.
-      Затова териториалният анализ
-      трябва да се използва
-      като контекстуален инструмент,
-      а не като универсална класация.
-    </p>
-
-
-    <div class="synthesis-grid">
-
-
-      <article class="synthesis-card">
-
-        <div class="synthesis-code">
+<p class="section-description">Изводите се основават на различни емпирични бази. RDRI характеризира образованието, а не цялостната конкурентоспособност на района.</p>
+<div class="synthesis-grid">
+<article class="synthesis-card">
+<div class="synthesis-code">
           R01
         </div>
-
-        <h3>
-          Регионалният ефект зависи от системата
-        </h3>
-
-        <p>
+<h3>Регионалните резултати са контекстуални</h3>
+<p>
           Образованието показва
           статистически установими
           териториални различия,
@@ -3609,21 +2989,15 @@
           стандартния праг
           за статистическа значимост.
         </p>
-
-      </article>
-
-
-      <article class="synthesis-card">
-
-        <div class="synthesis-code">
+</article>
+<article class="synthesis-card">
+<div class="synthesis-code">
           R02
         </div>
-
-        <h3>
+<h3>
           Един показател не описва целия регионален профил
         </h3>
-
-        <p>
+<p>
           Инфраструктурата,
           човешкият капитал,
           използването на технологии
@@ -3632,21 +3006,15 @@
           различни конфигурации
           в един и същ район.
         </p>
-
-      </article>
-
-
-      <article class="synthesis-card">
-
-        <div class="synthesis-code">
+</article>
+<article class="synthesis-card">
+<div class="synthesis-code">
           R03
         </div>
-
-        <h3>
+<h3>
           Територията трябва да се свързва с други фактори
         </h3>
-
-        <p>
+<p>
           Географското местоположение
           е само една част
           от обяснението.
@@ -3656,160 +3024,87 @@
           организационен капацитет
           и социално-икономическа среда.
         </p>
-
-      </article>
-
-
-    </div>
-
-  </div>
-
+</article>
+</div>
+</div>
 </section>
-
-
 <!-- =========================================================
      FINAL CTA
 ========================================================= -->
-
-
 <section class="final-cta">
-
-  <div class="container final-cta-inner">
-
-
-    <div>
-
-      <h2>
-        От територията към икономическата структура
-      </h2>
-
-      <p>
-        Секторният анализ
-        преминава от регионалните различия
-        към 21 икономически дейности
-        и проследява
-        структурните,
-        трудовите,
-        инвестиционните
-        и цифровите характеристики
-        на българската икономика.
-      </p>
-
-    </div>
-
-
-    <a
-      class="btn"
-      href="sectors.html"
-    >
+<div class="container final-cta-inner">
+<div>
+<h2>От регионалния към секторния анализ</h2>
+<p>Продължи към интерактивния анализ на 21 икономически дейности.</p>
+</div>
+<a class="btn" href="sectors.html">
       Към секторния анализ
     </a>
-
-
-  </div>
-
+</div>
 </section>
-
-
 </main>
-
-
 <!-- =========================================================
      FOOTER
 ========================================================= -->
-
-
 <footer>
-
-  <div class="container">
-
-
-    <div class="footer-grid">
-
-
-      <div class="footer-project">
-
-        <strong>
+<div class="container">
+<div class="footer-grid">
+<div class="footer-project">
+<strong>
           Университет за национално и световно стопанство
         </strong>
-
-        <p>
+<p>
           Научноизследователски проект № 6/2024
-          <br>
+          <br/>
           „Дигитална конкурентоспособност
           на социално-икономическата система на България“
         </p>
-
-      </div>
-
-
-      <div class="footer-links">
-
-        <a href="index.html">
+</div>
+<div class="footer-links">
+<a href="index.html">
           Начало
         </a>
-
-        <a href="about.html">
+<a href="about.html">
           За проекта
         </a>
-
-        <a href="methodology.html">
+<a href="methodology.html">
           Методология
         </a>
-
-        <a href="data-indices.html">
+<a href="data-indices.html">
           Данни и измерители
         </a>
-
-        <a href="national.html">
+<a href="national.html">
           Национален анализ
         </a>
-
-        <a href="regions.html">
+<a href="regions.html">
           Регионален анализ
         </a>
-
-        <a href="sectors.html">
+<a href="sectors.html">
           Секторен анализ
         </a>
-
-        <a href="organizations.html">
+<a href="organizations.html">
           Организационен анализ
         </a>
-
-        <a href="benchmark.html">
+<a href="benchmark.html">
           European Benchmark
         </a>
-
-        <a href="results.html">
+<a href="results.html">
           Резултати
         </a>
-
-        <a href="publications.html">
+<a href="publications.html">
           Публикации
         </a>
-
-        <a href="team.html">
+<a href="team.html">
           Екип
         </a>
-
-      </div>
-
-
-    </div>
-
-
-    <div class="copyright">
+</div>
+</div>
+<div class="copyright">
       © 2026 Дигитална конкурентоспособност
       на социално-икономическата система на България
     </div>
-
-
-  </div>
-
+</div>
 </footer>
-
-
 <script>
 
 (function(){
@@ -3898,56 +3193,15 @@
     );
 
 
-  tabButtons.forEach(
-    function(button){
-
-      button.addEventListener(
-        "click",
-        function(){
-
-          const target =
-            button.dataset.tab;
-
-
-          tabButtons.forEach(
-            function(item){
-
-              item.classList.remove(
-                "active"
-              );
-
-            }
-          );
-
-
-          tabPanels.forEach(
-            function(panel){
-
-              panel.classList.remove(
-                "active"
-              );
-
-            }
-          );
-
-
-          button.classList.add(
-            "active"
-          );
-
-
-          document
-            .getElementById(target)
-            .classList.add(
-              "active"
-            );
-
-        }
-      );
-
-    }
-  );
-
+  function openTab(target, focus=false) {
+    tabButtons.forEach(b=>{const on=b.dataset.tab===target;b.classList.toggle('active',on);b.setAttribute('aria-selected',String(on));b.tabIndex=on?0:-1;if(on&&focus)b.focus();});
+    tabPanels.forEach(p=>{p.classList.toggle('active',p.id===target);});
+  }
+  tabButtons.forEach((b,i)=>{
+    b.addEventListener('click',()=>openTab(b.dataset.tab));
+    b.addEventListener('keydown',e=>{let j;if(e.key==='ArrowRight'||e.key==='ArrowDown')j=(i+1)%tabButtons.length;else if(e.key==='ArrowLeft'||e.key==='ArrowUp')j=(i+tabButtons.length-1)%tabButtons.length;else if(e.key==='Home')j=0;else if(e.key==='End')j=tabButtons.length-1;else return;e.preventDefault();openTab(tabButtons[j].dataset.tab,true);});
+  });
+  document.querySelectorAll('[data-open-tab]').forEach(el=>el.addEventListener('click',()=>{openTab(el.dataset.openTab);if(el.tagName==='BUTTON')document.getElementById('regional-data').scrollIntoView({block:'start'});}));
 
   /* =========================================================
      EDUCATION REGIONAL DATA
@@ -4219,6 +3473,7 @@
 
     const code =
       regionSelect.value;
+    document.querySelectorAll(".rank-row").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.region===code)));
 
 
     const region =
@@ -4390,6 +3645,9 @@
   );
 
 
+  const ranking=document.getElementById('regionRanking');
+  ranking.innerHTML=Object.entries(educationRegions).sort((a,b)=>b[1].rdri-a[1].rdri).map(([code,r])=>`<button type="button" class="rank-row" data-region="${code}" aria-pressed="false"><span>${r.name}</span><span class="rank-track"><span style="width:${Math.min(100,r.rdri*100)}%"></span></span><strong>${format4(r.rdri)}</strong></button>`).join('');
+  ranking.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{regionSelect.value=b.dataset.region;renderSelectedRegion();}));
   renderSelectedRegion();
   renderEducationTable();
 
@@ -4397,8 +3655,5 @@
 })();
 
 </script>
-
-
 </body>
-
 </html>
