@@ -1,26 +1,14 @@
 <!DOCTYPE html>
+
 <html lang="bg">
-
 <head>
-
-  <meta charset="UTF-8">
-
-  <meta
-    name="viewport"
-    content="width=device-width, initial-scale=1.0"
-  >
-
-  <title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>
     Национален анализ | Дигитална конкурентоспособност на България
   </title>
-
-  <meta
-    name="description"
-    content="Национален анализ на дигитализацията и дигиталната конкурентоспособност на България по научноизследователски проект № 6/2024."
-  >
-
-
-  <style>
+<meta content="Национален анализ на дигитализацията и дигиталната конкурентоспособност на България по научноизследователски проект № 6/2024." name="description"/>
+<style>
 
     :root {
 
@@ -2093,1219 +2081,512 @@
 
     }
 
-  </style>
-
+  
+/* Compact analytical layout */
+:root {--max-width:1260px;--navy:#192e49;--muted:#536879;--cyan:#327d96;--turquoise:#6bc5bb;}
+html {scroll-padding-top:96px;} body {font-size:15px;} a:focus-visible,button:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:3px solid #347ba4;outline-offset:3px;}
+.page-hero {background:linear-gradient(115deg,#132039,#1e3652 60%,#30516c);}
+.page-hero-inner{min-height:0;padding:40px 0;gap:40px;grid-template-columns:1.15fr .85fr;}
+.page-hero h1{font-size:clamp(34px,4vw,53px);letter-spacing:-1.3px;margin-bottom:12px;}
+.hero-description{font-size:16px;line-height:1.55;}.hero-eyebrow{font-size:11px;margin-bottom:11px;}
+.hero-card{padding:18px;border-radius:16px;}.hero-card-label{font-size:11px;margin-bottom:10px;}.hero-stat{padding:11px;}.hero-stat span{font-size:12px;}.hero-stat strong{font-size:23px;}
+.jump-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px;}.jump-links a{border:1px solid #718a9f;border-radius:7px;padding:7px 12px;color:#eaf5f8;font-size:13px;font-weight:700;}.jump-links a:hover{background:#36536c;}
+.standard-section{padding:38px 0;}.section-label{font-size:11px;margin-bottom:5px;}.section-title{font-size:clamp(24px,2.7vw,34px);letter-spacing:-.7px;max-width:none;}.section-description{margin-top:9px;max-width:1100px;font-size:14px;line-height:1.55;}
+.dashboard-controls{margin-top:18px;padding:12px 16px;gap:20px;}.control-group label{font-size:11px;color:#536879;}.control-group select{font-size:14px;min-height:38px;}.control-note{font-size:13px;max-width:790px;}.kpi-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:12px;}.kpi-card{padding:15px;min-height:0;}.kpi-label{font-size:12px;min-height:34px;}.kpi-value{font-size:29px;margin-top:8px;}.kpi-unit,.kpi-change{font-size:12px;}.kpi-change{margin-top:6px;}.positive,.negative{color:#536879;}
+.trend-layout,.dri-layout{margin-top:18px;gap:14px;grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr);}.trend-controls,.chart-card,.dimension-bars,.dri-main{padding:20px;min-height:0;min-width:0;}.trend-controls h3{margin-bottom:8px;}.trend-controls p{font-size:13px;margin-bottom:12px;}.trend-controls select{font-size:14px;}.trend-summary-item span{font-size:10px;}.trend-summary-item strong{font-size:15px;}.chart-title{font-size:19px;}.chart-subtitle{font-size:12px;margin-bottom:8px;}#trendChart{height:auto;aspect-ratio:700/300;min-height:170px;}.dri-main span{font-size:12px;}.dri-main strong{font-size:52px;}.dri-main p{font-size:13px;}.dimension-row{grid-template-columns:minmax(140px,1fr) minmax(80px,1.1fr) 55px;gap:10px;}.dimension-label,.dimension-value{font-size:13px;}.bar-track{height:11px;}.dri-history{display:flex;align-items:center;gap:20px;flex-wrap:wrap;padding:14px 0 0;color:var(--navy);}.history-values{display:flex;gap:8px;flex-wrap:wrap;}.history-values button{border:1px solid var(--border);border-radius:8px;background:#fff;padding:7px 14px;cursor:pointer;color:var(--navy);}.history-values button[aria-pressed=true]{background:#192e49;color:white;border-color:#192e49;}.history-values button strong{margin-left:7px;}.inline-note{font-size:12px;color:var(--muted);margin-top:10px;}.inline-note a{color:var(--blue);font-weight:bold;}
+.context-grid,.interpretation-grid{margin-top:18px;gap:10px;}.context-card,.interpretation-card{min-height:0;padding:16px;}.context-code,.interpretation-code{font-size:10px;margin-bottom:6px;}.context-card h3{font-size:15px;min-height:0;}.context-card p,.interpretation-card p{font-size:13px;}.context-value{font-size:27px;margin-bottom:4px;}.interpretation-card h3{font-size:17px;}.table-wrap{margin-top:18px;}.table-wrap table{min-width:810px;}th,td{font-size:13px;padding:10px 12px;}th{font-size:11px;}td:first-child small{display:block;color:var(--muted);font-size:11px;font-weight:400;}.method-note{margin-top:14px;padding:16px;}.method-note p{font-size:13px;}.final-cta{padding:25px 0;background:linear-gradient(110deg,#192e49,#30516c);}.final-cta h2{font-size:24px;}.final-cta p{font-size:14px;}footer{padding:30px 0 20px;}.footer-project p,.footer-links a{font-size:12px;}
+@media(max-width:950px){.page-hero-inner,.trend-layout,.dri-layout{grid-template-columns:1fr;gap:18px;}.kpi-grid{grid-template-columns:repeat(2,minmax(0,1fr));}.page-hero-inner{padding:30px 0;}}
+@media(max-width:700px){.standard-section{padding:28px 0;}.context-grid,.interpretation-grid{grid-template-columns:1fr;}.hero-stats{grid-template-columns:repeat(2,minmax(0,1fr));}.hero-stat strong{font-size:20px;}.hero-stat span{font-size:11px;}.page-hero h1{font-size:34px;}.brand{min-width:0;flex-shrink:1;gap:8px;}.brand-text strong{font-size:12px;overflow-wrap:anywhere;}.logo-mark{flex-shrink:0;}.navbar{gap:12px;min-height:70px;}.mobile-toggle{flex-shrink:0;}.mobile-menu{max-height:calc(100dvh - 70px);overflow-y:auto;}.dimension-row{grid-template-columns:1fr 50px;}.dimension-label{grid-column:1/-1;}.dimension-value{text-align:right;}.dashboard-controls{display:block;}.control-note{margin-top:8px;}.kpi-card{padding:11px;}.kpi-label{font-size:11px;min-height:34px;}.kpi-value{font-size:25px;}.method-note{grid-template-columns:1fr;}.method-icon{display:none;}.chart-card{padding:12px;}.dri-history{gap:8px;}.history-values button{padding:6px 9px;}.footer-grid{gap:20px;}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto;}}
+</style>
 </head>
-
-
 <body>
-
-
 <!-- =========================================================
      HEADER
 ========================================================= -->
-
-
 <header>
-
-  <div class="container navbar">
-
-
-    <a
-      href="index.html"
-      class="brand"
-      aria-label="Начална страница"
-    >
-
-      <div
-        class="logo-mark"
-        aria-hidden="true"
-      >
-
-        <span></span>
-        <span></span>
-        <span></span>
-        <span></span>
-
-      </div>
-
-
-      <div class="brand-text">
-
-        <strong>
-          Дигитална<br>
+<div class="container navbar">
+<a aria-label="Начална страница" class="brand" href="index.html">
+<div aria-hidden="true" class="logo-mark">
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+</div>
+<div class="brand-text">
+<strong>
+          Дигитална<br/>
           конкурентоспособност
         </strong>
-
-        <small>
+<small>
           на социално-икономическата система на България
         </small>
-
-      </div>
-
-    </a>
-
-
-    <nav
-      class="desktop-nav"
-      aria-label="Основна навигация"
-    >
-
-      <a href="index.html">
+</div>
+</a>
+<nav aria-label="Основна навигация" class="desktop-nav">
+<a href="index.html">
         Начало
       </a>
-
-      <a href="about.html">
+<a href="about.html">
         За проекта
       </a>
-
-      <a href="methodology.html">
+<a href="methodology.html">
         Методология
       </a>
-
-
-      <div class="nav-dropdown active">
-
-        <button
-          type="button"
-          aria-haspopup="true"
-        >
+<div class="nav-dropdown active">
+<button aria-haspopup="true" type="button">
 
           Данни и анализи
 
           <span class="dropdown-arrow">
             ▼
           </span>
-
-        </button>
-
-
-        <div class="dropdown-menu">
-
-          <a href="data-indices.html">
+</button>
+<div class="dropdown-menu">
+<a href="data-indices.html">
             Данни и измерители
           </a>
-
-          <a
-            href="national.html"
-            class="active"
-          >
+<a class="active" href="national.html">
             Национален анализ
           </a>
-
-          <a href="regions.html">
+<a href="regions.html">
             Регионален анализ
           </a>
-
-          <a href="sectors.html">
+<a href="sectors.html">
             Секторен анализ
           </a>
-
-          <a href="organizations.html">
+<a href="organizations.html">
             Организационен анализ
           </a>
-
-          <a href="benchmark.html">
+<a href="benchmark.html">
             European Benchmark
           </a>
-
-        </div>
-
-      </div>
-
-
-      <a href="results.html">
+</div>
+</div>
+<a href="results.html">
         Резултати
       </a>
-
-      <a href="publications.html">
+<a href="publications.html">
         Публикации
       </a>
-
-      <a href="team.html">
+<a href="team.html">
         Екип
       </a>
-
-    </nav>
-
-
-    <div class="language">
+</nav>
+<div class="language">
       BG | EN
     </div>
-
-
-    <button
-      class="mobile-toggle"
-      id="mobileToggle"
-      type="button"
-      aria-label="Отвори меню"
-      aria-expanded="false"
-    >
+<button aria-expanded="false" aria-label="Отвори меню" class="mobile-toggle" id="mobileToggle" type="button">
       ☰
     </button>
-
-  </div>
-
-
-  <div
-    class="mobile-menu"
-    id="mobileMenu"
-  >
-
-    <a href="index.html">
+</div>
+<div class="mobile-menu" id="mobileMenu">
+<a href="index.html">
       Начало
     </a>
-
-    <a href="about.html">
+<a href="about.html">
       За проекта
     </a>
-
-    <a href="methodology.html">
+<a href="methodology.html">
       Методология
     </a>
-
-
-    <div class="mobile-group-label">
+<div class="mobile-group-label">
       Данни и анализи
     </div>
-
-
-    <a
-      class="mobile-sub"
-      href="data-indices.html"
-    >
+<a class="mobile-sub" href="data-indices.html">
       Данни и измерители
     </a>
-
-    <a
-      class="mobile-sub active"
-      href="national.html"
-    >
+<a class="mobile-sub active" href="national.html">
       Национален анализ
     </a>
-
-    <a
-      class="mobile-sub"
-      href="regions.html"
-    >
+<a class="mobile-sub" href="regions.html">
       Регионален анализ
     </a>
-
-    <a
-      class="mobile-sub"
-      href="sectors.html"
-    >
+<a class="mobile-sub" href="sectors.html">
       Секторен анализ
     </a>
-
-    <a
-      class="mobile-sub"
-      href="organizations.html"
-    >
+<a class="mobile-sub" href="organizations.html">
       Организационен анализ
     </a>
-
-    <a
-      class="mobile-sub"
-      href="benchmark.html"
-    >
+<a class="mobile-sub" href="benchmark.html">
       European Benchmark
     </a>
-
-
-    <a href="results.html">
+<a href="results.html">
       Резултати
     </a>
-
-    <a href="publications.html">
+<a href="publications.html">
       Публикации
     </a>
-
-    <a href="team.html">
+<a href="team.html">
       Екип
     </a>
-
-  </div>
-
+</div>
 </header>
-
-
 <main>
-
-
 <!-- =========================================================
      HERO
 ========================================================= -->
-
-
-<section class="page-hero">
-
-  <div class="container page-hero-inner">
-
-
-    <div>
-
-      <div class="hero-eyebrow">
-        Аналитично равнище 01
-      </div>
-
-
-      <h1>
+<section class="page-hero" id="overview">
+<div class="container page-hero-inner">
+<div>
+<div class="hero-eyebrow">АНАЛИТИЧНО РАВНИЩЕ 01 · НИ-6/2024 · УНСС</div>
+<h1>
         Национален анализ
       </h1>
-
-
-      <p class="hero-description">
-        Националният анализ проследява
-        развитието на дигитализацията
-        и дигиталната конкурентоспособност
-        на България като цялостна икономическа система.
-        Фокусът е върху човешкия капитал,
-        дигитализацията на бизнеса,
-        използването на напреднали технологии
-        и връзката им с икономическия капацитет
-        и резултатите.
-      </p>
-
-    </div>
-
-
-    <aside class="hero-card">
-
-      <div class="hero-card-label">
-        Национален панел
-      </div>
-
-
-      <div class="hero-stats">
-
-
-        <div class="hero-stat">
-
-          <strong>
-            3
-          </strong>
-
-          <span>
-            хармонизирани наблюдавани години
-          </span>
-
-        </div>
-
-
-        <div class="hero-stat">
-
-          <strong>
-            13
-          </strong>
-
-          <span>
-            основни сурови показателя
-          </span>
-
-        </div>
-
-
-        <div class="hero-stat">
-
-          <strong>
-            4
-          </strong>
-
-          <span>
-            компонента на DRI
-          </span>
-
-        </div>
-
-
-        <div class="hero-stat">
-
-          <strong>
-            BG
-          </strong>
-
-          <span>
-            България като национална икономика
-          </span>
-
-        </div>
-
-
-      </div>
-
-    </aside>
-
-  </div>
-
+<p class="hero-description">Дигитална готовност, човешки капитал, технологично усвояване и икономически контекст на България през 2021, 2023 и 2025 г.</p><nav aria-label="В тази страница" class="jump-links"><a href="#profile">Показатели</a><a href="#dri">DRI</a><a href="#trends">Динамика</a><a href="#table">Таблица</a></nav>
+</div>
+<aside class="hero-card">
+<div class="hero-card-label">НАЦИОНАЛЕН ПАНЕЛ</div>
+<div class="hero-stats">
+<div class="hero-stat">
+<strong>2021–2025</strong>
+<span>три наблюдавани години</span>
+</div>
+<div class="hero-stat">
+<strong>13</strong>
+<span>основни показателя</span>
+</div>
+<div class="hero-stat">
+<strong>4</strong>
+<span>компонента на DRI</span>
+</div>
+<div class="hero-stat">
+<strong>0,213</strong>
+<span>DRI за 2025 г.</span>
+</div>
+</div>
+</aside>
+</div>
 </section>
-
-
 <!-- =========================================================
      ANALYTICAL FRAME
 ========================================================= -->
 
-
-<section class="standard-section">
-
-  <div class="container">
-
-
-    <div class="section-label">
-      Аналитична рамка
-    </div>
-
-
-    <h2 class="section-title">
-      Какво наблюдаваме на национално равнище?
-    </h2>
-
-
-    <p class="section-description">
-      Националният профил съчетава
-      показатели за човешкия капитал,
-      дигиталното приемане от бизнеса,
-      използването на напреднали технологии
-      и интеграцията в цифровия пазар.
-      Икономическите и иновационните показатели
-      се използват като контекст
-      за интерпретация на дигиталната трансформация.
-    </p>
-
-
-    <div class="frame-grid">
-
-
-      <article class="frame-card">
-
-        <div class="frame-code">
-          N01
-        </div>
-
-        <h3>
-          Дигитален човешки капитал
-        </h3>
-
-        <p>
-          Базови дигитални умения,
-          ИКТ специалисти
-          и образователен капацитет,
-          които определят способността
-          за използване на цифровите технологии.
-        </p>
-
-      </article>
-
-
-      <article class="frame-card">
-
-        <div class="frame-code">
-          N02
-        </div>
-
-        <h3>
-          Дигитализация на бизнеса
-        </h3>
-
-        <p>
-          Базова цифрова интензивност
-          и степен на включване
-          на цифровите технологии
-          в дейността на предприятията.
-        </p>
-
-      </article>
-
-
-      <article class="frame-card">
-
-        <div class="frame-code">
-          N03
-        </div>
-
-        <h3>
-          Напреднали технологии
-        </h3>
-
-        <p>
-          Cloud,
-          data analytics
-          и изкуствен интелект
-          като индикатори
-          за по-дълбока технологична трансформация.
-        </p>
-
-      </article>
-
-
-      <article class="frame-card">
-
-        <div class="frame-code">
-          N04
-        </div>
-
-        <h3>
-          Дигитална пазарна интеграция
-        </h3>
-
-        <p>
-          Участие на предприятията
-          в онлайн продажби
-          като проявление
-          на използването на цифрови канали
-          в пазарната реализация.
-        </p>
-
-      </article>
-
-
-    </div>
-
-  </div>
-
-</section>
-
-
 <!-- =========================================================
      DIGITAL DASHBOARD
 ========================================================= -->
-
-
-<section class="standard-section section-alt">
-
-  <div class="container">
-
-
-    <div class="section-label">
+<section class="standard-section section-alt" id="profile">
+<div class="container">
+<div class="section-label">
       Национален дигитален профил
     </div>
-
-
-    <h2 class="section-title">
-      България по основни цифрови показатели
-    </h2>
-
-
-    <p class="section-description">
-      Избери година,
-      за да видиш националните стойности
-      на основните показатели.
-      Промяната в картите се изчислява
-      спрямо предходното налично наблюдение.
-    </p>
-
-
-    <div class="dashboard-controls">
-
-
-      <div class="control-group">
-
-        <label for="yearSelect">
+<h2 class="section-title">България по основни дигитални показатели</h2>
+<p class="section-description">Избраната година управлява националния профил, DRI и икономическия контекст. Промените са спрямо предходното наблюдение.</p>
+<div class="dashboard-controls">
+<div class="control-group">
+<label for="yearSelect">
           Година
         </label>
-
-        <select id="yearSelect">
-
-          <option value="2021">
+<select id="yearSelect">
+<option value="2021">
             2021
           </option>
-
-          <option value="2023">
+<option value="2023">
             2023
           </option>
-
-          <option
-            value="2025"
-            selected
-          >
+<option selected="" value="2025">
             2025
           </option>
-
-        </select>
-
-      </div>
-
-
-      <div class="control-note">
-        Показателите са представени
-        в оригиналните им единици.
-        Стойностите в този раздел
-        не са нормализирани
-        и не представляват класация.
-      </div>
-
-
-    </div>
-
-
-    <div
-      class="kpi-grid"
-      id="kpiGrid"
-    >
-    </div>
-
-
-  </div>
-
-</section>
-
-
-<!-- =========================================================
-     TREND
-========================================================= -->
-
-
-<section class="standard-section">
-
-  <div class="container">
-
-
-    <div class="section-label">
-      Динамика
-    </div>
-
-
-    <h2 class="section-title">
-      Как се променят националните показатели?
-    </h2>
-
-
-    <div class="trend-layout">
-
-
-      <div class="trend-controls">
-
-        <h3>
-          Избери показател
-        </h3>
-
-        <p>
-          Графиката показва
-          наличните наблюдения
-          за България
-          през 2021, 2023 и 2025 г.
-        </p>
-
-
-        <select id="indicatorSelect">
-        </select>
-
-
-        <div class="trend-summary">
-
-
-          <div class="trend-summary-item">
-
-            <span>
-              2021
-            </span>
-
-            <strong id="trendStart">
-              Няма данни
-            </strong>
-
-          </div>
-
-
-          <div class="trend-summary-item">
-
-            <span>
-              2025
-            </span>
-
-            <strong id="trendEnd">
-              Няма данни
-            </strong>
-
-          </div>
-
-
-          <div class="trend-summary-item">
-
-            <span>
-              Абсолютна промяна
-            </span>
-
-            <strong id="trendAbs">
-              Няма данни
-            </strong>
-
-          </div>
-
-
-          <div class="trend-summary-item">
-
-            <span>
-              Относителна промяна
-            </span>
-
-            <strong id="trendPct">
-              Няма данни
-            </strong>
-
-          </div>
-
-
-        </div>
-
-      </div>
-
-
-      <div class="chart-card">
-
-        <div
-          class="chart-title"
-          id="chartTitle"
-        >
-        </div>
-
-        <div
-          class="chart-subtitle"
-          id="chartSubtitle"
-        >
-        </div>
-
-        <svg
-          id="trendChart"
-          viewBox="0 0 700 300"
-          preserveAspectRatio="none"
-          aria-label="Динамика на избрания показател"
-        >
-        </svg>
-
-      </div>
-
-
-    </div>
-
-  </div>
-
-</section>
-
-
-<!-- =========================================================
-     DRI
-========================================================= -->
-
-
-<section class="standard-section section-alt">
-
-  <div class="container">
-
-
-    <div class="section-label">
+</select>
+</div>
+<div class="control-note">Стойности в оригиналните единици. Промени в процентни пункта. За DII и технологичните показатели съпоставимостта зависи от дефиницията и статистическото покритие.</div>
+</div>
+<div class="kpi-grid" id="kpiGrid">
+</div>
+</div>
+</section><section class="standard-section section-alt" id="dri">
+<div class="container">
+<div class="section-label">
       Синтетичен национален профил
     </div>
-
-
-    <h2 class="section-title">
-      Digital Readiness Index
-      и неговите компоненти
-    </h2>
-
-
-    <p class="section-description">
-      DRI е проектен нормализиран измерител,
-      използван за аналитичен синтез
-      на четири измерения.
-      Стойността не е официален индекс
-      и не следва да се интерпретира
-      като абсолютна оценка
-      на националната конкурентоспособност.
-    </p>
-
-
-    <div class="dashboard-controls">
-
-
-      <div class="control-group">
-
-        <label for="driYearSelect">
+<h2 class="section-title">Digital Readiness Index (DRI)</h2>
+<p class="section-description">Авторски композитен измерител на дигиталната готовност, нормализиран върху общия панел от държави и години. Не е официален индекс на националната конкурентоспособност.</p>
+<div class="dashboard-controls">
+<div class="control-group">
+<label for="driYearSelect">
           Година
         </label>
-
-        <select id="driYearSelect">
-
-          <option value="2021">
+<select id="driYearSelect">
+<option value="2021">
             2021
           </option>
-
-          <option value="2023">
+<option value="2023">
             2023
           </option>
-
-          <option
-            value="2025"
-            selected
-          >
+<option selected="" value="2025">
             2025
           </option>
-
-        </select>
-
-      </div>
-
-
-      <div class="control-note">
-        Компонентите са нормализирани
-        върху общия панел
-        от държави и години.
-        Затова са подходящи
-        за аналитично сравнение,
-        но не са проценти.
-      </div>
-
-
-    </div>
-
-
-    <div class="dri-layout">
-
-
-      <div class="dri-main">
-
-        <span>
+</select>
+</div>
+<div class="control-note">Скала 0–1. Компонентите не са проценти; нулата е долна граница на нормализирания панел, а не липса на дигитализация.</div>
+</div>
+<div class="dri-layout">
+<div class="dri-main">
+<span>
           DRI
         </span>
-
-        <strong id="driValue">
+<strong id="driValue">
           0.000
         </strong>
-
-        <h3>
+<h3>
           Digital Readiness Index
         </h3>
-
-        <p>
+<p>
           Композитният показател обобщава
           дигиталния човешки капитал,
           приемането на цифрови технологии от бизнеса,
           използването на напреднали технологии
           и дигиталната пазарна интеграция.
         </p>
-
-      </div>
-
-
-      <div
-        class="dimension-bars"
-        id="dimensionBars"
-      >
-      </div>
-
-
-    </div>
-
-  </div>
-
+</div>
+<div class="dimension-bars" id="dimensionBars">
+</div>
+</div><div class="dri-history"><strong>DRI във времето</strong><div class="history-values" id="driHistory"></div></div><p class="inline-note">DRI е средноаритметичната стойност на четирите нормализирани компонента в предоставения панел (DHC, BDA, ATU, DMI). Съпоставимостта зависи от входните данни и нормализацията.</p>
+</div>
 </section>
-
+<!-- =========================================================
+     TREND
+========================================================= -->
+<section class="standard-section" id="trends">
+<div class="container">
+<div class="section-label">
+      Динамика
+    </div>
+<h2 class="section-title">Динамика на показателите</h2>
+<div class="trend-layout">
+<div class="trend-controls">
+<h3>
+          Избери показател
+        </h3>
+<p>Три наблюдения: 2021, 2023 и 2025 г. Линията е ориентир между наличните точки, а не годишна серия.</p>
+<select aria-label="Избери показател за графиката" id="indicatorSelect">
+</select>
+<div class="trend-summary">
+<div class="trend-summary-item">
+<span>
+              2021
+            </span>
+<strong id="trendStart">
+              Няма данни
+            </strong>
+</div>
+<div class="trend-summary-item">
+<span>
+              2025
+            </span>
+<strong id="trendEnd">
+              Няма данни
+            </strong>
+</div>
+<div class="trend-summary-item">
+<span>
+              Абсолютна промяна
+            </span>
+<strong id="trendAbs">
+              Няма данни
+            </strong>
+</div>
+<div class="trend-summary-item">
+<span>
+              Относителна промяна
+            </span>
+<strong id="trendPct">
+              Няма данни
+            </strong>
+</div>
+</div>
+</div>
+<div class="chart-card">
+<div class="chart-title" id="chartTitle">
+</div>
+<div class="chart-subtitle" id="chartSubtitle">
+</div>
+<svg aria-label="Динамика на избрания показател" id="trendChart" preserveAspectRatio="xMidYMid meet" preserveaspectratio="none" viewbox="0 0 700 300">
+</svg>
+</div>
+</div>
+</div>
+</section>
+<!-- =========================================================
+     DRI
+========================================================= -->
 
 <!-- =========================================================
      ECONOMIC CONTEXT
 ========================================================= -->
-
-
-<section class="standard-section">
-
-  <div class="container">
-
-
-    <div class="section-label">
+<section class="standard-section" id="economy">
+<div class="container">
+<div class="section-label">
       Икономически и иновационен контекст
     </div>
-
-
-    <h2 class="section-title">
-      Дигитализацията в контекста
-      на икономическия капацитет
-    </h2>
-
-
-    <p class="section-description">
-      Дигиталните показатели
-      се разглеждат заедно
-      с показатели за производителност,
-      иновации,
-      инвестиции,
-      научноизследователска дейност
-      и образование.
-      Този блок не предполага
-      автоматична причинно-следствена връзка.
-    </p>
-
-
-    <div
-      class="context-grid"
-      id="contextGrid"
-    >
-    </div>
-
-
-  </div>
-
+<h2 class="section-title">Икономически и иновационен контекст</h2>
+<p class="section-description">Шест допълващи показателя за избраната година. Стойностите са от проектния панел и не установяват причинни ефекти от дигитализацията.</p>
+<div class="context-grid" id="contextGrid">
+</div>
+</div>
 </section>
-
-
 <!-- =========================================================
      CHANGE TABLE
 ========================================================= -->
-
-
-<section class="standard-section section-alt">
-
-  <div class="container">
-
-
-    <div class="section-label">
+<section class="standard-section section-alt" id="table">
+<div class="container">
+<div class="section-label">
       Промяна във времето
     </div>
-
-
-    <h2 class="section-title">
-      Национална динамика
-      от 2021 до 2025 г.
-    </h2>
-
-
-    <p class="section-description">
-      Таблицата сравнява
-      началното и последното
-      налично наблюдение
-      в използвания национален панел.
-      За процентните показатели
-      абсолютната разлика е представена
-      в процентни пункта.
-    </p>
-
-
-    <div class="table-wrap">
-
-      <table>
-
-        <thead>
-
-          <tr>
-
-            <th>
+<h2 class="section-title">Национален панел: 2021, 2023 и 2025 г.</h2>
+<p class="section-description">Всички 13 показателя в оригинални единици. Промените са между 2021 и 2025 г.; процентните показатели са в процентни пункта. Сравненията са описателни и изискват съпоставими дефиниции.</p>
+<div aria-label="Таблица с национални показатели; хоризонтално превъртане при тесен екран" class="table-wrap" role="region" tabindex="0">
+<table>
+<thead>
+<tr>
+<th>
               Показател
             </th>
-
-            <th>
+<th>
               2021
             </th>
-
-            <th>
+<th>
               2023
             </th>
-
-            <th>
+<th>
               2025
             </th>
-
-            <th>
+<th>
               Промяна 2021 към 2025
             </th>
-
-            <th>
+<th>
               Относителна промяна
             </th>
-
-          </tr>
-
-        </thead>
-
-
-        <tbody id="changeTableBody">
-        </tbody>
-
-      </table>
-
-    </div>
-
-  </div>
-
+</tr>
+</thead>
+<tbody id="changeTableBody">
+</tbody>
+</table>
+</div>
+</div>
 </section>
-
-
 <!-- =========================================================
      INTERPRETATION
 ========================================================= -->
-
-
-<section class="standard-section">
-
-  <div class="container">
-
-
-    <div class="section-label">
+<section class="standard-section" id="findings">
+<div class="container">
+<div class="section-label">
       Аналитична интерпретация
     </div>
-
-
-    <h2 class="section-title">
-      Какво показва националната динамика?
-    </h2>
-
-
-    <div class="interpretation-grid">
-
-
-      <article class="interpretation-card">
-
-        <div class="interpretation-code">
+<h2 class="section-title">Какво показват данните?</h2>
+<div class="interpretation-grid">
+<article class="interpretation-card">
+<div class="interpretation-code">
           I01
         </div>
-
-        <h3>
-          Подобрение в човешкия капитал
-        </h3>
-
-        <p>
-          Между 2021 и 2025 г.
-          се наблюдава увеличение
-          както при дела на хората
-          с базови дигитални умения,
-          така и при дела
-          на ИКТ специалистите.
-          Това показва подобрение
-          на част от човешките предпоставки
-          за дигитална трансформация.
-        </p>
-
-      </article>
-
-
-      <article class="interpretation-card">
-
-        <div class="interpretation-code">
+<h3>Подобрение в дигиталния човешки капитал</h3>
+<p>Базовите дигитални умения нарастват от 31,18% до 38,26%, а делът на ИКТ специалистите – от 3,50% до 4,80% в проектния панел.</p>
+</article>
+<article class="interpretation-card">
+<div class="interpretation-code">
           I02
         </div>
-
-        <h3>
-          Напредналите технологии се развиват неравномерно
-        </h3>
-
-        <p>
-          Cloud,
-          data analytics
-          и AI показват различна динамика.
-          Особено ясно е ускорението
-          при използването
-          на изкуствен интелект
-          в последното наблюдение.
-          Това предполага,
-          че отделните технологии
-          не следват една и съща траектория.
-        </p>
-
-      </article>
-
-
-      <article class="interpretation-card">
-
-        <div class="interpretation-code">
+<h3>Неравномерно технологично усвояване</h3>
+<p>Използването на AI нараства от 3,29% до 8,55%. Облачните услуги и анализът на данни следват различни траектории.</p>
+</article>
+<article class="interpretation-card">
+<div class="interpretation-code">
           I03
         </div>
-
-        <h3>
-          Дигитализацията не се движи линейно
-        </h3>
-
-        <p>
-          Basic digital intensity
-          показва спад през 2023 г.
-          и последващо възстановяване през 2025 г.
-          Това е аргумент
-          националната дигитализация
-          да се разглежда чрез динамика
-          и компоненти,
-          а не чрез една единична стойност.
-        </p>
-
-      </article>
-
-
-    </div>
-
-
-    <div class="method-note">
-
-      <div class="method-icon">
+<h3>Дигитална интензивност: внимание към съпоставимостта</h3>
+<p>DII е 39,40% през 2021 г., 27,93% през 2023 г. и 39,35% през 2025 г. Разликите не доказват реален спад или възстановяване без проверка на състава на индекса и статистическото покритие.</p>
+</article>
+</div>
+<div class="method-note">
+<div class="method-icon">
         !
       </div>
-
-      <div>
-
-        <strong>
+<div>
+<strong>
           Ограничение на националния анализ
         </strong>
-
-        <p>
-          Хармонизираният панел съдържа
-          три наблюдавани години:
-          2021, 2023 и 2025.
-          Това е достатъчно
-          за описателен анализ на динамиката,
-          но не е достатъчна времева серия
-          за надеждна национална причинна регресия.
-          Статистическите зависимости
-          на сайта трябва да се оценяват
-          върху подходящи панели
-          с достатъчен брой наблюдения.
-        </p>
-
-      </div>
-
-    </div>
-
-
-  </div>
-
+<p>Трите наблюдения позволяват описателна съпоставка, но не са достатъчна времева серия за надеждна причинна регресия. За отделните показатели референтните периоди, дефинициите и източниците следва да бъдат проверени спрямо метаданните; стойностите на проектния панел са запазени.</p>
+</div>
+</div><p class="inline-note">Допълнителна информация: <a href="data-indices.html">Данни и измерители</a> · <a href="methodology.html">Методология</a>.</p>
+</div>
 </section>
-
-
 <!-- =========================================================
      EUROPEAN LINK
 ========================================================= -->
-
-
-<section class="final-cta">
-
-  <div class="container final-cta-inner">
-
-
-    <div>
-
-      <h2>
-        Как изглежда България
-        спрямо европейската среда?
-      </h2>
-
-      <p>
-        Националната страница показва
-        развитието на България.
-        European Benchmark добавя
-        сравнението с ЕС-27
-        и отделните държави членки
-        по хармонизирани показатели.
-      </p>
-
-    </div>
-
-
-    <a
-      class="btn"
-      href="benchmark.html"
-    >
+<section class="final-cta" id="compare">
+<div class="container final-cta-inner">
+<div>
+<h2>България в европейски контекст</h2>
+<p>Съпостави националните и секторните показатели с ЕС-27 и държавите членки.</p>
+</div>
+<a class="btn" href="benchmark.html">
       Към European Benchmark
     </a>
-
-
-  </div>
-
+</div>
 </section>
-
-
 </main>
-
-
 <!-- =========================================================
      FOOTER
 ========================================================= -->
-
-
 <footer>
-
-  <div class="container">
-
-
-    <div class="footer-grid">
-
-
-      <div class="footer-project">
-
-        <strong>
+<div class="container">
+<div class="footer-grid">
+<div class="footer-project">
+<strong>
           Университет за национално и световно стопанство
         </strong>
-
-        <p>
+<p>
           Научноизследователски проект № 6/2024
-          <br>
+          <br/>
           „Дигитална конкурентоспособност
           на социално-икономическата система на България“
         </p>
-
-      </div>
-
-
-      <div class="footer-links">
-
-        <a href="index.html">
+</div>
+<div class="footer-links">
+<a href="index.html">
           Начало
         </a>
-
-        <a href="about.html">
+<a href="about.html">
           За проекта
         </a>
-
-        <a href="methodology.html">
+<a href="methodology.html">
           Методология
         </a>
-
-        <a href="data-indices.html">
+<a href="data-indices.html">
           Данни и измерители
         </a>
-
-        <a href="national.html">
+<a href="national.html">
           Национален анализ
         </a>
-
-        <a href="regions.html">
+<a href="regions.html">
           Регионален анализ
         </a>
-
-        <a href="sectors.html">
+<a href="sectors.html">
           Секторен анализ
         </a>
-
-        <a href="organizations.html">
+<a href="organizations.html">
           Организационен анализ
         </a>
-
-        <a href="benchmark.html">
+<a href="benchmark.html">
           European Benchmark
         </a>
-
-        <a href="results.html">
+<a href="results.html">
           Резултати
         </a>
-
-        <a href="publications.html">
+<a href="publications.html">
           Публикации
         </a>
-
-        <a href="team.html">
+<a href="team.html">
           Екип
         </a>
-
-      </div>
-
-
-    </div>
-
-
-    <div class="copyright">
+</div>
+</div>
+<div class="copyright">
       © 2026 Дигитална конкурентоспособност
       на социално-икономическата система на България
     </div>
-
-
-  </div>
-
+</div>
 </footer>
-
-
 <script>
 
 (function(){
@@ -3873,7 +3154,8 @@
     );
 
 
-  indicators.forEach(
+  const trendIndicators = [...indicators, ...contextIndicators.map(item => ({...item, percentage: item.unit.includes("%")}))];
+  trendIndicators.forEach(
     function(indicator){
 
       const option =
@@ -3914,7 +3196,7 @@
 
 
     const indicator =
-      indicators.find(
+      trendIndicators.find(
         function(item){
 
           return item.key === key;
@@ -4001,7 +3283,7 @@
     document.getElementById(
       "chartSubtitle"
     ).textContent =
-      "България, налични наблюдения за 2021, 2023 и 2025 г.";
+      "България · 2021, 2023, 2025 · единица: " + indicator.unit;
 
 
     const svg =
@@ -4159,8 +3441,8 @@
           x="${margin.left - 10}"
           y="${y + 4}"
           text-anchor="end"
-          font-size="10"
-          fill="#7d909e"
+          font-size="12"
+          fill="#536879"
         >
           ${numberBG(value, 1)}
         </text>
@@ -4176,7 +3458,8 @@
         points="${points}"
         fill="none"
         stroke="#2457c5"
-        stroke-width="4"
+        stroke-width="3"
+        stroke-dasharray="7 5"
         stroke-linecap="round"
         stroke-linejoin="round"
       ></polyline>
@@ -4212,7 +3495,7 @@
             x="${x}"
             y="${y - 15}"
             text-anchor="middle"
-            font-size="11"
+            font-size="13"
             font-weight="700"
             fill="#102b4c"
           >
@@ -4223,7 +3506,7 @@
             x="${x}"
             y="${height - 15}"
             text-anchor="middle"
-            font-size="11"
+            font-size="13"
             fill="#687e8d"
           >
             ${year}
@@ -4277,6 +3560,15 @@
   ];
 
 
+  function renderHistory(){
+    const el = document.getElementById("driHistory");
+    el.innerHTML = years.map(y => `<button type="button" data-year="${y}" aria-pressed="${String(Number(yearSelect.value)===y)}">${y}<strong>${numberBG(nationalData[y].dri,3)}</strong></button>`).join("");
+    el.querySelectorAll("button").forEach(btn => btn.addEventListener("click",()=>setYear(btn.dataset.year)));
+  }
+  function setYear(year){
+    yearSelect.value=String(year); driYearSelect.value=String(year);
+    renderKpis(); renderContext(); renderDri(); renderHistory();
+  }
   function renderDri(){
 
     const year =
@@ -4444,7 +3736,7 @@
               <tr>
 
                 <td>
-                  ${indicator.label}
+                  ${indicator.label}<small>${indicator.unit}</small>
                 </td>
 
                 <td>
@@ -4491,28 +3783,9 @@
   ========================================================= */
 
 
-  yearSelect.addEventListener(
-    "change",
-    function(){
-
-      renderKpis();
-      renderContext();
-
-    }
-  );
-
-
-  indicatorSelect.addEventListener(
-    "change",
-    renderTrend
-  );
-
-
-  driYearSelect.addEventListener(
-    "change",
-    renderDri
-  );
-
+  yearSelect.addEventListener("change",()=>setYear(yearSelect.value));
+  driYearSelect.addEventListener("change",()=>setYear(driYearSelect.value));
+  indicatorSelect.addEventListener("change",renderTrend);
 
   /* =========================================================
      INITIAL RENDER
@@ -4524,13 +3797,11 @@
   renderTrend();
   renderDri();
   renderChangeTable();
+  renderHistory();
 
 
 })();
 
 </script>
-
-
 </body>
-
 </html>
