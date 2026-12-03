@@ -1752,6 +1752,81 @@
 
     }
 
+  
+    /* Компактно оформление на страницата на научния екип */
+    .page-hero-inner { min-height: 0; padding: 38px 0; gap: 42px; grid-template-columns: 1.65fr 0.85fr; }
+    .hero-eyebrow { margin-bottom: 10px; }
+    .page-hero h1 { font-size: clamp(36px, 4vw, 51px); margin-bottom: 10px; letter-spacing: -1px; }
+    .hero-description { font-size: 15px; line-height: 1.65; }
+    .hero-panel { padding: 20px 24px; }
+    .hero-panel-label { font-size: 11px; margin-bottom: 8px; }
+    .hero-panel strong { font-size: 40px; }
+    .hero-panel p { margin-top: 9px; font-size: 13px; }
+    .standard-section { padding: 38px 0; }
+    .section-label { font-size: 11px; }
+    .section-title { font-size: clamp(25px, 2.5vw, 34px); }
+    .section-description { margin-top: 10px; font-size: 14px; }
+    .leader-card { grid-template-columns: 220px minmax(0,1fr); gap: 28px; padding: 24px; margin-top: 20px; align-items: start; }
+    .leader-photo-wrap { min-height: 0; width: 100%; aspect-ratio: 4 / 5; }
+    .leader-photo { min-height: 0; height: 100%; width: 100%; object-fit: cover; object-position: center top; }
+    .leader-label { margin-bottom: 8px; font-size: 10px; }
+    .leader-content h2 { font-size: 26px; }
+    .leader-institution { font-size: 13px; }
+    .leader-divider { margin: 15px 0; }
+    .leader-bio { max-width: none; font-size: 14px; line-height: 1.6; }
+    .info-block { margin-top: 16px; }
+    .info-block h3 { margin-bottom: 6px; }
+    .tag { font-size: 11px; padding: 4px 9px; }
+    .leader-links { margin-top: 15px; }
+    .profile-link { font-size: 11px; min-height: 34px; }
+    .team-grid { margin-top: 20px; gap: 16px; }
+    .team-card { grid-template-columns: 132px minmax(0,1fr); gap: 19px; padding: 21px; align-items: start; }
+    .member-photo { width: 132px; height: 164px; }
+    .member-role { font-size: 10px; margin-bottom: 6px; }
+    .member-content h3 { font-size: 19px; }
+    .member-position, .member-institution { font-size: 12px; }
+    .member-description, .member-focus { font-size: 13px; line-height: 1.55; margin-top: 10px; }
+    .member-links { padding-top: 12px; }
+    .team-card.young-researcher { width: min(100%, 780px); padding: 20px 24px; align-items: start; }
+    .roles-grid { margin-top: 18px; }
+    .role-card { min-height: 0; padding: 18px; }
+    .role-number { margin-bottom: 6px; }
+    .role-card p { font-size: 13px; }
+    .portrait-wrap { position: relative; }
+    .portrait-initials { position: absolute; inset: 0; display: grid; place-items: center; font-size: 29px; font-weight: 800; color: #38778e; }
+    .portrait-wrap img { position: relative; z-index: 1; background: #eaf2f6; }
+    .portrait-wrap img[hidden] { display: none; }
+    .brand { min-width: 0; }
+    .brand-text { min-width: 0; }
+    .mobile-toggle { flex-shrink: 0; }
+    .profile-link:focus-visible, .mobile-toggle:focus-visible, a:focus-visible { outline: 2px solid #2499c2; outline-offset: 3px; }
+    @media (max-width: 950px) {
+      .page-hero-inner { grid-template-columns: 1fr 0.65fr; gap: 20px; }
+      .leader-card { grid-template-columns: 180px minmax(0,1fr); gap: 20px; }
+      .team-card.young-researcher { width: 100%; }
+    }
+    @media (max-width: 700px) {
+      .navbar { gap: 10px; min-height: 68px; }
+      .brand { gap: 8px; flex-shrink: 1; }
+      .brand-text strong { font-size: clamp(10px, 3.2vw, 14px); }
+      .logo-mark { flex-shrink: 0; }
+      .logo-mark span { width: 6px; }
+      .page-hero-inner { grid-template-columns: 1fr; padding: 25px 0; gap: 16px; }
+      .hero-panel { padding: 16px; }
+      .standard-section { padding: 26px 0; }
+      .leader-card { grid-template-columns: 1fr; padding: 18px; }
+      .leader-photo-wrap { max-width: 180px; }
+      .leader-content h2 { font-size: 23px; }
+      .team-card, .team-card.young-researcher { grid-template-columns: 90px minmax(0,1fr); gap: 14px; padding: 15px; }
+      .member-photo, .young-researcher .member-photo { width: 90px; height: 112px; }
+      .member-content h3 { font-size: 17px; }
+      .member-institution, .member-description, .member-focus { overflow-wrap: anywhere; }
+      .footer-grid { gap: 20px; }
+    }
+    @media (max-width: 390px) {
+      .team-card, .team-card.young-researcher { grid-template-columns: 1fr; }
+    }
+
   </style>
 
 </head>
@@ -2076,18 +2151,18 @@
 
     <h2 class="section-title">
       Научно ръководство
-      и интеграция на изследването
     </h2>
 
 
     <div class="leader-card">
 
 
-      <div class="leader-photo-wrap">
+      <div class="leader-photo-wrap portrait-wrap">
+          <span class="portrait-initials" aria-hidden="true">СК</span>
 
         <img
           class="leader-photo"
-          src="images/team/sabrina-kalinkova.png"
+          data-existing-portrait="true" src="images/team/sabrina-kalinkova.png"
           alt="Гл. ас. д-р Сабрина Калинкова"
         >
 
@@ -2275,8 +2350,7 @@
 
 
     <h2 class="section-title">
-      Интердисциплинарна
-      изследователска работа
+      Изследователски екип
     </h2>
 
 
@@ -2303,10 +2377,11 @@
       <article class="team-card">
 
 
-        <div class="member-photo">
+        <div class="member-photo portrait-wrap">
+          <span class="portrait-initials" aria-hidden="true">ВТ</span>
 
           <img
-            src="images/team/violeta-tzlatkova.jpg"
+            data-existing-portrait="true" src="images/team/violeta-tzlatkova.jpg"
             alt="Гл. ас. д-р Виолета Тончева-Златкова"
           >
 
@@ -2417,10 +2492,11 @@
       <article class="team-card">
 
 
-        <div class="member-photo">
+        <div class="member-photo portrait-wrap">
+          <span class="portrait-initials" aria-hidden="true">ИВ</span>
 
           <img
-            src="images/team/ivan-valchanov.jpg"
+            data-existing-portrait="true" src="images/team/ivan-valchanov.jpg"
             alt="Гл. ас. д-р Иван Вълчанов"
           >
 
@@ -2533,16 +2609,11 @@
       <article class="team-card">
 
 
-        <div class="member-photo placeholder-photo">
-
-          <strong>
-            КЖ
-          </strong>
-
-          <span>
-            снимка предстои
-          </span>
-
+        <div class="member-photo portrait-wrap">
+          <span class="portrait-initials" aria-hidden="true">КЖ</span>
+          <img src="teams/christian_zhelev.jpg"
+               data-portrait="christian_zhelev"
+               alt="Гл. ас. д-р Кристиан Желев" decoding="async">
         </div>
 
 
@@ -2609,16 +2680,11 @@
       <article class="team-card">
 
 
-        <div class="member-photo placeholder-photo">
-
-          <strong>
-            ХИ
-          </strong>
-
-          <span>
-            снимка предстои
-          </span>
-
+        <div class="member-photo portrait-wrap">
+          <span class="portrait-initials" aria-hidden="true">ХИ</span>
+          <img src="teams/christo_ivanov.jpg"
+               data-portrait="christo_ivanov"
+               alt="Гл. ас. д-р Христо Иванов" decoding="async">
         </div>
 
 
@@ -3046,6 +3112,38 @@
     }
   );
 
+
+
+  /* Снимки: поддържаме папка teams и съществуващата images/team. */
+  document.querySelectorAll('img[data-portrait], img[data-existing-portrait]').forEach(function(img) {
+    const stem = img.dataset.portrait;
+    const first = img.getAttribute('src');
+    const candidates = stem ? Array.from(new Set([first,
+      ...['teams','images/team','images/teams','team'].flatMap(function(dir) {
+        return ['jpg','png','jpeg','webp','JPG','PNG','JPEG','WEBP',''].map(function(ext) {
+          return dir + '/' + stem + (ext ? '.' + ext : '');
+        });
+      })
+    ])) : [first];
+    let index = 0;
+    function nextPhoto() {
+      if (++index < candidates.length) {
+        img.src = candidates[index];
+      } else {
+        img.hidden = true;
+      }
+    }
+    img.addEventListener('error', nextPhoto);
+    img.addEventListener('load', function() { img.hidden = false; });
+    if (img.complete && !img.naturalWidth) nextPhoto();
+  });
+
+  mobileMenu.querySelectorAll('a').forEach(function(link) {
+    link.addEventListener('click', function() {
+      mobileMenu.style.display = 'none';
+      mobileToggle.setAttribute('aria-expanded', 'false');
+    });
+  });
 
 })();
 
