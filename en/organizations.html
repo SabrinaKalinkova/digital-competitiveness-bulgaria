@@ -1,0 +1,4175 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Organizational Analysis | Digital Competitiveness of Bulgaria</title>
+<meta content="Organizational analysis of digital competitiveness in education, healthcare and business under Research Project No. 6/2024." name="description">
+<style>
+
+    :root {
+
+      --navy: #102b4c;
+      --navy-dark: #081f38;
+
+      --blue: #2457c5;
+      --cyan: #28a9c7;
+      --turquoise: #01c9bc;
+
+      --text: #213247;
+      --muted: #64768a;
+
+      --white: #ffffff;
+      --background: #f5f8fb;
+      --soft: #eef5f9;
+
+      --border: #dce7ef;
+
+      --positive: #167f77;
+      --negative: #a15151;
+
+      --shadow:
+        0 14px 40px
+        rgba(16, 43, 76, 0.08);
+
+      --max-width: 1260px;
+
+    }
+
+
+    * {
+
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+
+    }
+
+
+    html {
+
+      scroll-behavior: smooth;
+
+    }
+
+
+    body {
+
+      font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+
+      color: var(--text);
+
+      background: var(--white);
+
+      line-height: 1.6;
+
+    }
+
+
+    a {
+
+      color: inherit;
+      text-decoration: none;
+
+    }
+
+
+    button,
+    select {
+
+      font: inherit;
+
+    }
+
+
+    .container {
+
+      width: min(
+        92%,
+        var(--max-width)
+      );
+
+      margin-inline: auto;
+
+    }
+
+
+    /* =========================================================
+       HEADER
+    ========================================================= */
+
+
+    header {
+
+      position: sticky;
+      top: 0;
+
+      z-index: 1000;
+
+      background:
+        rgba(255, 255, 255, 0.97);
+
+      border-bottom:
+        1px solid var(--border);
+
+      backdrop-filter:
+        blur(12px);
+
+    }
+
+
+    .navbar {
+
+      min-height: 82px;
+
+      display: flex;
+
+      align-items: center;
+      justify-content: space-between;
+
+      gap: 24px;
+
+    }
+
+
+    .brand {
+
+      display: flex;
+
+      align-items: center;
+
+      gap: 13px;
+
+      flex-shrink: 0;
+
+    }
+
+
+    .logo-mark {
+
+      display: flex;
+
+      align-items: flex-end;
+
+      gap: 4px;
+
+      height: 42px;
+
+    }
+
+
+    .logo-mark span {
+
+      display: block;
+
+      width: 9px;
+
+      border-radius:
+        3px 3px 0 0;
+
+    }
+
+
+    .logo-mark span:nth-child(1) {
+
+      height: 15px;
+      background: #7fd9e6;
+
+    }
+
+
+    .logo-mark span:nth-child(2) {
+
+      height: 23px;
+      background: #46bfd3;
+
+    }
+
+
+    .logo-mark span:nth-child(3) {
+
+      height: 31px;
+      background: #2499c2;
+
+    }
+
+
+    .logo-mark span:nth-child(4) {
+
+      height: 41px;
+      background: #1557a0;
+
+    }
+
+
+    .brand-text strong {
+
+      display: block;
+
+      color: var(--navy);
+
+      font-size: 16px;
+
+      line-height: 1.02;
+
+      text-transform: uppercase;
+
+    }
+
+
+    .brand-text small {
+
+      display: block;
+
+      margin-top: 5px;
+
+      color: var(--muted);
+
+      font-size: 10px;
+
+      white-space: nowrap;
+
+    }
+
+
+    .desktop-nav {
+
+      display: flex;
+
+      align-items: center;
+
+      gap: 20px;
+
+      color: #34475a;
+
+      font-size: 13px;
+
+      font-weight: 700;
+
+    }
+
+
+    .desktop-nav > a {
+
+      padding:
+        31px 0 25px;
+
+      border-bottom:
+        3px solid transparent;
+
+      transition:
+        0.2s ease;
+
+    }
+
+
+    .desktop-nav > a:hover,
+    .desktop-nav > a.active {
+
+      color: var(--blue);
+
+      border-bottom-color:
+        var(--turquoise);
+
+    }
+
+
+    /* =========================================================
+       DROPDOWN
+    ========================================================= */
+
+
+    .nav-dropdown {
+
+      position: relative;
+
+    }
+
+
+    .nav-dropdown > button {
+
+      min-height: 82px;
+
+      display: flex;
+
+      align-items: center;
+
+      gap: 6px;
+
+      border: 0;
+
+      border-bottom:
+        3px solid transparent;
+
+      background: transparent;
+
+      color: #34475a;
+
+      font-size: 13px;
+
+      font-weight: 700;
+
+      cursor: pointer;
+
+    }
+
+
+    .nav-dropdown.active > button,
+    .nav-dropdown > button:hover,
+    .nav-dropdown:focus-within > button {
+
+      color: var(--blue);
+
+      border-bottom-color:
+        var(--turquoise);
+
+    }
+
+
+    .dropdown-arrow {
+
+      font-size: 9px;
+
+      transition:
+        transform 0.2s ease;
+
+    }
+
+
+    .nav-dropdown:hover .dropdown-arrow,
+    .nav-dropdown:focus-within .dropdown-arrow {
+
+      transform:
+        rotate(180deg);
+
+    }
+
+
+    .dropdown-menu {
+
+      position: absolute;
+
+      top: calc(100% - 1px);
+      left: 50%;
+
+      width: 245px;
+
+      padding: 9px;
+
+      border:
+        1px solid var(--border);
+
+      border-radius: 14px;
+
+      background: white;
+
+      box-shadow:
+        0 18px 50px
+        rgba(16, 43, 76, 0.13);
+
+      opacity: 0;
+
+      visibility: hidden;
+
+      pointer-events: none;
+
+      transform:
+        translateX(-50%)
+        translateY(8px);
+
+      transition:
+        0.18s ease;
+
+    }
+
+
+    .nav-dropdown:hover .dropdown-menu,
+    .nav-dropdown:focus-within .dropdown-menu {
+
+      opacity: 1;
+
+      visibility: visible;
+
+      pointer-events: auto;
+
+      transform:
+        translateX(-50%)
+        translateY(0);
+
+    }
+
+
+    .dropdown-menu a {
+
+      display: block;
+
+      padding:
+        11px 13px;
+
+      border-radius: 9px;
+
+      color: #435568;
+
+      font-size: 12px;
+
+      font-weight: 700;
+
+    }
+
+
+    .dropdown-menu a:hover,
+    .dropdown-menu a.active {
+
+      color: var(--blue);
+
+      background:
+        #f2f7fb;
+
+    }
+
+
+    .language {
+
+      color: var(--blue);
+
+      font-size: 12px;
+
+      font-weight: 700;
+
+      white-space: nowrap;
+
+    }
+
+
+    /* =========================================================
+       MOBILE
+    ========================================================= */
+
+
+    .mobile-toggle {
+
+      display: none;
+
+      width: 42px;
+      height: 42px;
+
+      border:
+        1px solid var(--border);
+
+      border-radius: 8px;
+
+      background: white;
+
+      color: var(--navy);
+
+      cursor: pointer;
+
+      font-size: 20px;
+
+    }
+
+
+    .mobile-menu {
+
+      display: none;
+
+      padding:
+        12px 4% 18px;
+
+      border-top:
+        1px solid var(--border);
+
+      background: white;
+
+    }
+
+
+    .mobile-menu a {
+
+      display: block;
+
+      padding:
+        11px 0;
+
+      border-bottom:
+        1px solid #edf2f5;
+
+      color: var(--navy);
+
+      font-size: 14px;
+
+      font-weight: 700;
+
+    }
+
+
+    .mobile-menu a.active {
+
+      color: var(--blue);
+
+    }
+
+
+    .mobile-group-label {
+
+      padding:
+        15px 0 5px;
+
+      color: var(--cyan);
+
+      font-size: 10px;
+
+      font-weight: 800;
+
+      letter-spacing:
+        1.2px;
+
+      text-transform: uppercase;
+
+    }
+
+
+    .mobile-menu .mobile-sub {
+
+      padding-left: 17px;
+
+      color: #51677a;
+
+      font-size: 13px;
+
+    }
+
+
+    /* =========================================================
+       HERO
+    ========================================================= */
+
+
+    .page-hero {
+
+      position: relative;
+
+      overflow: hidden;
+
+      color: white;
+
+      background:
+
+        radial-gradient(
+          circle at 83% 31%,
+          rgba(1, 201, 188, 0.18),
+          transparent 27%
+        ),
+
+        linear-gradient(
+          116deg,
+          #081f38 0%,
+          #102f51 60%,
+          #145b7d 100%
+        );
+
+    }
+
+
+    .page-hero::before {
+
+      content: "";
+
+      position: absolute;
+
+      inset: 0;
+
+      background-image:
+
+        linear-gradient(
+          rgba(82, 215, 226, 0.045) 1px,
+          transparent 1px
+        ),
+
+        linear-gradient(
+          90deg,
+          rgba(82, 215, 226, 0.045) 1px,
+          transparent 1px
+        );
+
+      background-size:
+        62px 62px;
+
+    }
+
+
+    .page-hero-inner {
+
+      position: relative;
+
+      z-index: 1;
+
+      min-height: 480px;
+
+      display: grid;
+
+      grid-template-columns:
+        1.08fr 0.92fr;
+
+      gap: 70px;
+
+      align-items: center;
+
+      padding:
+        76px 0;
+
+    }
+
+
+    .hero-eyebrow {
+
+      margin-bottom: 18px;
+
+      color: #86e3e8;
+
+      font-size: 11px;
+
+      font-weight: 800;
+
+      letter-spacing:
+        1.9px;
+
+      text-transform: uppercase;
+
+    }
+
+
+    .page-hero h1 {
+
+      margin-bottom: 22px;
+
+      font-size:
+        clamp(
+          44px,
+          5vw,
+          65px
+        );
+
+      line-height: 1.03;
+
+      letter-spacing:
+        -2px;
+
+    }
+
+
+    .hero-description {
+
+      max-width: 760px;
+
+      color: #d4e6ee;
+
+      font-size: 17px;
+
+      line-height: 1.72;
+
+    }
+
+
+    .hero-card {
+
+      padding: 29px;
+
+      border:
+        1px solid
+        rgba(255, 255, 255, 0.14);
+
+      border-radius: 20px;
+
+      background:
+        rgba(255, 255, 255, 0.045);
+
+    }
+
+
+    .hero-card-label {
+
+      margin-bottom: 18px;
+
+      color: #82e1e6;
+
+      font-size: 9px;
+
+      font-weight: 800;
+
+      letter-spacing:
+        1.5px;
+
+      text-transform: uppercase;
+
+    }
+
+
+    .hero-stats {
+
+      display: grid;
+
+      grid-template-columns:
+        repeat(2, 1fr);
+
+      gap: 9px;
+
+    }
+
+
+    .hero-stat {
+
+      min-height: 108px;
+
+      padding: 17px;
+
+      border:
+        1px solid
+        rgba(255, 255, 255, 0.08);
+
+      border-radius: 10px;
+
+      background:
+        rgba(255, 255, 255, 0.025);
+
+    }
+
+
+    .hero-stat strong {
+
+      display: block;
+
+      margin-bottom: 6px;
+
+      color: white;
+
+      font-size: 25px;
+
+      line-height: 1;
+
+    }
+
+
+    .hero-stat span {
+
+      color: #bed7df;
+
+      font-size: 9px;
+
+      line-height: 1.45;
+
+    }
+
+
+    /* =========================================================
+       GENERAL
+    ========================================================= */
+
+
+    .standard-section {
+
+      padding:
+        84px 0;
+
+    }
+
+
+    .section-alt {
+
+      background:
+        var(--background);
+
+    }
+
+
+    .section-label {
+
+      margin-bottom: 10px;
+
+      color: var(--cyan);
+
+      font-size: 10px;
+
+      font-weight: 800;
+
+      letter-spacing:
+        1.8px;
+
+      text-transform: uppercase;
+
+    }
+
+
+    .section-title {
+
+      max-width: 940px;
+
+      color: var(--navy);
+
+      font-size:
+        clamp(
+          29px,
+          3.2vw,
+          43px
+        );
+
+      line-height: 1.13;
+
+      letter-spacing:
+        -1px;
+
+    }
+
+
+    .section-description {
+
+      max-width: 950px;
+
+      margin-top: 17px;
+
+      color: var(--muted);
+
+      font-size: 15px;
+
+      line-height: 1.75;
+
+    }
+
+
+    .sub-title {
+
+      margin-top: 55px;
+
+      color: var(--navy);
+
+      font-size: 27px;
+
+      line-height: 1.25;
+
+    }
+
+
+    .sub-description {
+
+      max-width: 920px;
+
+      margin-top: 12px;
+
+      color: var(--muted);
+
+      font-size: 12px;
+
+      line-height: 1.75;
+
+    }
+
+
+    /* =========================================================
+       LOGIC
+    ========================================================= */
+
+
+    .logic-flow {
+
+      display: grid;
+
+      grid-template-columns:
+        repeat(4, 1fr);
+
+      gap: 10px;
+
+      margin-top: 40px;
+
+    }
+
+
+    .logic-step {
+
+      position: relative;
+
+      min-height: 205px;
+
+      padding: 24px;
+
+      border:
+        1px solid var(--border);
+
+      border-radius: 15px;
+
+      background: white;
+
+    }
+
+
+    .logic-step:not(:last-child)::after {
+
+      content: "→";
+
+      position: absolute;
+
+      top: 50%;
+      right: -16px;
+
+      z-index: 2;
+
+      width: 31px;
+      height: 31px;
+
+      display: grid;
+
+      place-items: center;
+
+      transform:
+        translateY(-50%);
+
+      border-radius: 50%;
+
+      background:
+        var(--background);
+
+      color: var(--cyan);
+
+      font-weight: 800;
+
+    }
+
+
+    .logic-code {
+
+      margin-bottom: 20px;
+
+      color: #92c8d3;
+
+      font-size: 9px;
+
+      font-weight: 800;
+
+    }
+
+
+    .logic-step h3 {
+
+      margin-bottom: 9px;
+
+      color: var(--navy);
+
+      font-size: 17px;
+
+    }
+
+
+    .logic-step p {
+
+      color: var(--muted);
+
+      font-size: 10px;
+
+      line-height: 1.68;
+
+    }
+
+
+    /* =========================================================
+       TABS
+    ========================================================= */
+
+
+    .tabs {
+
+      display: flex;
+
+      gap: 8px;
+
+      margin-top: 39px;
+
+      padding: 6px;
+
+      width: fit-content;
+
+      border:
+        1px solid var(--border);
+
+      border-radius: 12px;
+
+      background: white;
+
+    }
+
+
+    .tab-button {
+
+      min-height: 44px;
+
+      padding:
+        0 21px;
+
+      border: 0;
+
+      border-radius: 8px;
+
+      background: transparent;
+
+      color: #617887;
+
+      font-size: 11px;
+
+      font-weight: 800;
+
+      cursor: pointer;
+
+    }
+
+
+    .tab-button.active {
+
+      background: var(--navy);
+
+      color: white;
+
+    }
+
+
+    .tab-panel {
+
+      display: none;
+
+      margin-top: 29px;
+
+    }
+
+
+    .tab-panel.active {
+
+      display: block;
+
+    }
+
+
+    /* =========================================================
+       SUMMARY
+    ========================================================= */
+
+
+    .summary-grid {
+
+      display: grid;
+
+      grid-template-columns:
+        repeat(4, 1fr);
+
+      gap: 13px;
+
+    }
+
+
+    .summary-card {
+
+      min-height: 175px;
+
+      padding: 22px;
+
+      border:
+        1px solid var(--border);
+
+      border-radius: 14px;
+
+      background: white;
+
+    }
+
+
+    .summary-card span {
+
+      display: block;
+
+      min-height: 32px;
+
+      color: #7e919f;
+
+      font-size: 8px;
+
+      font-weight: 800;
+
+      line-height: 1.45;
+
+      letter-spacing:
+        0.6px;
+
+      text-transform: uppercase;
+
+    }
+
+
+    .summary-card strong {
+
+      display: block;
+
+      margin-top: 13px;
+
+      color: var(--navy);
+
+      font-size: 29px;
+
+      line-height: 1;
+
+    }
+
+
+    .summary-card p {
+
+      margin-top: 9px;
+
+      color: var(--muted);
+
+      font-size: 9px;
+
+      line-height: 1.55;
+
+    }
+
+
+    /* =========================================================
+       PROFILE
+    ========================================================= */
+
+
+    .profile-grid {
+
+      display: grid;
+
+      grid-template-columns:
+        repeat(4, 1fr);
+
+      gap: 14px;
+
+      margin-top: 28px;
+
+    }
+
+
+    .profile-card {
+
+      min-height: 235px;
+
+      padding: 25px;
+
+      border:
+        1px solid var(--border);
+
+      border-radius: 15px;
+
+      background: white;
+
+    }
+
+
+    .profile-code {
+
+      margin-bottom: 18px;
+
+      color: var(--cyan);
+
+      font-size: 9px;
+
+      font-weight: 800;
+
+    }
+
+
+    .profile-card h3 {
+
+      margin-bottom: 9px;
+
+      color: var(--navy);
+
+      font-size: 16px;
+
+    }
+
+
+    .profile-card p {
+
+      color: var(--muted);
+
+      font-size: 10px;
+
+      line-height: 1.68;
+
+    }
+
+
+    /* =========================================================
+       NOTE
+    ========================================================= */
+
+
+    .note {
+
+      display: grid;
+
+      grid-template-columns:
+        55px 1fr;
+
+      gap: 18px;
+
+      margin-top: 27px;
+
+      padding: 24px;
+
+      border:
+        1px solid #cde2e8;
+
+      border-radius: 15px;
+
+      background:
+
+        linear-gradient(
+          135deg,
+          #f5fbfc,
+          #ffffff
+        );
+
+    }
+
+
+    .note-icon {
+
+      width: 48px;
+      height: 48px;
+
+      display: grid;
+
+      place-items: center;
+
+      border-radius: 11px;
+
+      background: var(--navy);
+
+      color: white;
+
+      font-size: 9px;
+
+      font-weight: 800;
+
+    }
+
+
+    .note strong {
+
+      display: block;
+
+      margin-bottom: 6px;
+
+      color: var(--navy);
+
+      font-size: 13px;
+
+    }
+
+
+    .note p {
+
+      color: #586f80;
+
+      font-size: 10px;
+
+      line-height: 1.68;
+
+    }
+
+
+    /* =========================================================
+       CORRELATIONS
+    ========================================================= */
+
+
+    .correlation-grid {
+
+      display: grid;
+
+      grid-template-columns:
+        repeat(3, 1fr);
+
+      gap: 14px;
+
+      margin-top: 27px;
+
+    }
+
+
+    .correlation-card {
+
+      padding: 25px;
+
+      border:
+        1px solid var(--border);
+
+      border-radius: 15px;
+
+      background: white;
+
+    }
+
+
+    .correlation-card span {
+
+      display: block;
+
+      color: var(--cyan);
+
+      font-size: 9px;
+
+      font-weight: 800;
+
+      letter-spacing:
+        0.7px;
+
+      text-transform: uppercase;
+
+    }
+
+
+    .correlation-card strong {
+
+      display: block;
+
+      margin-top: 14px;
+
+      color: var(--navy);
+
+      font-size: 29px;
+
+      line-height: 1;
+
+    }
+
+
+    .correlation-card h3 {
+
+      margin-top: 13px;
+
+      color: var(--navy);
+
+      font-size: 15px;
+
+    }
+
+
+    .correlation-card p {
+
+      margin-top: 8px;
+
+      color: var(--muted);
+
+      font-size: 9px;
+
+      line-height: 1.6;
+
+    }
+
+
+    .corr-track {
+
+      margin-top: 16px;
+
+      height: 8px;
+
+      overflow: hidden;
+
+      border-radius: 10px;
+
+      background:
+        #e7eef3;
+
+    }
+
+
+    .corr-fill {
+
+      height: 100%;
+
+      border-radius: 10px;
+
+      background:
+
+        linear-gradient(
+          90deg,
+          var(--blue),
+          var(--turquoise)
+        );
+
+    }
+
+
+    /* =========================================================
+       BUSINESS SAMPLE
+    ========================================================= */
+
+
+    .sample-grid {
+
+      display: grid;
+
+      grid-template-columns:
+        repeat(4, 1fr);
+
+      gap: 12px;
+
+      margin-top: 25px;
+
+    }
+
+
+    .sample-card {
+
+      padding: 20px;
+
+      border:
+        1px solid var(--border);
+
+      border-radius: 13px;
+
+      background: white;
+
+    }
+
+
+    .sample-card span {
+
+      display: block;
+
+      color: #8597a5;
+
+      font-size: 8px;
+
+      font-weight: 800;
+
+      text-transform: uppercase;
+
+    }
+
+
+    .sample-card strong {
+
+      display: block;
+
+      margin-top: 9px;
+
+      color: var(--navy);
+
+      font-size: 25px;
+
+    }
+
+
+    .sample-card p {
+
+      margin-top: 7px;
+
+      color: var(--muted);
+
+      font-size: 9px;
+
+    }
+
+
+    /* =========================================================
+       BUSINESS RESULTS
+    ========================================================= */
+
+
+    .result-grid {
+
+      display: grid;
+
+      grid-template-columns:
+        repeat(3, 1fr);
+
+      gap: 14px;
+
+      margin-top: 27px;
+
+    }
+
+
+    .result-card {
+
+      min-height: 265px;
+
+      padding: 25px;
+
+      border:
+        1px solid var(--border);
+
+      border-radius: 15px;
+
+      background: white;
+
+    }
+
+
+    .result-card .code {
+
+      display: block;
+
+      color: var(--cyan);
+
+      font-size: 9px;
+
+      font-weight: 800;
+
+      letter-spacing:
+        0.7px;
+
+    }
+
+
+    .result-card .number {
+
+      display: block;
+
+      margin-top: 16px;
+
+      color: var(--navy);
+
+      font-size: 27px;
+
+      font-weight: 800;
+
+      line-height: 1.1;
+
+    }
+
+
+    .result-card h3 {
+
+      margin-top: 13px;
+
+      color: var(--navy);
+
+      font-size: 16px;
+
+    }
+
+
+    .result-card p {
+
+      margin-top: 8px;
+
+      color: var(--muted);
+
+      font-size: 10px;
+
+      line-height: 1.68;
+
+    }
+
+
+    .status {
+
+      display: inline-flex;
+
+      margin-top: 15px;
+
+      padding:
+        5px 9px;
+
+      border-radius: 99px;
+
+      background:
+        #eef6f8;
+
+      color: #4e7381;
+
+      font-size: 8px;
+
+      font-weight: 800;
+
+    }
+
+
+    /* =========================================================
+       CORRELATION TABLE
+    ========================================================= */
+
+
+    .table-wrap {
+
+      overflow-x: auto;
+
+      margin-top: 25px;
+
+      border:
+        1px solid var(--border);
+
+      border-radius: 15px;
+
+      background: white;
+
+    }
+
+
+    table {
+
+      width: 100%;
+
+      border-collapse: collapse;
+
+    }
+
+
+    th,
+    td {
+
+      padding:
+        12px 13px;
+
+      border-bottom:
+        1px solid #edf2f5;
+
+      font-size: 9px;
+
+    }
+
+
+    th {
+
+      background:
+        #f4f8fa;
+
+      color: #627789;
+
+      font-size: 8px;
+
+      text-transform: uppercase;
+
+      text-align: left;
+
+    }
+
+
+    td {
+
+      color: #50677a;
+
+    }
+
+
+    td.number-cell {
+
+      color: var(--navy);
+
+      font-weight: 800;
+
+      text-align: right;
+
+    }
+
+
+    /* =========================================================
+       PERSPECTIVES
+    ========================================================= */
+
+
+    .perspective-grid {
+
+      display: grid;
+
+      grid-template-columns:
+        repeat(2, 1fr);
+
+      gap: 15px;
+
+      margin-top: 27px;
+
+    }
+
+
+    .perspective-card {
+
+      padding: 28px;
+
+      border:
+        1px solid var(--border);
+
+      border-radius: 16px;
+
+      background: white;
+
+    }
+
+
+    .perspective-card span {
+
+      color: var(--cyan);
+
+      font-size: 9px;
+
+      font-weight: 800;
+
+      letter-spacing:
+        1px;
+
+    }
+
+
+    .perspective-card h3 {
+
+      margin-top: 16px;
+
+      color: var(--navy);
+
+      font-size: 20px;
+
+    }
+
+
+    .perspective-card p {
+
+      margin-top: 10px;
+
+      color: var(--muted);
+
+      font-size: 10px;
+
+      line-height: 1.7;
+
+    }
+
+
+    /* =========================================================
+       NSI SHELL
+    ========================================================= */
+
+
+    .shell {
+
+      overflow: hidden;
+
+      margin-top: 28px;
+
+      border:
+        1px solid var(--border);
+
+      border-radius: 20px;
+
+      background: white;
+
+      box-shadow:
+        var(--shadow);
+
+    }
+
+
+    .toolbar {
+
+      display: grid;
+
+      grid-template-columns:
+        1.2fr 0.8fr;
+
+      gap: 14px;
+
+      padding: 26px;
+
+      border-bottom:
+        1px solid var(--border);
+
+      background:
+        #f8fbfc;
+
+    }
+
+
+    .control label {
+
+      display: block;
+
+      margin-bottom: 7px;
+
+      color: #718495;
+
+      font-size: 9px;
+
+      font-weight: 800;
+
+      letter-spacing:
+        0.9px;
+
+      text-transform: uppercase;
+
+    }
+
+
+    .control select {
+
+      width: 100%;
+
+      min-height: 45px;
+
+      padding:
+        0 12px;
+
+      border:
+        1px solid #cfdfe7;
+
+      border-radius: 9px;
+
+      background: white;
+
+      color: var(--navy);
+
+      font-size: 11px;
+
+      outline: none;
+
+    }
+
+
+    .shell-main {
+
+      padding: 28px;
+
+    }
+
+
+    .benchmark-banner {
+
+      margin-bottom: 22px;
+
+      padding: 19px 20px;
+
+      border:
+        1px solid #c8e1e7;
+
+      border-radius: 14px;
+
+      background:
+
+        linear-gradient(
+          135deg,
+          #f4fbfc,
+          #ffffff
+        );
+
+    }
+
+
+    .benchmark-banner strong {
+
+      display: block;
+
+      color: var(--navy);
+
+      font-size: 15px;
+
+    }
+
+
+    .benchmark-banner p {
+
+      margin-top: 5px;
+
+      color: #5d7383;
+
+      font-size: 10px;
+
+      line-height: 1.6;
+
+    }
+
+
+    .benchmark-kpis {
+
+      display: grid;
+
+      grid-template-columns:
+        repeat(5, 1fr);
+
+      gap: 11px;
+
+    }
+
+
+    .benchmark-kpi {
+
+      padding: 18px;
+
+      border:
+        1px solid var(--border);
+
+      border-radius: 12px;
+
+      background:
+        #fbfdfe;
+
+    }
+
+
+    .benchmark-kpi span {
+
+      display: block;
+
+      min-height: 30px;
+
+      color: #8597a5;
+
+      font-size: 8px;
+
+      font-weight: 800;
+
+      text-transform: uppercase;
+
+    }
+
+
+    .benchmark-kpi strong {
+
+      display: block;
+
+      margin-top: 8px;
+
+      color: var(--navy);
+
+      font-size: 21px;
+
+      line-height: 1.1;
+
+    }
+
+
+    .benchmark-kpi small {
+
+      display: block;
+
+      margin-top: 6px;
+
+      color: var(--muted);
+
+      font-size: 8px;
+
+    }
+
+
+    .bars {
+
+      display: grid;
+
+      gap: 15px;
+
+      margin-top: 27px;
+
+    }
+
+
+    .bar-row {
+
+      display: grid;
+
+      grid-template-columns:
+        145px 1fr 90px;
+
+      gap: 12px;
+
+      align-items: center;
+
+    }
+
+
+    .bar-label {
+
+      color: var(--navy);
+
+      font-size: 10px;
+
+      font-weight: 700;
+
+    }
+
+
+    .track {
+
+      height: 10px;
+
+      overflow: hidden;
+
+      border-radius: 20px;
+
+      background:
+        #e8eff3;
+
+    }
+
+
+    .fill {
+
+      height: 100%;
+
+      border-radius: 20px;
+
+      background:
+
+        linear-gradient(
+          90deg,
+          var(--blue),
+          var(--turquoise)
+        );
+
+    }
+
+
+    .bar-value {
+
+      color: var(--blue);
+
+      font-size: 10px;
+
+      font-weight: 800;
+
+      text-align: right;
+
+    }
+
+
+    .source-link {
+
+      display: inline-flex;
+
+      margin-top: 20px;
+
+      color: var(--blue);
+
+      font-size: 9px;
+
+      font-weight: 800;
+
+    }
+
+
+    .load-error {
+
+      padding: 20px;
+
+      border:
+        1px solid #efd5d5;
+
+      border-radius: 12px;
+
+      background:
+        #fff7f7;
+
+      color: #8c4c4c;
+
+      font-size: 11px;
+
+      line-height: 1.7;
+
+    }
+
+
+    /* =========================================================
+       SYNTHESIS
+    ========================================================= */
+
+
+    .synthesis-grid {
+
+      display: grid;
+
+      grid-template-columns:
+        repeat(3, 1fr);
+
+      gap: 14px;
+
+      margin-top: 38px;
+
+    }
+
+
+    .synthesis-card {
+
+      min-height: 235px;
+
+      padding: 25px;
+
+      border:
+        1px solid var(--border);
+
+      border-radius: 15px;
+
+      background: white;
+
+    }
+
+
+    .synthesis-card span {
+
+      color: var(--cyan);
+
+      font-size: 9px;
+
+      font-weight: 800;
+
+    }
+
+
+    .synthesis-card h3 {
+
+      margin-top: 17px;
+
+      color: var(--navy);
+
+      font-size: 17px;
+
+    }
+
+
+    .synthesis-card p {
+
+      margin-top: 9px;
+
+      color: var(--muted);
+
+      font-size: 10px;
+
+      line-height: 1.68;
+
+    }
+
+
+    /* =========================================================
+       CTA
+    ========================================================= */
+
+
+    .final-cta {
+
+      padding:
+        58px 0;
+
+      color: white;
+
+      background:
+
+        linear-gradient(
+          110deg,
+          #0b2845,
+          #145879
+        );
+
+    }
+
+
+    .final-cta-inner {
+
+      display: flex;
+
+      align-items: center;
+      justify-content: space-between;
+
+      gap: 35px;
+
+    }
+
+
+    .final-cta h2 {
+
+      margin-bottom: 8px;
+
+      font-size:
+        clamp(
+          27px,
+          3vw,
+          38px
+        );
+
+    }
+
+
+    .final-cta p {
+
+      max-width: 740px;
+
+      color: #c7dce7;
+
+      font-size: 13px;
+
+    }
+
+
+    .btn {
+
+      min-height: 48px;
+
+      display: inline-flex;
+
+      align-items: center;
+      justify-content: center;
+
+      padding:
+        0 22px;
+
+      border-radius: 9px;
+
+      background:
+
+        linear-gradient(
+          90deg,
+          #79d5dd,
+          #55bedb
+        );
+
+      color: #082b46;
+
+      font-size: 13px;
+
+      font-weight: 800;
+
+      flex-shrink: 0;
+
+    }
+
+
+    /* =========================================================
+       FOOTER
+    ========================================================= */
+
+
+    footer {
+
+      padding:
+        42px 0 24px;
+
+      background:
+        #0b253f;
+
+      color: white;
+
+    }
+
+
+    .footer-grid {
+
+      display: grid;
+
+      grid-template-columns:
+        1.1fr 1fr;
+
+      gap: 55px;
+
+    }
+
+
+    .footer-project strong {
+
+      display: block;
+
+      margin-bottom: 8px;
+
+      font-size: 14px;
+
+    }
+
+
+    .footer-project p {
+
+      max-width: 520px;
+
+      color: #b7cdd8;
+
+      font-size: 11px;
+
+      line-height: 1.65;
+
+    }
+
+
+    .footer-links {
+
+      display: flex;
+
+      flex-wrap: wrap;
+
+      justify-content: flex-end;
+
+      gap:
+        9px 18px;
+
+    }
+
+
+    .footer-links a {
+
+      color: #c3d7df;
+
+      font-size: 11px;
+
+      font-weight: 700;
+
+    }
+
+
+    .footer-links a:hover {
+
+      color: #7ce0e5;
+
+    }
+
+
+    .copyright {
+
+      margin-top: 30px;
+
+      padding-top: 18px;
+
+      border-top:
+        1px solid
+        rgba(255, 255, 255, 0.09);
+
+      color: #829eac;
+
+      font-size: 10px;
+
+    }
+
+
+    /* =========================================================
+       RESPONSIVE
+    ========================================================= */
+
+
+    @media(max-width: 1200px) {
+
+      .desktop-nav,
+      .language {
+
+        display: none;
+
+      }
+
+
+      .mobile-toggle {
+
+        display: block;
+
+      }
+
+
+      .summary-grid,
+      .profile-grid,
+      .sample-grid,
+      .benchmark-kpis {
+
+        grid-template-columns:
+          repeat(2, 1fr);
+
+      }
+
+    }
+
+
+    @media(max-width: 950px) {
+
+      .page-hero-inner {
+
+        grid-template-columns: 1fr;
+
+      }
+
+
+      .logic-flow,
+      .result-grid,
+      .correlation-grid,
+      .synthesis-grid {
+
+        grid-template-columns:
+          repeat(2, 1fr);
+
+      }
+
+
+      .logic-step::after {
+
+        display: none !important;
+
+      }
+
+
+      .footer-grid {
+
+        grid-template-columns: 1fr;
+
+      }
+
+
+      .footer-links {
+
+        justify-content: flex-start;
+
+      }
+
+    }
+
+
+    @media(max-width: 700px) {
+
+      .brand-text small {
+
+        display: none;
+
+      }
+
+
+      .page-hero h1 {
+
+        font-size: 41px;
+
+      }
+
+
+      .hero-stats,
+      .logic-flow,
+      .summary-grid,
+      .profile-grid,
+      .sample-grid,
+      .result-grid,
+      .correlation-grid,
+      .perspective-grid,
+      .synthesis-grid,
+      .benchmark-kpis,
+      .toolbar {
+
+        grid-template-columns: 1fr;
+
+      }
+
+
+      .tabs {
+
+        width: 100%;
+
+        flex-direction: column;
+
+      }
+
+
+      .tab-button {
+
+        width: 100%;
+
+      }
+
+
+      .bar-row {
+
+        grid-template-columns:
+          100px 1fr;
+
+      }
+
+
+      .bar-value {
+
+        grid-column: 2;
+
+        text-align: left;
+
+      }
+
+
+      .note {
+
+        grid-template-columns: 1fr;
+
+      }
+
+
+      .standard-section {
+
+        padding:
+          64px 0;
+
+      }
+
+
+      .final-cta-inner {
+
+        display: block;
+
+      }
+
+
+      .final-cta .btn {
+
+        margin-top: 22px;
+
+      }
+
+    }
+
+  
+:root{--max-width:1320px;--navy:#192e49;--navy-dark:#132039;--blue:#3455a3;--cyan:#327e98;--turquoise:#6ec7bd;--muted:#536879;--background:#f4f7fa}
+.page-hero{background:linear-gradient(116deg,#132039,#1d3552 60%,#30516c)}.page-hero-inner{min-height:0;padding:36px 0;gap:40px;grid-template-columns:1.15fr .85fr}.page-hero h1{font-size:clamp(34px,4vw,53px);margin-bottom:12px;letter-spacing:-1.3px}.hero-description{font-size:16px;line-height:1.55}.hero-eyebrow{margin-bottom:10px}.hero-card{padding:16px;border-radius:15px}.hero-card-label{font-size:11px;margin-bottom:8px}.hero-stat{min-height:0;padding:10px 12px}.hero-stat strong{font-size:25px}.hero-stat span{font-size:12px}.jump-links,.next-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.jump-links a{border:1px solid #718a9f;border-radius:7px;padding:7px 10px;color:#eaf5f8;font-size:13px;font-weight:700}.jump-links a:hover{background:#36536c}.next-links a,.note a{color:var(--blue);font-size:14px;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.standard-section{padding:34px 0;scroll-margin-top:94px}.section-title{font-size:clamp(24px,2.7vw,34px);max-width:none;letter-spacing:-.7px}.section-label{font-size:11px;margin-bottom:5px}.section-description{margin-top:7px;font-size:14px;max-width:1100px;line-height:1.55}.sub-title{font-size:23px;margin-top:24px;scroll-margin-top:100px}.sub-description{font-size:14px;margin-top:7px;line-height:1.55}.tabs{margin-top:20px;gap:5px}.tab-button{font-size:14px;min-height:40px}.tab-panel{margin-top:18px}.summary-grid,.profile-grid,.sample-grid,.result-grid,.correlation-grid,.synthesis-grid,.perspective-grid{gap:12px;margin-top:14px}.summary-card,.profile-card,.sample-card,.result-card,.correlation-card,.synthesis-card,.perspective-card{min-height:0;padding:16px;min-width:0}.summary-card span,.sample-card span,.profile-code,.result-card .code,.correlation-card span,.synthesis-card span,.perspective-card span{font-size:11px;color:var(--muted);min-height:0}.summary-card strong,.result-card .number,.correlation-card strong{margin-top:7px;font-size:26px}.summary-card p,.sample-card p,.profile-card p,.result-card p,.correlation-card p,.synthesis-card p,.perspective-card p{font-size:14px;line-height:1.55}.profile-card h3,.result-card h3,.correlation-card h3,.synthesis-card h3,.perspective-card h3{margin-top:7px;font-size:17px;line-height:1.35}.profile-code{margin-bottom:7px}.status{font-size:11px;margin-top:8px}.education-intro .summary-card{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}.education-intro .summary-card p{flex:1;min-width:180px;margin:0}.education-intro .summary-card strong{margin:0}.note{margin-top:14px;padding:15px;gap:12px;grid-template-columns:36px 1fr}.note-icon{width:34px;height:34px}.note strong{font-size:15px}.note p{font-size:13px}.corr-track{margin-top:10px}.table-wrap{margin-top:12px}th,td{font-size:13px;padding:10px}th{font-size:11px}.table-wrap table{min-width:620px}.business-intro{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap;color:var(--muted);font-size:14px}.business-intro strong{font-size:29px;color:var(--navy)}.business-intro p{font-size:12px;flex:1;min-width:220px}.coeff-panel{margin-top:14px;padding:20px;background:white;border:1px solid var(--border);border-radius:14px}.coeff-head{display:flex;align-items:flex-start;justify-content:space-between;gap:15px}.coeff-head h3{font-size:19px;color:var(--navy)}.coeff-head p,.chart-note{font-size:13px;color:var(--muted)}.model-stat{text-align:right;flex-shrink:0}.model-stat strong{font-size:27px;color:var(--navy);display:block;line-height:1.2}.model-stat span{font-size:12px;color:var(--muted)}.coef-chart{margin:17px 0 8px;display:grid;gap:13px}.coef-row{display:grid;grid-template-columns:minmax(155px,1fr) minmax(140px,2fr) 68px;gap:13px;align-items:center;font-size:14px}.coef-label{font-weight:700}.coef-label small{display:block;color:var(--muted);font-size:12px;font-weight:400}.coef-track{position:relative;background:#edf2f5;height:23px;border-radius:5px}.coef-zero{position:absolute;left:50%;height:100%;border-left:1px solid #536879;z-index:1}.coef-bar{position:absolute;height:100%;border-radius:4px;background:#217f77}.coef-bar.neg{background:#a15151}.coef-row strong{font-variant-numeric:tabular-nums;text-align:right}.axis div{display:flex;justify-content:space-between;font-size:11px;color:var(--muted)}.fold{background:white;border:1px solid var(--border);border-radius:12px;margin-top:13px}.fold summary{cursor:pointer;font-size:15px;font-weight:700;color:var(--blue);padding:14px 18px}.fold-body{padding:0 16px 16px}.fold-body .sub-title{font-size:19px}.shell{margin-top:15px;border-radius:15px}.toolbar{padding:15px 19px}.control label{font-size:12px;color:var(--muted)}.control select{font-size:14px;min-width:0}.control{min-width:0}.shell-main{padding:18px}.benchmark-banner{margin-bottom:12px;padding:14px}.benchmark-banner strong{font-size:17px}.benchmark-banner p{font-size:13px}.benchmark-kpis{gap:9px;grid-template-columns:repeat(5,minmax(0,1fr))}.benchmark-kpi{padding:12px;min-width:0}.benchmark-kpi span{font-size:11px;color:var(--muted);min-height:0}.benchmark-kpi strong{font-size:clamp(16px,1.7vw,24px);overflow-wrap:anywhere}.benchmark-kpi small,.bar-label,.bar-value,.source-link{font-size:13px}.bars{margin-top:18px;gap:9px}.bar-row{padding:6px;border:1px solid transparent;border-radius:5px}.bar-row.selected-size{background:#eaf4f6;border-color:#a9cdd5}.track{height:13px}.bar-scale{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);margin:7px 102px 0 157px}.load-error{font-size:14px}.footer-project p,.footer-links a{font-size:12px}footer{padding:30px 0 20px}.mobile-menu{max-height:calc(100dvh - 70px);overflow-y:auto}a:focus-visible,button:focus-visible,summary:focus-visible,select:focus-visible{outline:2px solid #327e98;outline-offset:3px}
+@media(max-width:1100px){.benchmark-kpis{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:950px){.page-hero-inner{grid-template-columns:1fr;gap:14px;padding:28px 0}.hero-stats{grid-template-columns:repeat(4,minmax(0,1fr))}.profile-grid,.summary-grid,.sample-grid,.result-grid,.correlation-grid,.synthesis-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.standard-section{padding:25px 0;scroll-margin-top:80px}.brand{min-width:0;flex-shrink:1;gap:8px}.brand-text strong{font-size:12px;overflow-wrap:anywhere}.logo-mark,.mobile-toggle{flex-shrink:0}.navbar{gap:12px;min-height:70px}.page-hero h1{font-size:34px}.hero-stats,.benchmark-kpis,.sample-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.result-grid,.correlation-grid,.profile-grid,.synthesis-grid,.perspective-grid{grid-template-columns:1fr}.tabs{flex-direction:row;flex-wrap:wrap;width:100%}.tab-button{width:auto;flex:1;min-width:90px;padding:0 10px;font-size:13px}.coeff-head{flex-wrap:wrap}.model-stat{text-align:left}.coef-row{grid-template-columns:minmax(0,1fr) 64px;gap:5px}.coef-label{grid-column:1/-1}.coef-row.axis>span:first-child{display:none}.coef-row.axis>div{grid-column:1}.shell-main,.toolbar{padding:12px}.note{grid-template-columns:1fr}.bar-row{grid-template-columns:95px minmax(0,1fr)}.bar-scale{margin:5px 0 0 107px}.footer-grid{gap:20px}.fold-body{padding:0 10px 10px}.coeff-panel{padding:13px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<link rel="alternate" hreflang="bg" href="https://sabrinakalinkova.github.io/digital-competitiveness-bulgaria/organizations.html"><link rel="alternate" hreflang="en" href="https://sabrinakalinkova.github.io/digital-competitiveness-bulgaria/en/organizations.html"><link rel="canonical" href="https://sabrinakalinkova.github.io/digital-competitiveness-bulgaria/en/organizations.html"><style id="bilingual-language-style">
+
+        .language {
+            display: flex !important;
+            align-items: center;
+            gap: 4px;
+            flex-shrink: 0;
+            white-space: nowrap;
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        .language a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 5px 8px;
+            border-radius: 5px;
+            color: #536879;
+            text-decoration: none;
+            transition: .2s ease;
+        }
+
+        .language a:hover {
+            background: #eef5f9;
+            color: #3455a3;
+        }
+
+        .language a[aria-current="page"] {
+            background: #192e49;
+            color: #ffffff;
+        }
+
+        .language a:focus-visible {
+            outline: 2px solid #327e98;
+            outline-offset: 3px;
+        }
+
+        @media (max-width: 1200px) {
+
+            .language {
+                display: flex !important;
+                margin-left: auto;
+            }
+
+        }
+
+        @media (max-width: 700px) {
+
+            .navbar {
+                gap: 8px;
+            }
+
+            .brand {
+                min-width: 0;
+                flex-shrink: 1;
+                gap: 8px;
+            }
+
+            .brand-text strong {
+                font-size: 12px;
+                overflow-wrap: anywhere;
+            }
+
+            .brand-text small {
+                display: none;
+            }
+
+            .language a {
+                padding: 4px;
+            }
+
+            .logo-mark,
+            .mobile-toggle {
+                flex-shrink: 0;
+            }
+
+        }
+
+    </style></head>
+<body>
+<!-- =========================================================
+     HEADER
+========================================================= -->
+<header>
+<div class="container navbar">
+<a aria-label="Home" class="brand" href="index.html">
+<div aria-hidden="true" class="logo-mark">
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+</div>
+<div class="brand-text">
+<strong>Digital<br>Competitiveness</strong>
+<small>of Bulgaria's socio-economic system</small>
+</div>
+</a>
+<nav aria-label="Main navigation" class="desktop-nav">
+<a href="index.html">Home</a>
+<a href="about.html">About the Project</a>
+<a href="methodology.html">Methodology</a>
+<div class="nav-dropdown active">
+<button aria-haspopup="true" type="button">Data &amp; Analysis<span class="dropdown-arrow">
+            ▼
+          </span>
+</button>
+<div class="dropdown-menu">
+<a href="data-indices.html">Data and Indicators</a>
+<a href="national.html">National Analysis</a>
+<a href="regions.html">Regional Analysis</a>
+<a href="sectors.html">Sectoral Analysis</a>
+<a class="active" href="organizations.html">Organizational Analysis</a>
+<a href="../benchmark.html">
+            European Benchmark
+          </a>
+</div>
+</div>
+<a href="../results.html">Results</a>
+<a href="../publications.html">Publications</a>
+<a href="../team.html">Team</a>
+</nav>
+<div class="language" role="group" aria-label="Language">
+
+            <a href="https://sabrinakalinkova.github.io/digital-competitiveness-bulgaria/organizations.html" lang="bg" hreflang="bg" aria-label="Български">
+
+                BG
+
+            </a>
+
+            <span aria-hidden="true">|</span>
+
+            <a href="https://sabrinakalinkova.github.io/digital-competitiveness-bulgaria/en/organizations.html" lang="en" hreflang="en" aria-label="English" aria-current="page">
+
+                EN
+
+            </a>
+
+        </div>
+<button aria-expanded="false" aria-label="Open menu" class="mobile-toggle" id="mobileToggle" type="button">
+      ☰
+    </button>
+</div>
+<div class="mobile-menu" id="mobileMenu">
+<a href="index.html">Home</a>
+<a href="about.html">About the Project</a>
+<a href="methodology.html">Methodology</a>
+<div class="mobile-group-label">Data &amp; Analysis</div>
+<a class="mobile-sub" href="data-indices.html">Data and Indicators</a>
+<a class="mobile-sub" href="national.html">National Analysis</a>
+<a class="mobile-sub" href="regions.html">Regional Analysis</a>
+<a class="mobile-sub" href="sectors.html">Sectoral Analysis</a>
+<a class="mobile-sub active" href="organizations.html">Organizational Analysis</a>
+<a class="mobile-sub" href="../benchmark.html">
+      European Benchmark
+    </a>
+<a href="../results.html">Results</a>
+<a href="../publications.html">Publications</a>
+<a href="../team.html">Team</a>
+</div>
+</header>
+<main>
+<!-- =========================================================
+     HERO
+========================================================= -->
+<section class="page-hero">
+<div class="container page-hero-inner">
+<div>
+<div class="hero-eyebrow">Analytical Level 04</div>
+<h1>Organizational Analysis</h1>
+<p class="hero-description">How technological resources, human capabilities and strategic integration relate to organizational outcomes in education, healthcare and business.</p><div class="jump-links"><a data-open-panel="businessPanel" href="#empirical">Business Results</a><a data-open-panel="healthPanel" href="#empirical">Healthcare</a><a data-open-panel="educationPanel" href="#empirical">Education</a><a data-open-panel="businessPanel" href="#nsi">NSI Benchmark</a></div>
+</div>
+<aside class="hero-card">
+<div class="hero-card-label">Empirical Coverage</div>
+<div class="hero-stats">
+<div class="hero-stat">
+<strong>4,206</strong>
+<span>observations in education</span>
+</div>
+<div class="hero-stat">
+<strong>
+            286
+          </strong>
+<span>healthcare respondents</span>
+</div>
+<div class="hero-stat">
+<strong>
+            633
+          </strong>
+<span>valid observations in the business study</span>
+</div>
+<div class="hero-stat">
+<strong>
+            10
+          </strong>
+<span>official NSI business benchmark indicators</span>
+</div>
+</div>
+</aside>
+</div>
+</section>
+<!-- =========================================================
+     ORGANIZATIONAL LOGIC
+========================================================= -->
+
+<!-- =========================================================
+     EMPIRICAL ANALYSIS
+========================================================= -->
+<section class="standard-section section-alt" id="empirical">
+<div class="container">
+<div class="section-label">Empirical Research Areas</div>
+<h2 class="section-title">Empirical Results by Research Area</h2>
+<p class="section-description">The three studies use different units of observation and measurement instruments. Their results are examined independently, without aggregation into a universal organizational index.</p>
+<div aria-label="Empirical Research Areas" class="tabs" role="tablist"><button aria-controls="businessPanel" aria-selected="true" class="tab-button active" data-tab="businessPanel" id="tab-businessPanel" role="tab" tabindex="0" type="button">Business</button>
+<button aria-controls="educationPanel" aria-selected="false" class="tab-button" data-tab="educationPanel" id="tab-educationPanel" role="tab" tabindex="-1" type="button">Education</button>
+<button aria-controls="healthPanel" aria-selected="false" class="tab-button" data-tab="healthPanel" id="tab-healthPanel" role="tab" tabindex="-1" type="button">Healthcare</button>
+
+</div>
+<!-- =====================================================
+         EDUCATION
+    ====================================================== -->
+<div aria-labelledby="tab-educationPanel" class="tab-panel" id="educationPanel" role="tabpanel" tabindex="0">
+<div class="education-intro">
+<article class="summary-card">
+<span>Empirical Dataset</span>
+<strong>4,206</strong>
+<p>Observations in the study of the education system.</p>
+<p>Four analytical components: DII, DEI, DCI and DOI. Regional RDRI values are available in the regional analysis module.</p></article>
+
+
+
+</div>
+<h3 class="sub-title">Organizational Dimensions in Education</h3>
+<p class="sub-description">At the organizational level, the study examines the conditions that enable or constrain the effective use of digital technologies in educational institutions.</p>
+<div class="profile-grid">
+<article class="profile-card">
+<div class="profile-code">DII · EDU 01</div>
+<h3>Digital Infrastructure</h3>
+<p>Availability of technology, access to digital resources and the necessary infrastructure.</p>
+</article>
+<article class="profile-card">
+<div class="profile-code">DEI · EDU 02</div>
+<h3>Digital Engagement</h3>
+<p>Actual use of digital tools in teaching, communication and organizational activities.</p>
+</article>
+<article class="profile-card">
+<div class="profile-code">DCI · EDU 03</div>
+<h3>Digital Competencies</h3>
+<p>Capabilities for effective and sustainable use of digital technologies.</p>
+</article>
+<article class="profile-card">
+<div class="profile-code">DOI · EDU 04</div>
+<h3>Digital Obstacles</h3>
+<p>Organizational, technological and human constraints that hinder digital transformation.</p>
+</article>
+</div>
+<div class="note">
+<div class="note-icon">
+          i
+        </div>
+<div>
+<strong>Organizational analysis is distinct from the regional RDRI</strong>
+<p>This page focuses on organizational dimensions. Regional values and differences across the six planning regions are presented in the separate regional analysis.<a href="regions.html">Explore Regional Analysis →</a></p>
+</div>
+</div>
+</div>
+<!-- =====================================================
+         HEALTH
+    ====================================================== -->
+<div aria-labelledby="tab-healthPanel" class="tab-panel" id="healthPanel" role="tabpanel" tabindex="0">
+<div class="education-intro">
+<article class="summary-card">
+<span>Empirical Dataset</span>
+<strong>
+            286
+          </strong>
+<p>Respondents in the healthcare study.</p>
+</article>
+
+
+
+</div><h3 class="sub-title">Observed Relationships</h3><div class="correlation-grid">
+<article class="correlation-card">
+<span>
+            HLT / C01
+          </span>
+<strong>
+            r = 0.510
+          </strong>
+<h3>Technology and Satisfaction</h3>
+<p>A positive statistical association between the technological component and satisfaction.</p>
+<div aria-hidden="true" class="corr-track">
+<div class="corr-fill" style="width:51%;"></div>
+</div>
+</article>
+<article class="correlation-card">
+<span>
+            HLT / C02
+          </span>
+<strong>
+            r = 0.495
+          </strong>
+<h3>Training and Satisfaction</h3>
+<p>Higher values of the training component are positively associated with satisfaction.</p>
+<div aria-hidden="true" class="corr-track">
+<div class="corr-fill" style="width:49.5%;"></div>
+</div>
+</article>
+<article class="correlation-card">
+<span>
+            HLT / C03
+          </span>
+<strong>
+            r = 0.488
+          </strong>
+<h3>Skills and Technological Problems</h3>
+<p>Interpretation depends on the coding direction of the scale used to measure technological problems.</p>
+<div aria-hidden="true" class="corr-track">
+<div class="corr-fill" style="width:48.8%;"></div>
+</div>
+</article>
+</div>
+<h3 class="sub-title">Organizational Dimensions in Healthcare</h3>
+<div class="profile-grid">
+<article class="profile-card">
+<div class="profile-code">
+            HLT 01
+          </div>
+<h3>Technological Environment</h3>
+<p>Availability and use of digital solutions in organizational activities.</p>
+</article>
+<article class="profile-card">
+<div class="profile-code">
+            HLT 02
+          </div>
+<h3>Training</h3>
+<p>Preparation and development of human capital for work in a digital environment.</p>
+</article>
+<article class="profile-card">
+<div class="profile-code">
+            HLT 03
+          </div>
+<h3>Digital Skills</h3>
+<p>Practical capabilities for using technology in work processes.</p>
+</article>
+<article class="profile-card">
+<div class="profile-code">
+            HLT 04
+          </div>
+<h3>Organizational Outcome</h3>
+<p>Satisfaction, technological problems and the perceived effectiveness of the digital environment.</p>
+</article>
+</div>
+
+
+
+<div class="note">
+<div class="note-icon">
+          r
+        </div>
+<div>
+<strong>Correlation Does Not Imply Causation</strong>
+<p>The observed relationships indicate statistical associations. Causal interpretation requires additional identification and modelling assumptions.</p>
+</div>
+</div>
+</div>
+<!-- =====================================================
+         BUSINESS
+    ====================================================== -->
+<div aria-labelledby="tab-businessPanel" class="tab-panel active" id="businessPanel" role="tabpanel" tabindex="0"><div class="business-intro"><strong>633</strong><span>valid observations in the business study</span><p>Hypotheses H1–H4 refer specifically to the business study and are distinct from the overarching research hypotheses of the project.</p></div><h3 class="sub-title">Key Findings of the Business Study</h3><div class="coeff-panel"><div class="coeff-head"><div><h3>Investment, Integration and Innovation</h3><p>Regression coefficients β from the reported model specifications</p></div><div class="model-stat"><strong>0.232</strong><span>Adjusted R² · H3 Model</span></div></div><div aria-label="Investment intensity minus 0.135; strategic integration plus 0.264; maturity by integration interaction minus 0.049" class="coef-chart" role="img"><div class="coef-row"><div class="coef-label">Investment Intensity<small>p &lt; 0.001</small></div><div class="coef-track"><i class="coef-zero"></i><i class="coef-bar neg" style="left:27.500%;width:22.500%"></i></div><strong>-0.135</strong></div><div class="coef-row"><div class="coef-label">Strategic Integration<small>p &lt; 0.001</small></div><div class="coef-track"><i class="coef-zero"></i><i class="coef-bar pos" style="left:50.000%;width:44.000%"></i></div><strong>+0.264</strong></div><div class="coef-row"><div class="coef-label">Maturity × Integration<small>p &lt; 0.01</small></div><div class="coef-track"><i class="coef-zero"></i><i class="coef-bar neg" style="left:41.833%;width:8.167%"></i></div><strong>-0.049</strong></div><div class="coef-row axis"><span></span><div><span>−0.30</span><span>0</span><span>+0.30</span></div><span></span></div></div><p class="chart-note">The coefficients originate from the reported regression specifications and do not necessarily belong to a single model. The observed relationships do not establish causality.</p></div><div class="result-grid">
+<article class="result-card">
+<span class="code">Business H1</span>
+<span class="number">
+            β = −0.135
+          </span>
+<h3>Investment and Innovation Performance</h3>
+<p>Digital investment intensity has a negative and statistically significant association with innovation performance. p &lt; 0.001.</p>
+<div class="status">Business H1 is not supported</div>
+</article>
+<article class="result-card">
+<span class="code">Business H2</span>
+<span class="number">
+            p &lt; 0.05
+          </span>
+<h3>Digital Budget and Business Performance</h3>
+<p>A higher share of the digitalization budget is positively and statistically significantly associated with operational and market performance.</p>
+<div class="status">Business H2 is supported</div>
+</article>
+<article class="result-card">
+<span class="code">Business H3 / DIRECT</span>
+<span class="number">
+            β = 0.264
+          </span>
+<h3>Strategic Integration</h3>
+<p>Strategic digital integration has a positive and statistically significant association with innovation performance. p &lt; 0.001.</p>
+<div class="status">Positive Association</div>
+</article>
+<article class="result-card">
+<span class="code">Business H3 / INTERACTION</span>
+<span class="number">
+            β = −0.049
+          </span>
+<h3>Maturity × Strategic Integration</h3>
+<p>The interaction coefficient is statistically significant at p &lt; 0.01. Its negative sign indicates a possible saturation effect, requiring further investigation.</p>
+<div class="status">Conditional Support</div>
+</article>
+<article class="result-card">
+<span class="code">Business H4</span>
+<span class="number">
+            β = 0.111
+          </span>
+<h3>Capabilities and Innovation Culture</h3>
+<p>The interaction coefficient is positive but is not statistically significant after robust correction. p = 0.193.</p>
+<div class="status">Partial and Non-Robust Support</div>
+</article>
+<article class="result-card">
+<span class="code">Business H3 MODEL</span>
+<span class="number">
+            Adj. R² = 0.232
+          </span>
+<h3>Explanatory Power</h3>
+<p>The model incorporating digital maturity, strategic integration and an interaction term has an adjusted coefficient of determination of 0.232 for the variation in innovation performance.</p>
+<div class="status">Interaction Model</div>
+</article>
+</div><details class="fold"><summary>Sample and Measurement Instruments</summary><div class="fold-body"><div class="summary-grid">
+<article class="summary-card">
+<span>Valid Observations</span>
+<strong>
+            633
+          </strong>
+<p>Organizations included in the business study.</p>
+</article>
+<article class="summary-card">
+<span>National Market</span>
+<strong>
+            48.5%
+          </strong>
+<p>The primary market scope of nearly half of the organizations studied.</p>
+</article>
+<article class="summary-card">
+<span>International Market</span>
+<strong>
+            30.6%
+          </strong>
+<p>Organizations with an international market scope.</p>
+</article>
+<article class="summary-card">
+<span>Local / Regional</span>
+<strong>
+            20.9%
+          </strong>
+<p>Organizations with a local or regional market scope.</p>
+</article>
+</div><h3 class="sub-title">Sample Structure by Organization Size</h3><div class="sample-grid">
+<article class="sample-card">
+<span>
+            Micro
+          </span>
+<strong>
+            10.0%
+          </strong>
+<p>Micro organizations.</p>
+</article>
+<article class="sample-card">
+<span>
+            Small
+          </span>
+<strong>
+            27.5%
+          </strong>
+<p>Small organizations.</p>
+</article>
+<article class="sample-card">
+<span>
+            Medium
+          </span>
+<strong>
+            37.8%
+          </strong>
+<p>The largest size group in the sample.</p>
+</article>
+<article class="sample-card">
+<span>
+            Large
+          </span>
+<strong>
+            24.8%
+          </strong>
+<p>Large organizations.</p>
+</article>
+</div><h3 class="sub-title">What Does the Business Study Measure?</h3><p class="sub-description">The principal constructs are operationalized through standardized composite indices. The objective is to examine how investment intensity, technological maturity, strategic integration and organizational capabilities relate to innovation and business performance.</p><div class="profile-grid">
+<article class="profile-card">
+<div class="profile-code">
+            BUS 01
+          </div>
+<h3>Digital Investment Intensity</h3>
+<p>Scope, regularity and strategic orientation of expenditure on digital technologies.</p>
+</article>
+<article class="profile-card">
+<div class="profile-code">
+            BUS 02
+          </div>
+<h3>Digital Maturity</h3>
+<p>Availability and use of digital technologies in organizational processes.</p>
+</article>
+<article class="profile-card">
+<div class="profile-code">
+            BUS 03
+          </div>
+<h3>Strategic Integration</h3>
+<p>Alignment of digitalization with strategic objectives, innovation priorities and managerial decisions.</p>
+</article>
+<article class="profile-card">
+<div class="profile-code">
+            BUS 04
+          </div>
+<h3>Capabilities and Innovation Culture</h3>
+<p>Digital competencies, managerial vision and organizational openness to innovation.</p>
+</article>
+</div></div></details><details class="fold"><summary>Correlation Matrix · All 10 Pairs</summary><div class="fold-body"><h3 class="sub-title">Correlation Structure of the Principal Indices</h3><p class="sub-description">All reported business indices are standardized. The table presents Pearson correlation coefficients for N = 633.</p><div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Variable X</th>
+<th>Variable Y</th>
+<th>
+                Pearson r
+              </th>
+<th>Significance</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Digital Investment Intensity</td>
+<td>Digital Maturity</td>
+<td class="number-cell">0.648</td>
+<td>p &lt; 0.001</td>
+</tr>
+<tr>
+<td>Digital Investment Intensity</td>
+<td>Strategic Digital Integration</td>
+<td class="number-cell">−0.235</td>
+<td>p &lt; 0.001</td>
+</tr>
+<tr>
+<td>Digital Investment Intensity</td>
+<td>Digital Capabilities and Innovation Culture</td>
+<td class="number-cell">0.036</td>
+<td>n.s.</td>
+</tr>
+<tr>
+<td>Digital Investment Intensity</td>
+<td>Innovation Performance</td>
+<td class="number-cell">−0.128</td>
+<td>p &lt; 0.01</td>
+</tr>
+<tr>
+<td>Digital Maturity</td>
+<td>Strategic Digital Integration</td>
+<td class="number-cell">−0.293</td>
+<td>p &lt; 0.001</td>
+</tr>
+<tr>
+<td>Digital Maturity</td>
+<td>Digital Capabilities and Innovation Culture</td>
+<td class="number-cell">0.131</td>
+<td>p &lt; 0.01</td>
+</tr>
+<tr>
+<td>Digital Maturity</td>
+<td>Innovation Performance</td>
+<td class="number-cell">−0.150</td>
+<td>p &lt; 0.001</td>
+</tr>
+<tr>
+<td>Strategic Digital Integration</td>
+<td>Digital Capabilities and Innovation Culture</td>
+<td class="number-cell">0.000</td>
+<td>n.s.</td>
+</tr>
+<tr>
+<td>Strategic Digital Integration</td>
+<td>Innovation Performance</td>
+<td class="number-cell">0.448</td>
+<td>p &lt; 0.001</td>
+</tr>
+<tr>
+<td>Digital Capabilities and Innovation Culture</td>
+<td>Innovation Performance</td>
+<td class="number-cell">0.057</td>
+<td>n.s.</td>
+</tr>
+</tbody>
+</table>
+</div></div></details>
+
+
+
+
+
+
+<!-- EMPIRICAL RESULTS -->
+
+
+<!-- CORRELATIONS -->
+
+
+
+<!-- PROJECT + NSI -->
+<details class="fold"><summary>Project Survey and Official Statistics: Comparability</summary><div class="fold-body"><h3 class="sub-title">Project Survey and Official NSI Benchmark</h3><p class="sub-description">The two datasets serve different analytical purposes. The project survey examines the organizational mechanisms of digital transformation. NSI statistics describe the adoption of specific technologies by enterprise size.</p><div class="perspective-grid">
+<article class="perspective-card">
+<span>
+            PROJECT SURVEY
+          </span>
+<h3>How Do Organizations Manage Digitalization?</h3>
+<p>Investment intensity, digital budget, digital maturity, strategic integration, organizational capabilities, innovation performance and business performance.</p>
+</article>
+<article class="perspective-card">
+<span>
+            NSI BENCHMARK
+          </span>
+<h3>Which Technologies Do Enterprises Use?</h3>
+<p>Internet, websites, social media, cloud computing, data analytics, AI, online sales, ERP, CRM and ICT training.</p>
+</article>
+</div></div></details><h3 class="sub-title" id="nsi">Organizational Benchmark Based on NSI Data</h3>
+
+
+<!-- NSI INTERACTIVE -->
+
+<p class="sub-description">Select an official indicator and an enterprise size group. The panel displays the national profile of enterprises with 10 or more persons employed.</p>
+<div class="shell">
+<div class="toolbar">
+<div class="control">
+<label for="businessIndicator">NSI Indicator</label>
+<select id="businessIndicator">
+</select>
+</div>
+<div class="control">
+<label for="businessSize">Enterprise Size</label>
+<select id="businessSize">
+<option value="total">Total</option>
+<option value="small_10_49">10–49 persons employed</option>
+<option value="medium_50_249">50–249 persons employed</option>
+<option value="large_250_plus">250 or more persons employed</option>
+</select>
+</div>
+</div>
+<div aria-live="polite" class="shell-main" id="businessBenchmark">Loading...</div>
+</div>
+<div class="note">
+<div class="note-icon">
+          10+
+        </div>
+<div>
+<strong>Scope Limitation of the NSI Benchmark</strong>
+<p>The official ICT benchmark covers enterprises with 10 or more persons employed. Micro organizations below this threshold are included in the project sample but have no directly comparable group in the NSI benchmark.</p>
+</div>
+</div>
+<div class="note">
+<div class="note-icon">
+          ≠
+        </div>
+<div>
+<strong>Project Indices and NSI Indicators Are Distinct Measures</strong>
+<p>No direct numerical gap is calculated between the project sample and the NSI benchmark when variable definitions differ. The two datasets are used as complementary empirical perspectives.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- =========================================================
+     SYNTHESIS
+========================================================= -->
+<section class="standard-section" id="synthesis">
+<div class="container">
+<div class="section-label">Organizational Synthesis</div>
+<h2 class="section-title">What Does the Organizational Analysis Reveal?</h2>
+<p class="section-description">Organizational capabilities and strategic integration are important for interpreting digitalization and its outcomes.</p>
+<div class="synthesis-grid">
+<article class="synthesis-card">
+<span>
+          O01
+        </span>
+<h3>Resources Are Not Outcomes</h3>
+<p>The availability of technology is necessary, but it does not independently determine organizational performance.</p>
+</article>
+<article class="synthesis-card">
+<span>
+          O02
+        </span>
+<h3>Capabilities Play a Transformative Role</h3>
+<p>Skills, training, managerial vision and strategic integration influence the way technologies are used.</p>
+</article>
+<article class="synthesis-card">
+<span>
+          O03
+        </span>
+<h3>Organizational Context Matters</h3>
+<p>Organization size, sector, age, market scope and the internal management environment may influence the observed effects of digitalization.</p>
+</article>
+</div>
+<div class="next-links"><a href="../results.html">Explore Consolidated Findings →</a><a href="../benchmark.html">European Comparative Dimension →</a></div></div>
+</section>
+<!-- =========================================================
+     FINAL CTA
+========================================================= -->
+
+</main>
+<!-- =========================================================
+     FOOTER
+========================================================= -->
+<footer>
+<div class="container">
+<div class="footer-grid">
+<div class="footer-project">
+<strong>University of National and World Economy</strong>
+<p>Research Project No. 6/2024<br>Digital Competitiveness of the Socio-Economic System of Bulgaria</p>
+</div>
+<div class="footer-links">
+<a href="index.html">Home</a>
+<a href="about.html">About the Project</a>
+<a href="methodology.html">Methodology</a>
+<a href="data-indices.html">Data and Indicators</a>
+<a href="national.html">National Analysis</a>
+<a href="regions.html">Regional Analysis</a>
+<a href="sectors.html">Sectoral Analysis</a>
+<a href="organizations.html">Organizational Analysis</a>
+<a href="../benchmark.html">
+          European Benchmark
+        </a>
+<a href="../results.html">Results</a>
+<a href="../publications.html">Publications</a>
+<a href="../team.html">Team</a>
+</div>
+</div>
+<div class="copyright">© 2026 Digital Competitiveness of the Socio-Economic System of Bulgaria</div>
+</div>
+</footer>
+<script>
+
+(function(){
+
+  "use strict";
+
+
+  const $ =
+    id =>
+      document.getElementById(id);
+
+
+  /* =========================================================
+     MOBILE MENU
+  ========================================================= */
+
+
+  const mobileToggle =
+    $("mobileToggle");
+
+
+  const mobileMenu =
+    $("mobileMenu");
+
+
+  mobileToggle.addEventListener(
+    "click",
+    function(){
+
+      const isOpen =
+        mobileMenu.style.display ===
+        "block";
+
+
+      mobileMenu.style.display =
+        isOpen
+        ? "none"
+        : "block";
+
+
+      mobileToggle.setAttribute(
+        "aria-expanded",
+        String(!isOpen)
+      );
+
+    }
+  );
+
+
+  window.addEventListener(
+    "resize",
+    function(){
+
+      if(
+        window.innerWidth > 1200
+      ){
+
+        mobileMenu.style.display =
+          "none";
+
+
+        mobileToggle.setAttribute(
+          "aria-expanded",
+          "false"
+        );
+
+      }
+
+    }
+  );
+
+
+  /* =========================================================
+     MAIN TABS
+  ========================================================= */
+
+
+  const tabButtons =
+    document.querySelectorAll(
+      ".tab-button"
+    );
+
+
+  const tabPanels =
+    document.querySelectorAll(
+      ".tab-panel"
+    );
+
+
+  function activatePanel(id, focus=false){
+    tabButtons.forEach(b=>{const active=b.dataset.tab===id;b.classList.toggle('active',active);b.setAttribute('aria-selected',String(active));b.tabIndex=active?0:-1;if(active&&focus)b.focus();});
+    tabPanels.forEach(p=>p.classList.toggle('active',p.id===id));
+  }
+  tabButtons.forEach((b,i)=>{
+    b.addEventListener('click',()=>activatePanel(b.dataset.tab));
+    b.addEventListener('keydown',e=>{let j;if(e.key==='ArrowRight')j=(i+1)%tabButtons.length;else if(e.key==='ArrowLeft')j=(i+tabButtons.length-1)%tabButtons.length;else if(e.key==='Home')j=0;else if(e.key==='End')j=tabButtons.length-1;else return;e.preventDefault();activatePanel(tabButtons[j].dataset.tab,true);});
+  });
+  document.querySelectorAll('[data-open-panel]').forEach(a=>a.addEventListener('click',()=>activatePanel(a.dataset.openPanel)));
+  if(location.hash==='#nsi')activatePanel('businessPanel');
+
+  /* =========================================================
+     NSI BUSINESS BENCHMARK
+  ========================================================= */
+
+
+  let businessData = null;
+
+
+  const businessIndicator =
+    $("businessIndicator");
+
+
+  const businessSize =
+    $("businessSize");
+
+
+  function safe(
+    value
+  ){
+
+    return (
+      typeof value === "number" &&
+      Number.isFinite(value)
+    );
+
+  }
+
+
+  function formatNumber(
+    value,
+    digits = 1
+  ){
+
+    if(!safe(value)){
+
+      return "No data";
+
+    }
+
+
+    return new Intl.NumberFormat(
+      "en-GB",
+      {
+        minimumFractionDigits:
+          digits,
+
+        maximumFractionDigits:
+          digits
+      }
+    ).format(value);
+
+  }
+
+
+  function sizeName(
+    code
+  ){
+
+    const labels = {
+
+      total:
+        "Total",
+
+      small_10_49:
+        "10–49 persons employed",
+
+      medium_50_249:
+        "50–249 persons employed",
+
+      large_250_plus:
+        "250 or more persons employed"
+
+    };
+
+
+    return (
+      labels[code] ||
+      code
+    );
+
+  }
+
+
+  function esc(value){return String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+  function sourceURL(value){try{const u=new URL(value);return ['https:','http:'].includes(u.protocol)?esc(u.href):'';}catch{return '';}}
+  function renderBusinessBenchmark(){
+
+    if(!businessData){
+
+      $("businessBenchmark").innerHTML = `
+
+        <div class="load-error">
+
+          Официалният бизнес benchmark
+          не може да бъде зареден.
+
+          Провери дали
+          <strong>nsi-organizational-business.json</strong>
+          е качен
+          в същата папка
+          като organizations.html.
+
+        </div>
+
+      `;
+
+      return;
+
+    }
+
+
+    const indicator =
+      businessData.indicators.find(
+        item =>
+          item.code ===
+          businessIndicator.value
+      );
+
+
+    if(!indicator){
+
+      return;
+
+    }
+
+
+    const selectedSize =
+      businessSize.value;
+
+
+    const selectedValue =
+      indicator.values[
+        selectedSize
+      ];
+
+
+    const total =
+      indicator.values.total;
+
+
+    const small =
+      indicator.values.small_10_49;
+
+
+    const medium =
+      indicator.values.medium_50_249;
+
+
+    const large =
+      indicator.values.large_250_plus;
+
+
+    const gapLargeSmall =
+      (
+        safe(large) &&
+        safe(small)
+      )
+      ? (
+          large -
+          small
+        )
+      : null;
+
+
+    const gapSelectedTotal =
+      (
+        safe(selectedValue) &&
+        safe(total)
+      )
+      ? (
+          selectedValue -
+          total
+        )
+      : null;
+
+
+    const rows = [
+
+      {
+        label:
+          "Total",
+        code: "total",
+
+        value:
+          total
+      },
+
+      {
+        label:
+          "10–49",
+        code: "small_10_49",
+
+        value:
+          small
+      },
+
+      {
+        label:
+          "50–249",
+        code: "medium_50_249",
+
+        value:
+          medium
+      },
+
+      {
+        label:
+          "250+",
+        code: "large_250_plus",
+
+        value:
+          large
+      }
+
+    ];
+
+
+    const max = 100;
+
+
+    $("businessBenchmark").innerHTML = `
+
+      <div class="benchmark-banner">
+
+        <strong>
+          ${esc(indicator.label)}
+        </strong>
+
+        <p>
+          ${
+            esc(indicator.dimension ||
+            "Organizational Benchmark")
+          }
+
+          · ${esc(indicator.year)}
+
+          ${
+            indicator.reference_note
+            ? (
+                "<br>" +
+                esc(indicator.reference_note)
+              )
+            : ""
+          }
+        </p>
+
+      </div>
+
+
+      <div class="benchmark-kpis">
+
+
+        <div class="benchmark-kpi">
+
+          <span>
+            Избрана група
+          </span>
+
+          <strong>
+            ${
+              safe(selectedValue)
+              ? (
+                  formatNumber(
+                    selectedValue
+                  ) +
+                  "%"
+                )
+              : "No data"
+            }
+          </strong>
+
+          <small>
+            ${sizeName(selectedSize)}
+          </small>
+
+        </div>
+
+
+        <div class="benchmark-kpi">
+
+          <span>
+            Total
+          </span>
+
+          <strong>
+            ${
+              safe(total)
+              ? (
+                  formatNumber(total) +
+                  "%"
+                )
+              : "No data"
+            }
+          </strong>
+
+          <small>
+            предприятия 10+
+          </small>
+
+        </div>
+
+
+        <div class="benchmark-kpi">
+
+          <span>
+            Малки
+          </span>
+
+          <strong>
+            ${
+              safe(small)
+              ? (
+                  formatNumber(small) +
+                  "%"
+                )
+              : "No data"
+            }
+          </strong>
+
+          <small>
+            10–49 persons employed
+          </small>
+
+        </div>
+
+
+        <div class="benchmark-kpi">
+
+          <span>
+            Големи
+          </span>
+
+          <strong>
+            ${
+              safe(large)
+              ? (
+                  formatNumber(large) +
+                  "%"
+                )
+              : "No data"
+            }
+          </strong>
+
+          <small>
+            250 or more
+          </small>
+
+        </div>
+
+
+        <div class="benchmark-kpi">
+
+          <span>
+            Gap 250+ спрямо 10–49
+          </span>
+
+          <strong>
+            ${
+              safe(gapLargeSmall)
+              ? (
+                  (
+                    gapLargeSmall > 0
+                    ? "+"
+                    : ""
+                  ) +
+                  formatNumber(
+                    gapLargeSmall
+                  ) +
+                  " pp"
+                )
+              : "No data"
+            }
+          </strong>
+
+          <small>
+            абсолютна разлика
+          </small>
+
+        </div>
+
+
+      </div>
+
+
+      <div class="bars">
+
+        ${
+          rows
+            .map(
+              item => `
+
+                <div class="bar-row ${item.code === selectedSize ? "selected-size" : ""}">
+
+                  <div class="bar-label">
+                    ${item.label}
+                  </div>
+
+                  <div class="track">
+
+                    <div
+                      class="fill"
+                      style="
+                        width:
+                        ${
+                          safe(item.value) &&
+                          max
+                          ? (
+                              Math.max(0, Math.min(100, item.value))
+                            )
+                          : 0
+                        }%
+                      "
+                    ></div>
+
+                  </div>
+
+                  <div class="bar-value">
+
+                    ${
+                      safe(item.value)
+                      ? (
+                          formatNumber(
+                            item.value
+                          ) +
+                          "%"
+                        )
+                      : "NA"
+                    }
+
+                  </div>
+
+                </div>
+
+              `
+            )
+            .join("")
+        }
+
+      </div>
+
+
+      <div class="bar-scale" aria-hidden="true"><span>0%</span><span>50%</span><span>100%</span></div>
+      <div class="note">
+
+        <div class="note-icon">
+          Δ
+        </div>
+
+        <div>
+
+          <strong>
+            Избрана група спрямо общото равнище
+          </strong>
+
+          <p>
+
+            ${
+              safe(gapSelectedTotal)
+              ? (
+                  sizeName(selectedSize) +
+                  ": " +
+                  (
+                    gapSelectedTotal > 0
+                    ? "+"
+                    : ""
+                  ) +
+                  formatNumber(
+                    gapSelectedTotal
+                  ) +
+                  " percentage points relative to the overall value."
+                )
+              : (
+                  "Insufficient data for the selected combination."
+                )
+            }
+
+          </p>
+
+        </div>
+
+      </div>
+
+
+      ${
+        sourceURL(indicator.source_url)
+        ? `
+
+            <a
+              class="source-link"
+              href="${sourceURL(indicator.source_url)}"
+              target="_blank"
+              rel="noopener"
+            >
+              Официален източник НСИ ↗
+            </a>
+
+          `
+        : ""
+      }
+
+    `;
+
+  }
+
+
+  async function loadBusinessData(){
+
+    try{
+
+      const response =
+        await fetch(
+          "../nsi-organizational-business.json"
+        );
+
+
+      if(!response.ok){
+
+        throw new Error(
+          "HTTP " +
+          response.status
+        );
+
+      }
+
+
+      const payload = await response.json();
+      if(!Array.isArray(payload.indicators) || !payload.indicators.length || payload.indicators.some(i=>!i || typeof i.code!=='string' || !i.values || typeof i.values!=='object')) throw new Error('Invalid indicators');
+      businessData = payload;
+
+
+      businessIndicator.innerHTML =
+        "";
+
+
+      const groups =
+        {};
+
+
+      businessData.indicators.forEach(
+        function(indicator){
+
+          const group =
+            indicator.dimension ||
+            "Other";
+
+
+          if(!groups[group]){
+
+            groups[group] = [];
+
+          }
+
+
+          groups[group].push(
+            indicator
+          );
+
+        }
+      );
+
+
+      Object.entries(
+        groups
+      ).forEach(
+        function(
+          [groupName, indicators]
+        ){
+
+          const group =
+            document.createElement(
+              "optgroup"
+            );
+
+
+          group.label =
+            groupName;
+
+
+          indicators.forEach(
+            function(indicator){
+
+              const option =
+                document.createElement(
+                  "option"
+                );
+
+
+              option.value =
+                indicator.code;
+
+
+              option.textContent =
+                indicator.label +
+                " [" +
+                indicator.year +
+                "]";
+
+
+              group.appendChild(
+                option
+              );
+
+            }
+          );
+
+
+          businessIndicator.appendChild(
+            group
+          );
+
+        }
+      );
+
+
+      if(
+        businessData.indicators.some(
+          item =>
+            item.code ===
+            "ai_pct"
+        )
+      ){
+
+        businessIndicator.value =
+          "ai_pct";
+
+      }
+
+
+      businessIndicator.addEventListener(
+        "change",
+        renderBusinessBenchmark
+      );
+
+
+      businessSize.addEventListener(
+        "change",
+        renderBusinessBenchmark
+      );
+
+
+      renderBusinessBenchmark();
+
+    }
+    catch(error){
+
+      console.error(
+        error
+      );
+
+
+      businessData = null;
+      renderBusinessBenchmark();
+
+    }
+
+  }
+
+
+  loadBusinessData();
+
+
+})();
+
+</script>
+
+
+<script id="organizational-localization">
+
+                (function () {
+
+                    const dictionary =
+                        {"Организационен анализ | Дигитална конкурентоспособност на България":"Organizational Analysis | Digital Competitiveness of Bulgaria","Организационен анализ на дигиталната конкурентоспособност в образованието, здравеопазването и бизнеса по научноизследователски проект № 6/2024.":"Organizational analysis of digital competitiveness in education, healthcare and business under Research Project No. 6/2024.","Дигитална":"Digital","конкурентоспособност":"Competitiveness","на социално-икономическата система на България":"of Bulgaria's socio-economic system","Основна навигация":"Main navigation","Начална страница":"Home","Начало":"Home","За проекта":"About the Project","Методология":"Methodology","Данни и анализи":"Data & Analysis","Данни и измерители":"Data and Indicators","Национален анализ":"National Analysis","Регионален анализ":"Regional Analysis","Секторен анализ":"Sectoral Analysis","Организационен анализ":"Organizational Analysis","Резултати":"Results","Публикации":"Publications","Екип":"Team","Отвори меню":"Open menu","Затвори меню":"Close menu","Аналитично равнище 04":"Analytical Level 04","Как технологичните ресурси, човешките способности и стратегическата интеграция се свързват с организационните резултати в образованието, здравеопазването и бизнеса.":"How technological resources, human capabilities and strategic integration relate to organizational outcomes in education, healthcare and business.","Бизнес резултати":"Business Results","НСИ benchmark":"NSI Benchmark","Емпиричен обхват":"Empirical Coverage","наблюдения в образованието":"observations in education","респонденти в здравеопазването":"healthcare respondents","валидни наблюдения в бизнес изследването":"valid observations in the business study","официални NSI business benchmark показателя":"official NSI business benchmark indicators","Емпирични направления":"Empirical Research Areas","Емпирични резултати по направления":"Empirical Results by Research Area","Трите изследвания използват различни единици на наблюдение и измервателни инструменти. Резултатите се разглеждат самостоятелно, без обединяване в универсален организационен индекс.":"The three studies use different units of observation and measurement instruments. Their results are examined independently, without aggregation into a universal organizational index.","Бизнес":"Business","Образование":"Education","Здравеопазване":"Healthcare","Емпирична база":"Empirical Dataset","Наблюдения в изследването на образователната система.":"Observations in the study of the education system.","Четири аналитични компонента: DII, DEI, DCI и DOI. Регионалните стойности на RDRI са достъпни в регионалния модул.":"Four analytical components: DII, DEI, DCI and DOI. Regional RDRI values are available in the regional analysis module.","Организационни измерения в образованието":"Organizational Dimensions in Education","На организационно равнище изследването проследява условията, които позволяват или ограничават реалното използване на цифровите технологии в образователните институции.":"At the organizational level, the study examines the conditions that enable or constrain the effective use of digital technologies in educational institutions.","Дигитална инфраструктура":"Digital Infrastructure","Технологична обезпеченост, достъп до цифрови ресурси и наличие на необходимата инфраструктура.":"Availability of technology, access to digital resources and the necessary infrastructure.","Дигитална ангажираност":"Digital Engagement","Реално използване на цифровите инструменти в учебния процес, комуникацията и организационната работа.":"Actual use of digital tools in teaching, communication and organizational activities.","Дигитални компетентности":"Digital Competencies","Способности за ефективно и устойчиво използване на цифрови технологии.":"Capabilities for effective and sustainable use of digital technologies.","Дигитални препятствия":"Digital Obstacles","Организационни, технологични и човешки ограничения, които възпрепятстват дигиталната трансформация.":"Organizational, technological and human constraints that hinder digital transformation.","Организационният разрез не е регионалният RDRI":"Organizational analysis is distinct from the regional RDRI","На тази страница фокусът е върху организационните измерения. Регионалните стойности и различията между шестте района са представени в отделния регионален анализ.":"This page focuses on organizational dimensions. Regional values and differences across the six planning regions are presented in the separate regional analysis.","Към регионалния анализ →":"Explore Regional Analysis →","Респонденти в изследването на здравеопазването.":"Respondents in the healthcare study.","Наблюдавани зависимости":"Observed Relationships","Технологии и удовлетвореност":"Technology and Satisfaction","Положителна статистическа асоциация между технологичния компонент и удовлетвореността.":"A positive statistical association between the technological component and satisfaction.","Обучение и удовлетвореност":"Training and Satisfaction","По-високите стойности на компонента за обучение са положително свързани с удовлетвореността.":"Higher values of the training component are positively associated with satisfaction.","Умения и технологични проблеми":"Skills and Technological Problems","Интерпретацията зависи от посоката на кодиране на използваната скала за технологични проблеми.":"Interpretation depends on the coding direction of the scale used to measure technological problems.","Организационни измерения в здравеопазването":"Organizational Dimensions in Healthcare","Технологична среда":"Technological Environment","Наличие и използване на цифрови решения в организационната дейност.":"Availability and use of digital solutions in organizational activities.","Обучение":"Training","Подготовка и развитие на човешкия капитал за работа в цифрова среда.":"Preparation and development of human capital for work in a digital environment.","Дигитални умения":"Digital Skills","Практически способности за използване на технологиите в работния процес.":"Practical capabilities for using technology in work processes.","Организационен резултат":"Organizational Outcome","Удовлетвореност, технологични проблеми и възприемана ефективност на дигиталната среда.":"Satisfaction, technological problems and the perceived effectiveness of the digital environment.","Корелация ≠ причинност":"Correlation Does Not Imply Causation","Наблюдаваните зависимости показват статистическа асоциация. За причинна интерпретация са необходими допълнителни идентификационни и моделни предпоставки.":"The observed relationships indicate statistical associations. Causal interpretation requires additional identification and modelling assumptions.","Хипотезите H1–H4 тук принадлежат на бизнес изследването, а не на общите работни хипотези на проекта.":"Hypotheses H1–H4 refer specifically to the business study and are distinct from the overarching research hypotheses of the project.","Основни резултати от бизнес изследването":"Key Findings of the Business Study","Инвестиции, интеграция и иновации":"Investment, Integration and Innovation","Регресионни коефициенти β от представените спецификации":"Regression coefficients β from the reported model specifications","Коригиран R² · модел H3":"Adjusted R² · H3 Model","Инвестиционен интензитет":"Investment Intensity","Стратегическа интеграция":"Strategic Integration","Зрялост × интеграция":"Maturity × Integration","Инвестиционен интензитет минус 0,135; стратегическа интеграция плюс 0,264; взаимодействие зрялост по интеграция минус 0,049":"Investment intensity minus 0.135; strategic integration plus 0.264; maturity by integration interaction minus 0.049","Коефициентите са от представените регресионни спецификации, не непременно от един модел. Наблюдаваните зависимости не доказват причинност.":"The coefficients originate from the reported regression specifications and do not necessarily belong to a single model. The observed relationships do not establish causality.","Бизнес H1":"Business H1","Бизнес H2":"Business H2","Бизнес H3 / DIRECT":"Business H3 / DIRECT","Бизнес H3 / INTERACTION":"Business H3 / INTERACTION","Бизнес H4":"Business H4","Бизнес H3 MODEL":"Business H3 MODEL","Инвестиции и иновационен резултат":"Investment and Innovation Performance","Дигиталният инвестиционен интензитет има отрицателна статистически значима връзка с иновационния резултат. p < 0,001.":"Digital investment intensity has a negative and statistically significant association with innovation performance. p < 0.001.","Бизнес H1 не е подкрепена":"Business H1 is not supported","Дигитален бюджет и бизнес резултати":"Digital Budget and Business Performance","По-високият дял на бюджета за дигитализация е положително и статистически значимо свързан с оперативното и пазарното представяне.":"A higher share of the digitalization budget is positively and statistically significantly associated with operational and market performance.","Бизнес H2 е подкрепена":"Business H2 is supported","Стратегическата дигитална интеграция има положителна и статистически значима връзка с иновационния резултат. p < 0,001.":"Strategic digital integration has a positive and statistically significant association with innovation performance. p < 0.001.","Положителна връзка":"Positive Association","Зрялост × стратегическа интеграция":"Maturity × Strategic Integration","Коефициентът на взаимодействие е статистически значим при p < 0,01. Отрицателният знак е индикация за възможен ефект на насищане; необходимо е допълнително изследване.":"The interaction coefficient is statistically significant at p < 0.01. Its negative sign indicates a possible saturation effect, requiring further investigation.","Условна подкрепа":"Conditional Support","Способности и иновационна култура":"Capabilities and Innovation Culture","Коефициентът на взаимодействие е положителен, но след робастна корекция не е статистически значим. p = 0,193.":"The interaction coefficient is positive but is not statistically significant after robust correction. p = 0.193.","Частична и неустойчива подкрепа":"Partial and Non-Robust Support","Обяснителна способност":"Explanatory Power","Моделът с дигитална зрялост, стратегическа интеграция и член на взаимодействие има коригиран коефициент на детерминация 0,232 за вариацията на иновационния резултат.":"The model incorporating digital maturity, strategic integration and an interaction term has an adjusted coefficient of determination of 0.232 for the variation in innovation performance.","Модел с взаимодействие":"Interaction Model","Извадка и измервателни инструменти":"Sample and Measurement Instruments","Валидни наблюдения":"Valid Observations","Организации в бизнес изследването.":"Organizations included in the business study.","Национален пазар":"National Market","Основен пазарен обхват на почти половината от наблюдаваните организации.":"The primary market scope of nearly half of the organizations studied.","Международен пазар":"International Market","Организации с международен пазарен обхват.":"Organizations with an international market scope.","Локален / регионален":"Local / Regional","Организации с локален или регионален обхват.":"Organizations with a local or regional market scope.","Структура на извадката по размер":"Sample Structure by Organization Size","Микроорганизации.":"Micro organizations.","Малки организации.":"Small organizations.","Най-голямата размерова група.":"The largest size group in the sample.","Големи организации.":"Large organizations.","Какво измерва бизнес изследването?":"What Does the Business Study Measure?","Основните конструкти са операционализирани чрез стандартизирани съставни индекси. Целта е да се проследи как инвестиционният интензитет, технологичната зрялост, стратегическата интеграция и организационните способности се свързват с иновационните и бизнес резултатите.":"The principal constructs are operationalized through standardized composite indices. The objective is to examine how investment intensity, technological maturity, strategic integration and organizational capabilities relate to innovation and business performance.","Дигитален инвестиционен интензитет":"Digital Investment Intensity","Обхват, регулярност и стратегическа насоченост на разходите за дигитални технологии.":"Scope, regularity and strategic orientation of expenditure on digital technologies.","Дигитална зрялост":"Digital Maturity","Наличие и използване на цифрови технологии в организационните процеси.":"Availability and use of digital technologies in organizational processes.","Свързване на дигитализацията със стратегическите цели, иновационните приоритети и управленските решения.":"Alignment of digitalization with strategic objectives, innovation priorities and managerial decisions.","Дигитални компетентности, управленска визия и организационна отвореност към иновации.":"Digital competencies, managerial vision and organizational openness to innovation.","Корелационна матрица · всички 10 двойки":"Correlation Matrix · All 10 Pairs","Корелационна структура на основните индекси":"Correlation Structure of the Principal Indices","Всички представени бизнес индекси са стандартизирани. Таблицата показва Pearson correlation coefficients за N = 633.":"All reported business indices are standardized. The table presents Pearson correlation coefficients for N = 633.","Променлива X":"Variable X","Променлива Y":"Variable Y","Значимост":"Significance","Стратегическа дигитална интеграция":"Strategic Digital Integration","Дигитални способности и иновационна култура":"Digital Capabilities and Innovation Culture","Иновационен резултат":"Innovation Performance","Проектно изследване и официална статистика: съпоставимост":"Project Survey and Official Statistics: Comparability","Проектно изследване и официален NSI benchmark":"Project Survey and Official NSI Benchmark","Двете бази имат различна аналитична функция. Проектното изследване анализира организационните механизми на дигиталната трансформация. НСИ показва разпространението на конкретни технологии според размера на предприятията.":"The two datasets serve different analytical purposes. The project survey examines the organizational mechanisms of digital transformation. NSI statistics describe the adoption of specific technologies by enterprise size.","Как организациите управляват дигитализацията?":"How Do Organizations Manage Digitalization?","Инвестиционен интензитет, дигитален бюджет, дигитална зрялост, стратегическа интеграция, организационни способности, иновационен резултат и бизнес представяне.":"Investment intensity, digital budget, digital maturity, strategic integration, organizational capabilities, innovation performance and business performance.","Какви технологии използват предприятията?":"Which Technologies Do Enterprises Use?","Интернет, уебсайт, социални медии, cloud, data analytics, AI, онлайн продажби, ERP, CRM и обучение по ИКТ.":"Internet, websites, social media, cloud computing, data analytics, AI, online sales, ERP, CRM and ICT training.","Организационно сравнение по данни на НСИ":"Organizational Benchmark Based on NSI Data","Избери официален показател и размерова група. Панелът показва националния профил на предприятията с 10 и повече заети лица.":"Select an official indicator and an enterprise size group. The panel displays the national profile of enterprises with 10 or more persons employed.","NSI показател":"NSI Indicator","Размер на предприятието":"Enterprise Size","Общо":"Total","10 до 49 заети":"10–49 persons employed","50 до 249 заети":"50–249 persons employed","250 и повече заети":"250 or more persons employed","10 до 49":"10–49","50 до 249":"50–249","250 и повече":"250 or more","Зареждане...":"Loading...","Ограничение на NSI benchmark":"Scope Limitation of the NSI Benchmark","Официалният benchmark за използване на ИКТ обхваща предприятия с 10 и повече заети лица. Микроорганизациите под този праг присъстват в проектната извадка, но нямат директно съпоставима група в използвания NSI benchmark.":"The official ICT benchmark covers enterprises with 10 or more persons employed. Micro organizations below this threshold are included in the project sample but have no directly comparable group in the NSI benchmark.","Проектните индекси и NSI показателите не са идентични измерители":"Project Indices and NSI Indicators Are Distinct Measures","Не се изчислява директен числов gap между проектната извадка и NSI benchmark, когато дефинициите на променливите са различни. Двете информационни бази се използват като допълващи се емпирични перспективи.":"No direct numerical gap is calculated between the project sample and the NSI benchmark when variable definitions differ. The two datasets are used as complementary empirical perspectives.","Няма данни":"No data","Организационен benchmark":"Organizational Benchmark","Други":"Other","Избрана група":"Selected Group","предприятия 10+":"enterprises with 10+ employed","Малки":"Small","Големи":"Large","Gap 250+ спрямо 10 до 49":"Gap: 250+ versus 10–49","абсолютна разлика":"absolute difference","Избрана група спрямо общото равнище":"Selected Group Compared with the Overall Level","За избраната комбинация няма достатъчно данни.":"Insufficient data for the selected combination.","процентни пункта спрямо общата стойност.":"percentage points relative to the overall value.","Официален източник НСИ ↗":"Official NSI Source ↗","Официалният бизнес benchmark не може да бъде зареден.":"The official business benchmark could not be loaded.","Провери дали":"Check whether","е качен в същата папка като organizations.html.":"is available in the root directory of the project.","Организационен синтез":"Organizational Synthesis","Какво показва организационният анализ?":"What Does the Organizational Analysis Reveal?","Организационните способности и стратегическата интеграция са важни за интерпретацията на дигитализацията и нейните резултати.":"Organizational capabilities and strategic integration are important for interpreting digitalization and its outcomes.","Ресурсът не е резултат":"Resources Are Not Outcomes","Наличието на технологии е необходимо, но само по себе си не определя организационното представяне.":"The availability of technology is necessary, but it does not independently determine organizational performance.","Способностите имат трансформираща роля":"Capabilities Play a Transformative Role","Уменията, обучението, управленската визия и стратегическата интеграция влияят върху начина, по който технологиите се използват.":"Skills, training, managerial vision and strategic integration influence the way technologies are used.","Организационният контекст има значение":"Organizational Context Matters","Размерът, секторът, възрастта, пазарният обхват и вътрешната управленска среда могат да променят наблюдавания ефект на дигитализацията.":"Organization size, sector, age, market scope and the internal management environment may influence the observed effects of digitalization.","Към обобщените резултати →":"Explore Consolidated Findings →","Европейско сравнително измерение →":"European Comparative Dimension →","Университет за национално и световно стопанство":"University of National and World Economy","Научноизследователски проект № 6/2024":"Research Project No. 6/2024","„Дигитална конкурентоспособност на социално-икономическата система на България“":"Digital Competitiveness of the Socio-Economic System of Bulgaria","© 2026 Дигитална конкурентоспособност на социално-икономическата система на България":"© 2026 Digital Competitiveness of the Socio-Economic System of Bulgaria"};
+
+
+                    function translateNode(node) {
+
+                        if (
+
+                            node.nodeType !== Node.TEXT_NODE ||
+
+                            !node.parentElement ||
+
+                            node.parentElement.closest(
+                                "script, style, noscript"
+                            )
+
+                        ) {
+
+                            return;
+
+                        }
+
+
+                        const key =
+                            node.nodeValue
+                                .trim()
+                                .replace(/\s+/g, " ");
+
+
+                        if (
+
+                            Object.prototype.hasOwnProperty.call(
+                                dictionary,
+                                key
+                            ) &&
+
+                            node.nodeValue !== dictionary[key]
+
+                        ) {
+
+                            node.nodeValue =
+                                dictionary[key];
+
+                        }
+
+                    }
+
+
+                    function localize(root) {
+
+                        if (!root) return;
+
+
+                        if (
+                            root.nodeType === Node.TEXT_NODE
+                        ) {
+
+                            translateNode(root);
+
+                            return;
+
+                        }
+
+
+                        if (
+
+                            root.nodeType !== Node.ELEMENT_NODE ||
+
+                            root.matches(
+                                "script, style, noscript"
+                            )
+
+                        ) {
+
+                            return;
+
+                        }
+
+
+                        const walker =
+                            document.createTreeWalker(
+
+                                root,
+
+                                NodeFilter.SHOW_TEXT
+
+                            );
+
+                        let node;
+
+                        while (node = walker.nextNode()) {
+
+                            translateNode(node);
+
+                        }
+
+                    }
+
+
+                    const observer =
+                        new MutationObserver(
+                            function (mutations) {
+
+                                mutations.forEach(
+                                    mutation => {
+
+                                        if (
+
+                                            mutation.type ===
+                                            "characterData"
+
+                                        ) {
+
+                                            translateNode(
+                                                mutation.target
+                                            );
+
+                                        } else {
+
+                                            mutation.addedNodes
+                                                .forEach(localize);
+
+                                        }
+
+                                    }
+                                );
+
+                            }
+                        );
+
+
+                    localize(document.body);
+
+
+                    observer.observe(document.body, {
+
+                        subtree: true,
+
+                        childList: true,
+
+                        characterData: true
+
+                    });
+
+                })();
+
+            </script></body></html>
