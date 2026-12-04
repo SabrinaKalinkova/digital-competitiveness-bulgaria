@@ -2597,7 +2597,8 @@
 
         }
 
-    </style></head>
+    </style><script src="localization.js"></script>
+</head>
 <body>
 <!-- =========================================================
      HEADER
@@ -2631,14 +2632,14 @@
 <a href="regions.html">Regional Analysis</a>
 <a href="sectors.html">Sectoral Analysis</a>
 <a class="active" href="organizations.html">Organizational Analysis</a>
-<a href="../benchmark.html">
+<a href="benchmark.html">
             European Benchmark
           </a>
 </div>
 </div>
-<a href="../results.html">Results</a>
-<a href="../publications.html">Publications</a>
-<a href="../team.html">Team</a>
+<a href="results.html">Results</a>
+<a href="publications.html">Publications</a>
+<a href="team.html">Team</a>
 </nav>
 <div class="language" role="group" aria-label="Language">
 
@@ -2671,12 +2672,12 @@
 <a class="mobile-sub" href="regions.html">Regional Analysis</a>
 <a class="mobile-sub" href="sectors.html">Sectoral Analysis</a>
 <a class="mobile-sub active" href="organizations.html">Organizational Analysis</a>
-<a class="mobile-sub" href="../benchmark.html">
+<a class="mobile-sub" href="benchmark.html">
       European Benchmark
     </a>
-<a href="../results.html">Results</a>
-<a href="../publications.html">Publications</a>
-<a href="../team.html">Team</a>
+<a href="results.html">Results</a>
+<a href="publications.html">Publications</a>
+<a href="team.html">Team</a>
 </div>
 </header>
 <main>
@@ -3219,7 +3220,7 @@
 <p>Organization size, sector, age, market scope and the internal management environment may influence the observed effects of digitalization.</p>
 </article>
 </div>
-<div class="next-links"><a href="../results.html">Explore Consolidated Findings →</a><a href="../benchmark.html">European Comparative Dimension →</a></div></div>
+<div class="next-links"><a href="results.html">Explore Consolidated Findings →</a><a href="benchmark.html">European Comparative Dimension →</a></div></div>
 </section>
 <!-- =========================================================
      FINAL CTA
@@ -3245,12 +3246,12 @@
 <a href="regions.html">Regional Analysis</a>
 <a href="sectors.html">Sectoral Analysis</a>
 <a href="organizations.html">Organizational Analysis</a>
-<a href="../benchmark.html">
+<a href="benchmark.html">
           European Benchmark
         </a>
-<a href="../results.html">Results</a>
-<a href="../publications.html">Publications</a>
-<a href="../team.html">Team</a>
+<a href="results.html">Results</a>
+<a href="publications.html">Publications</a>
+<a href="team.html">Team</a>
 </div>
 </div>
 <div class="copyright">© 2026 Digital Competitiveness of the Socio-Economic System of Bulgaria</div>
@@ -3449,14 +3450,11 @@
 
         <div class="load-error">
 
-          Официалният бизнес benchmark
-          не може да бъде зареден.
+          The official business benchmark could not be loaded.
 
-          Провери дали
+          Check whether
           <strong>nsi-organizational-business.json</strong>
-          е качен
-          в същата папка
-          като organizations.html.
+          is available in the project root directory.
 
         </div>
 
@@ -3611,7 +3609,7 @@
         <div class="benchmark-kpi">
 
           <span>
-            Избрана група
+            Selected group
           </span>
 
           <strong>
@@ -3652,7 +3650,7 @@
           </strong>
 
           <small>
-            предприятия 10+
+            enterprises with 10+ persons employed
           </small>
 
         </div>
@@ -3661,7 +3659,7 @@
         <div class="benchmark-kpi">
 
           <span>
-            Малки
+            Small
           </span>
 
           <strong>
@@ -3685,7 +3683,7 @@
         <div class="benchmark-kpi">
 
           <span>
-            Големи
+            Large
           </span>
 
           <strong>
@@ -3709,7 +3707,7 @@
         <div class="benchmark-kpi">
 
           <span>
-            Gap 250+ спрямо 10–49
+            Gap: 250+ versus 10–49
           </span>
 
           <strong>
@@ -3731,7 +3729,7 @@
           </strong>
 
           <small>
-            абсолютна разлика
+            absolute gap
           </small>
 
         </div>
@@ -3807,7 +3805,7 @@
         <div>
 
           <strong>
-            Избрана група спрямо общото равнище
+            Selected group compared with the overall level
           </strong>
 
           <p>
@@ -3849,7 +3847,7 @@
               target="_blank"
               rel="noopener"
             >
-              Официален източник НСИ ↗
+              Official NSI source ↗
             </a>
 
           `
@@ -3881,7 +3879,7 @@
       }
 
 
-      const payload = await response.json();
+      const payload = await DCBLocale.readJSON(response);
       if(!Array.isArray(payload.indicators) || !payload.indicators.length || payload.indicators.some(i=>!i || typeof i.code!=='string' || !i.values || typeof i.values!=='object')) throw new Error('Invalid indicators');
       businessData = payload;
 

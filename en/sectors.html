@@ -3222,7 +3222,8 @@
             }
         }
 
-    </style></head>
+    </style><script src="localization.js"></script>
+</head>
 <body>
 <!-- =========================================================
      HEADER
@@ -3255,15 +3256,15 @@
 <a href="national.html">National Analysis</a>
 <a href="regions.html">Regional Analysis</a>
 <a class="active" href="sectors.html">Sectoral Analysis</a>
-<a href="../organizations.html">Organizational Analysis</a>
-<a href="../benchmark.html">
+<a href="organizations.html">Organizational Analysis</a>
+<a href="benchmark.html">
             European Benchmark
           </a>
 </div>
 </div>
-<a href="../results.html">Results</a>
-<a href="../publications.html">Publications</a>
-<a href="../team.html">Team</a>
+<a href="results.html">Results</a>
+<a href="publications.html">Publications</a>
+<a href="team.html">Team</a>
 </nav>
 <div class="language" role="group" aria-label="Language">
 
@@ -3295,13 +3296,13 @@
 <a class="mobile-sub" href="national.html">National Analysis</a>
 <a class="mobile-sub" href="regions.html">Regional Analysis</a>
 <a class="mobile-sub active" href="sectors.html">Sectoral Analysis</a>
-<a class="mobile-sub" href="../organizations.html">Organizational Analysis</a>
-<a class="mobile-sub" href="../benchmark.html">
+<a class="mobile-sub" href="organizations.html">Organizational Analysis</a>
+<a class="mobile-sub" href="benchmark.html">
       European Benchmark
     </a>
-<a href="../results.html">Results</a>
-<a href="../publications.html">Publications</a>
-<a href="../team.html">Team</a>
+<a href="results.html">Results</a>
+<a href="publications.html">Publications</a>
+<a href="team.html">Team</a>
 </div>
 </header>
 <main>
@@ -3522,7 +3523,7 @@
      FINAL CTA
 ========================================================= -->
 
-<section class="standard-section compact-end"><div class="container"><h2 class="section-title">Explore Further</h2><p class="inline-note">European comparisons use harmonized values for the same sector, indicator and year. Proxy values are not used.</p><div class="next-links"><a href="../benchmark.html">European Benchmark →</a><a href="../organizations.html">Organizational Analysis →</a><a href="data-indices.html">Data and Indicators →</a></div></div></section></main>
+<section class="standard-section compact-end"><div class="container"><h2 class="section-title">Explore Further</h2><p class="inline-note">European comparisons use harmonized values for the same sector, indicator and year. Proxy values are not used.</p><div class="next-links"><a href="benchmark.html">European Benchmark →</a><a href="organizations.html">Organizational Analysis →</a><a href="data-indices.html">Data and Indicators →</a></div></div></section></main>
 <!-- =========================================================
      FOOTER
 ========================================================= -->
@@ -3541,13 +3542,13 @@
 <a href="national.html">National Analysis</a>
 <a href="regions.html">Regional Analysis</a>
 <a href="sectors.html">Sectoral Analysis</a>
-<a href="../organizations.html">Organizational Analysis</a>
-<a href="../benchmark.html">
+<a href="organizations.html">Organizational Analysis</a>
+<a href="benchmark.html">
           European Benchmark
         </a>
-<a href="../results.html">Results</a>
-<a href="../publications.html">Publications</a>
-<a href="../team.html">Team</a>
+<a href="results.html">Results</a>
+<a href="publications.html">Publications</a>
+<a href="team.html">Team</a>
 </div>
 </div>
 <div class="copyright">© 2026 Digital Competitiveness of the Socio-Economic System of Bulgaria</div>
@@ -3811,7 +3812,7 @@
   ){
 
     return (
-      unit === "хил. часа"
+      (unit === "хил. часа" || unit === "thousand hours")
       ? 0
       : 2
     );
@@ -3825,7 +3826,7 @@
   ){
 
     return new Intl.NumberFormat(
-      "bg-BG",
+      "en-GB",
       {
         minimumFractionDigits:
           decimals(unit),
@@ -3845,7 +3846,7 @@
 
     if(!safe(value)){
 
-      return "Няма данни";
+      return "No data";
 
     }
 
@@ -3907,7 +3908,7 @@
 
 
     return new Intl.NumberFormat(
-      "bg-BG",
+      "en-GB",
       {
         minimumFractionDigits:
           digits,
@@ -3969,7 +3970,7 @@
         : ""
       ) +
       new Intl.NumberFormat(
-        "bg-BG",
+        "en-GB",
         {
           minimumFractionDigits: 2,
           maximumFractionDigits: 2
@@ -3992,7 +3993,7 @@
       !safe(end)
     ){
 
-      return "Няма данни";
+      return "No data";
 
     }
 
@@ -4003,7 +4004,7 @@
 
     const differenceUnit =
       isPct(unit)
-      ? "пр.п."
+      ? "pp"
       : displayUnit(unit);
 
 
@@ -4206,12 +4207,12 @@
       valid.length
       ? (
           valid[0].year +
-          " до " +
+          " to " +
           valid[
             valid.length - 1
           ].year
         )
-      : "Няма данни";
+      : "No data";
 
 
     els.passportContent.innerHTML = `
@@ -4221,14 +4222,14 @@
         <div class="passport-item">
 
           <span>
-            Измерение
+            Dimension
           </span>
 
           <strong>
             ${
               meta.dimension ||
               ind.dimension ||
-              "Не е посочено"
+              "Not specified"
             }
           </strong>
 
@@ -4238,14 +4239,14 @@
         <div class="passport-item">
 
           <span>
-            Мерна единица
+            Unit of measurement
           </span>
 
           <strong>
             ${
               meta.unit ||
               displayUnit(ind.unit) ||
-              "Не е посочена"
+              "Not specified"
             }
           </strong>
 
@@ -4255,13 +4256,13 @@
         <div class="passport-item">
 
           <span>
-            Официален набор
+            Official dataset
           </span>
 
           <strong>
             ${
               meta.dataset ||
-              "Виж методологичната бележка"
+              "See the methodological note"
             }
           </strong>
 
@@ -4271,7 +4272,7 @@
         <div class="passport-item">
 
           <span>
-            Реална наличност
+            Actual availability
           </span>
 
           <strong>
@@ -4288,7 +4289,7 @@
         ${
           meta.coverage
           ? (
-              "<strong>Покритие:</strong> " +
+              "<strong>Coverage:</strong> " +
               meta.coverage +
               "<br>"
             )
@@ -4298,7 +4299,7 @@
         ${
           meta.method_note ||
           meta.note ||
-          "Няма допълнителна методологична бележка."
+          "No additional methodological note."
         }
 
         ${
@@ -4308,7 +4309,7 @@
               'href="' +
               meta.url +
               '" target="_blank" rel="noopener">' +
-              "Официален източник ↗" +
+              "Official source ↗" +
               "</a>"
             )
           : ""
@@ -4342,8 +4343,7 @@
 
       return `
         <div class="empty">
-          Недостатъчно данни
-          за времева линия.
+          Insufficient data for a time series.
         </div>
       `;
 
@@ -4481,7 +4481,7 @@
               >
                 ${
                   new Intl.NumberFormat(
-                    "bg-BG",
+                    "en-GB",
                     {
                       maximumFractionDigits: 1
                     }
@@ -4569,7 +4569,7 @@
 
         <svg
           viewBox="0 0 ${W} ${H}"
-          aria-label="Времева линия"
+          aria-label="Time series"
         >
 
           ${grid}
@@ -4641,8 +4641,7 @@
       return `
 
         <div class="empty">
-          Няма секторни стойности
-          за избраната година.
+          No sectoral values for the selected year.
         </div>
 
       `;
@@ -4716,8 +4715,7 @@
       return `
 
         <div class="empty">
-          Няма секторен профил
-          за тази година.
+          No sectoral profile for this year.
         </div>
 
       `;
@@ -4734,7 +4732,7 @@
 
         const group =
           ind.dimension ||
-          "Други";
+          "Other";
 
 
         if(!groups[group]){
@@ -4805,7 +4803,7 @@
                                   item.value,
                                   item.ind.unit
                                 )
-                              : "Няма данни"
+                              : "No data"
                             }
                           </div>
 
@@ -4879,11 +4877,11 @@
 
 
     let absolute =
-      "Недостатъчни данни";
+      "Insufficient data";
 
 
     let relative =
-      "Недостатъчни данни";
+      "Insufficient data";
 
 
     let period =
@@ -4919,7 +4917,7 @@
 
       relative =
         relativeResult === "na"
-        ? "Неприложимо"
+        ? "Not applicable"
         : pct(relativeResult);
 
 
@@ -4951,8 +4949,8 @@
 
           ${
             year < 2020
-            ? "Историческа серия"
-            : "Текущ панел"
+            ? "Historical series"
+            : "Current panel"
           }
 
         </span>
@@ -4966,7 +4964,7 @@
         <div class="kpi">
 
           <span>
-            Стойност
+            Value
           </span>
 
           <strong>
@@ -4983,7 +4981,7 @@
         <div class="kpi">
 
           <span>
-            Абсолютна промяна (цялата серия)
+            Absolute change (full series)
           </span>
 
           <strong>
@@ -5000,7 +4998,7 @@
         <div class="kpi">
 
           <span>
-            Относителна промяна (цялата серия)
+            Relative change (full series)
           </span>
 
           <strong>
@@ -5017,7 +5015,7 @@
         <div class="kpi">
 
           <span>
-            Налични години
+            Available years
           </span>
 
           <strong>
@@ -5033,7 +5031,7 @@
                       item.year
                   )
                   .join(", ")
-              : "Няма наблюдения"
+              : "No observations"
             }
           </small>
 
@@ -5043,19 +5041,19 @@
         <div class="kpi">
 
           <span>
-            Статус
+            Status
           </span>
 
           <strong>
             ${
               safe(current)
-              ? "Налична"
+              ? "Available"
               : "NA"
             }
           </strong>
 
           <small>
-            без интерполация
+            without interpolation
           </small>
 
         </div>
@@ -5072,9 +5070,9 @@
           <div class="card-head">
 
             <strong>
-              Динамика
+              Trend
               ${dataset.period[0]}
-              до
+              to
               ${
                 dataset.period[
                   dataset.period.length - 1
@@ -5083,7 +5081,7 @@
             </strong>
 
             <span>
-              налични наблюдения; линията се прекъсва при липсващи години
+              available observations; the line breaks at missing years
             </span>
 
           </div>
@@ -5103,11 +5101,11 @@
           <div class="card-head">
 
             <strong>
-              Сравнение между секторите · ${year}
+              Comparison across sectors · ${year}
             </strong>
 
             <span>
-              само икономически дейности с налична стойност
+              economic activities with available values only
             </span>
 
           </div>
@@ -5127,16 +5125,16 @@
 
 
       <details class="metric-panel">
-<summary>Пълен секторен профил · ${dataset.indicators.length} показателя</summary>
+<summary>Full sectoral profile · ${dataset.indicators.length} indicators</summary>
 
         <div class="metric-head">
 
           <h4>
-            Пълен секторен профил · ${year}
+            Full sectoral profile · ${year}
           </h4>
 
           <span>
-            ${dataset.indicators.length} показателя
+            ${dataset.indicators.length} indicators
           </span>
 
         </div>
@@ -5187,7 +5185,7 @@
             <tr>
 
               <th>
-                Показател
+                Indicator
               </th>
 
               <th>
@@ -5199,11 +5197,11 @@
               </th>
 
               <th>
-                Абсолютна промяна
+                Absolute change
               </th>
 
               <th>
-                Относителна промяна
+                Relative change
               </th>
 
             </tr>
@@ -5285,9 +5283,9 @@
                         <td class="${colorClass}">
                           ${
                             relative === null
-                            ? "Няма данни"
+                            ? "No data"
                             : relative === "na"
-                              ? "Неприложимо"
+                              ? "Not applicable"
                               : pct(relative)
                           }
                         </td>
@@ -5463,7 +5461,7 @@
         <div class="compare-kpi">
 
           <span>
-            Абсолютна промяна
+            Absolute change
           </span>
 
           <strong class="${colorClass}">
@@ -5482,15 +5480,15 @@
         <div class="compare-kpi">
 
           <span>
-            Относителна промяна
+            Relative change
           </span>
 
           <strong class="${colorClass}">
             ${
               relative === null
-              ? "Няма данни"
+              ? "No data"
               : relative === "na"
-                ? "Неприложимо"
+                ? "Not applicable"
                 : pct(relative)
             }
           </strong>
@@ -5501,11 +5499,11 @@
         <div class="compare-kpi">
 
           <span>
-            Интервал
+            Interval
           </span>
 
           <strong>
-            ${Math.abs(secondYear - firstYear)} г.
+            ${Math.abs(secondYear - firstYear)} years
           </strong>
 
         </div>
@@ -5525,7 +5523,7 @@
       <div class="metric-head">
 
         <h4>
-          Сравнение на всички показатели
+          Comparison of all indicators
         </h4>
 
         <span>
@@ -6092,33 +6090,33 @@
 
     if(absolute < 0.2){
 
-      return "много слаба";
+      return "very weak";
 
     }
 
 
     if(absolute < 0.4){
 
-      return "слаба";
+      return "weak";
 
     }
 
 
     if(absolute < 0.6){
 
-      return "умерена";
+      return "moderate";
 
     }
 
 
     if(absolute < 0.8){
 
-      return "силна";
+      return "strong";
 
     }
 
 
-    return "много силна";
+    return "very strong";
 
   }
 
@@ -6136,13 +6134,13 @@
 
     if(p < 0.001){
 
-      return "< 0,001";
+      return "< 0.001";
 
     }
 
 
     return new Intl.NumberFormat(
-      "bg-BG",
+      "en-GB",
       {
         minimumFractionDigits: 3,
         maximumFractionDigits: 3
@@ -6685,7 +6683,7 @@
       els.dependency.innerHTML = `
 
         <div class="empty">
-          Избери две различни променливи.
+          Select two different variables.
         </div>
 
       `;
@@ -6710,10 +6708,9 @@
       els.dependency.innerHTML = `
 
         <div class="empty">
-          Недостатъчно съвместни наблюдения:
+          Insufficient paired observations:
           ${points.length}.
-          Анализът се показва
-          при минимум пет валидни секторни двойки.
+          The analysis requires at least five valid sectoral pairs.
         </div>
 
       `;
@@ -6724,7 +6721,7 @@
 
 
     if (!model) {
-      els.dependency.innerHTML = '<div class="empty">Регресията е неопределена: поне една променлива няма вариация или изчислението е невалидно.</div>';
+      els.dependency.innerHTML = '<div class="empty">Regression is undefined: at least one variable has no variation or the calculation is invalid.</div>';
       return;
     }
     const xIndicator =
@@ -6741,8 +6738,8 @@
 
     const direction =
       model.r >= 0
-      ? "положителна"
-      : "отрицателна";
+      ? "positive"
+      : "negative";
 
 
     els.dependency.innerHTML = `
@@ -6750,7 +6747,7 @@
       <div class="selection-title">
 
         <div class="code">
-          Статистически модел
+          Statistical model
         </div>
 
         <h3>
@@ -6762,7 +6759,7 @@
         <p>
           ${strength(model.r)}
           ${direction}
-          линейна зависимост
+          linear relationship
         </p>
 
       </div>
@@ -6774,7 +6771,7 @@
         <div class="stat">
 
           <span>
-            Наблюдения
+            Observations
           </span>
 
           <strong>
@@ -6814,7 +6811,7 @@
 
           <small>
             ${stat(model.r2 * 100, 1)}%
-            от вариацията
+            of the variation
           </small>
 
         </div>
@@ -6823,7 +6820,7 @@
         <div class="stat">
 
           <span>
-            Коефициент b
+            Coefficient b
           </span>
 
           <strong>
@@ -6846,10 +6843,10 @@
           <small>
             ${
               model.p < 0.05
-              ? "статистически значима"
-              : "статистически незначима"
+              ? "statistically significant"
+              : "not statistically significant"
             }
-            при α = 0,05
+            at α = 0.05
           </small>
 
         </div>
@@ -6864,7 +6861,7 @@
         <div class="equation">
 
           <span>
-            Регресионно уравнение
+            Regression equation
           </span>
 
           <strong>
@@ -6885,16 +6882,11 @@
         <div class="interpret">
 
           <span>
-            Интерпретация
+            Interpretation
           </span>
 
           <p>
-            R² показва
-            какъв дял
-            от секторната вариация
-            на Y е статистически свързан
-            с X
-            в простия линеен модел.
+            R² indicates the share of sectoral variation in Y associated with X in the simple linear model.
           </p>
 
         </div>
@@ -6915,8 +6907,7 @@
             </strong>
 
             <span>
-              всеки маркер представлява
-              икономическа дейност
+              each marker represents an economic activity
             </span>
 
           </div>
@@ -6936,11 +6927,11 @@
           <div class="card-head">
 
             <strong>
-              Секторни наблюдения
+              Sectoral observations
             </strong>
 
             <span>
-              X и Y
+              X and Y
             </span>
 
           </div>
@@ -6955,7 +6946,7 @@
                 <tr>
 
                   <th>
-                    Сектор
+                    Sector
                   </th>
 
                   <th>
@@ -7055,12 +7046,11 @@
 
         <div class="load-error">
 
-          Няма заредени числови записи
-          за периода 2010 до 2019 г.
+          No numerical records have been loaded for 2010–2019.
 
-          Провери файловете
+          Check the files
           <strong>a21-historical-data.json</strong>
-          и
+          and
           <strong>a21-sector-data-2010-2025.json</strong>.
 
         </div>
@@ -7132,7 +7122,7 @@
           <div>
 
             <span>
-              Избран икономически сектор
+              Selected economic activity
             </span>
 
             <strong>
@@ -7145,9 +7135,7 @@
 
 
         <div class="empty">
-          Няма числови исторически стойности
-          за този сектор
-          в заредената база.
+          No historical numerical values are available for this sector in the loaded dataset.
         </div>
 
       `;
@@ -7263,7 +7251,7 @@
                     ${
                       item.ind.dimension ||
                       meta.dimension ||
-                      "Историческа серия"
+                      "Historical series"
                     }
                   </div>
 
@@ -7277,7 +7265,7 @@
                       ${
                         item.valid[0].year
                       }
-                      до
+                      to
                       ${
                         item.valid[
                           item.valid.length - 1
@@ -7287,7 +7275,7 @@
 
                     <span>
                       ${item.valid.length}
-                      наблюдения
+                      observations
                     </span>
 
                     <span>
@@ -7308,11 +7296,11 @@
                       <tr>
 
                         <th>
-                          Година
+                          Year
                         </th>
 
                         <th>
-                          Стойност
+                          Value
                         </th>
 
                       </tr>
@@ -7346,7 +7334,7 @@
                                         observation.value,
                                         item.ind.unit
                                       )
-                                    : "Няма данни"
+                                    : "No data"
                                   }
                                 </td>
 
@@ -7372,7 +7360,7 @@
                           target="_blank"
                           rel="noopener"
                         >
-                          Официален източник ↗
+                          Official source ↗
                         </a>
 
                       `
@@ -7397,7 +7385,7 @@
         <div>
 
           <span>
-            Избран икономически сектор
+            Selected economic activity
           </span>
 
           <strong>
@@ -7408,9 +7396,9 @@
 
         <small>
           ${items.length}
-          показателя ·
+          indicators ·
           ${total}
-          числови наблюдения
+          numerical observations
         </small>
 
       </div>
@@ -7425,7 +7413,7 @@
             <tr>
 
               <th>
-                Показател
+                Indicator
               </th>
 
               ${
@@ -7459,11 +7447,11 @@
       >
 
         <h4>
-          Детайл по показатели
+          Indicator details
         </h4>
 
         <span>
-          Натисни върху карта
+          Select a card
         </span>
 
       </div>
@@ -7665,7 +7653,7 @@
       }
 
 
-      return await response.json();
+      return await DCBLocale.readJSON(response);
 
     }
     catch(error){
@@ -7744,7 +7732,7 @@
 
 
     throw new Error(
-      "Липсва секторен JSON файл."
+      "Sectoral JSON file is missing."
     );
 
   }
@@ -7769,7 +7757,7 @@
 
         const group =
           ind.dimension ||
-          "Други";
+          "Other";
 
 
         if(!groups[group]){
@@ -8217,11 +8205,9 @@
 
           <div class="load-error">
 
-            Основната секторна база
-            не може да бъде заредена.
+            The main sectoral dataset could not be loaded.
 
-            Провери дали в repository-то
-            присъства
+            Check whether the repository contains
             <strong>a21-sector-data.json</strong>.
 
           </div>
@@ -8232,8 +8218,7 @@
         els.yearCompare.innerHTML = `
 
           <div class="load-error">
-            Сравнението между години
-            не може да бъде заредено.
+            The comparison across years could not be loaded.
           </div>
 
         `;
@@ -8242,8 +8227,7 @@
         els.dependency.innerHTML = `
 
           <div class="load-error">
-            Анализът на зависимости
-            не може да бъде зареден.
+            The relationship analysis could not be loaded.
           </div>
 
         `;
@@ -8252,8 +8236,7 @@
         els.history.innerHTML = `
 
           <div class="load-error">
-            Историческите данни
-            не могат да бъдат заредени.
+            The historical data could not be loaded.
           </div>
 
         `;
@@ -8272,7 +8255,7 @@
                 (function () {
 
                     const dictionary =
-                        {"Секторен анализ | Дигитална конкурентоспособност на България":"Sectoral Analysis | Digital Competitiveness of Bulgaria","Интерактивен секторен анализ на 21 икономически дейности по A*21 и NACE Rev. 2 за България в рамките на научноизследователски проект № 6/2024.":"Interactive sectoral analysis of 21 economic activities (A*21, NACE Rev. 2) in Bulgaria under Research Project No. 6/2024.","Дигитална":"Digital","конкурентоспособност":"Competitiveness","на социално-икономическата система на България":"of Bulgaria's socio-economic system","Основна навигация":"Main navigation","Начална страница":"Home","Начало":"Home","За проекта":"About the Project","Методология":"Methodology","Данни и анализи":"Data & Analysis","Данни и измерители":"Data and Indicators","Национален анализ":"National Analysis","Регионален анализ":"Regional Analysis","Секторен анализ":"Sectoral Analysis","Организационен анализ":"Organizational Analysis","Резултати":"Results","Публикации":"Publications","Екип":"Team","Отвори меню":"Open menu","Затвори меню":"Close menu","Аналитично равнище 03":"Analytical Level 03","Интерактивен анализ на икономическите, трудовите, инвестиционните и дигиталните характеристики на 21 икономически дейности в България.":"Interactive analysis of economic, labour, investment and digital characteristics across 21 economic activities in Bulgaria.","Аналитични модули":"Analytical Modules","Секторен профил":"Sector Profile","Сравнение във времето":"Comparison over Time","Зависимости":"Relationship Analysis","Исторически данни":"Historical Data","Обхват на секторната база":"Scope of the Sectoral Dataset","икономически дейности A до U":"economic activities A to U","показателя в секторната рамка":"indicators in the sectoral framework","начало на общия времеви хоризонт":"start of the overall time horizon","последна година в текущия панел":"latest year in the current panel","Интерактивен секторен профил":"Interactive Sector Profile","Избери дейност, показател и година. Проследи динамиката, сравни секторите и разгледай пълния профил.":"Select an activity, indicator and year to explore trends, compare sectors and examine the full profile.","Периодът 2010–2025 г. е общ хоризонт, а не гаранция за пълна серия. NA означава липсващо наблюдение, не нула. Сравненията са по конкретен показател, а не общ рейтинг.":"The 2010–2025 period is the overall time horizon, not a guarantee of complete series. NA indicates a missing observation, not zero. Comparisons refer to individual indicators rather than an overall ranking.","Икономическа дейност":"Economic Activity","Показател":"Indicator","Година":"Year","Паспорт на показателя":"Indicator Metadata","Методология и източник":"Methodology and Source","Зареждане...":"Loading...","Динамичен анализ":"Dynamic Analysis","Сравнение между години":"Comparison between Years","Сравнение за текущо избраните сектор и показател. Абсолютната промяна при процентни показатели е в процентни пункта; относителната – в проценти.":"Comparison for the selected sector and indicator. Absolute changes in percentage-based indicators are measured in percentage points; relative changes are measured in percent.","Базова година":"Base Year","Сравнителна година":"Comparison Year","Статистически зависимости":"Statistical Relationships","Връзка между показатели":"Relationships between Indicators","Изследвай Pearson r и проста линейна регресия между две променливи по сектори: нива, относителни изменения (%) или лаг. Използват се само наличните двойки.":"Explore Pearson's r and simple linear regression between two variables across sectors: levels, relative changes (%) or lagged relationships. Only available pairs are used.","Тип анализ":"Analysis Type","Нива в една година":"Levels in a Single Year","Изменения между години":"Changes between Years","Лагова зависимост":"Lagged Relationship","Обясняваща променлива X":"Explanatory Variable X","Зависима променлива Y":"Dependent Variable Y","Година на X":"Year of X","Лаг":"Lag","+1 година":"+1 year","+2 години":"+2 years","+3 години":"+3 years","Корелация ≠ причинност. Моделът е изследователски: p-стойностите са номинални, без корекция за множество сравнения; възможни са влияния на трети фактори, размер на сектора и крайни наблюдения. При лаг се сравняват X(t) и Y(t+k), а не се доказва причинен ефект.":"Correlation does not imply causation. The model is exploratory: p-values are nominal and unadjusted for multiple comparisons. Third factors, sector size and extreme observations may influence results. Lagged analysis compares X(t) with Y(t+k) and does not establish a causal effect.","Секторни показатели от 2010 до 2019 г.":"Sectoral Indicators, 2010–2019","Действително налични наблюдения за избрания сектор. Не се използват интерполация, backcasting или заместващи стойности. Проверявай паспорта на показателя за методологически прекъсвания.":"Actual available observations for the selected sector. No interpolation, backcasting or substitute values are used. Consult the indicator metadata for methodological breaks.","Продължи анализа":"Explore Further","Европейските сравнения използват хармонизирани стойности за конкретен сектор, показател и година. Не се използват proxy стойности.":"European comparisons use harmonized values for the same sector, indicator and year. Proxy values are not used.","Европейско сравнение →":"European Benchmark →","Организационен анализ →":"Organizational Analysis →","Данни и измерители →":"Data and Indicators →","Университет за национално и световно стопанство":"University of National and World Economy","Научноизследователски проект № 6/2024":"Research Project No. 6/2024","„Дигитална конкурентоспособност на социално-икономическата система на България“":"Digital Competitiveness of the Socio-Economic System of Bulgaria","© 2026 Дигитална конкурентоспособност на социално-икономическата система на България":"© 2026 Digital Competitiveness of the Socio-Economic System of Bulgaria","Измерение":"Dimension","Мерна единица":"Unit of Measurement","Официален набор":"Official Dataset","Реална наличност":"Actual Availability","Покритие:":"Coverage:","Официален източник ↗":"Official Source ↗","Не е посочено":"Not specified","Не е посочена":"Not specified","Виж методологичната бележка":"See methodological note","Няма допълнителна методологична бележка.":"No additional methodological note.","Недостатъчно данни за времева линия.":"Insufficient data for a time series.","Историческа серия":"Historical Series","Текущ панел":"Current Panel","Стойност":"Value","Абсолютна промяна (цялата серия)":"Absolute Change (Full Series)","Относителна промяна (цялата серия)":"Relative Change (Full Series)","Налични години":"Available Years","Няма наблюдения":"No observations","Статус":"Status","Налична":"Available","без интерполация":"without interpolation","Сравнение на всички показатели":"Comparison of All Indicators","Избран икономически сектор":"Selected Economic Sector","Няма числови исторически стойности за този сектор в заредената база.":"No numerical historical observations for this sector in the loaded dataset.","Няма заредени числови записи за периода 2010 до 2019 г.":"No numerical records loaded for 2010–2019.","Провери файловете":"Check the files","Няма данни":"No data","Други":"Other","много слаба":"very weak","слаба":"weak","умерена":"moderate","силна":"strong","много силна":"very strong","Абсолютна промяна":"Absolute Change","Относителна промяна":"Relative Change","Динамика":"Trend","Сектор":"Sector","Източник":"Source","Период":"Period","млн. евро":"million EUR","хил. лица":"thousand persons","хил. часа":"thousand hours","евро на час":"EUR/hour","евро/час":"EUR/hour","% от предприятията":"% of enterprises","% от заетите лица":"% of employed persons","пр.п.":"pp"};
+                        {"Секторен анализ | Дигитална конкурентоспособност на България":"Sectoral Analysis | Digital Competitiveness of Bulgaria","Интерактивен секторен анализ на 21 икономически дейности по A*21 и NACE Rev. 2 за България в рамките на научноизследователски проект № 6/2024.":"Interactive sectoral analysis of 21 economic activities (A*21, NACE Rev. 2) in Bulgaria under Research Project No. 6/2024.","Дигитална":"Digital","конкурентоспособност":"Competitiveness","на социално-икономическата система на България":"of Bulgaria's socio-economic system","Основна навигация":"Main navigation","Начална страница":"Home","Начало":"Home","За проекта":"About the Project","Методология":"Methodology","Данни и анализи":"Data & Analysis","Данни и измерители":"Data and Indicators","Национален анализ":"National Analysis","Регионален анализ":"Regional Analysis","Секторен анализ":"Sectoral Analysis","Организационен анализ":"Organizational Analysis","Резултати":"Results","Публикации":"Publications","Екип":"Team","Отвори меню":"Open menu","Затвори меню":"Close menu","Аналитично равнище 03":"Analytical Level 03","Интерактивен анализ на икономическите, трудовите, инвестиционните и дигиталните характеристики на 21 икономически дейности в България.":"Interactive analysis of economic, labour, investment and digital characteristics across 21 economic activities in Bulgaria.","Аналитични модули":"Analytical Modules","Секторен профил":"Sector Profile","Сравнение във времето":"Comparison over Time","Зависимости":"Relationship Analysis","Исторически данни":"Historical Data","Обхват на секторната база":"Scope of the Sectoral Dataset","икономически дейности A до U":"economic activities A to U","indicators в секторната рамка":"indicators in the sectoral framework","начало на общия времеви хоризонт":"start of the overall time horizon","последна година в текущия панел":"latest year in the current panel","Интерактивен секторен профил":"Interactive Sector Profile","Избери дейност, показател и година. Проследи динамиката, сравни секторите и разгледай пълния профил.":"Select an activity, indicator and year to explore trends, compare sectors and examine the full profile.","Периодът 2010–2025 г. е общ хоризонт, а не гаранция за пълна серия. NA означава липсващо наблюдение, не нула. Сравненията са по конкретен показател, а не общ рейтинг.":"The 2010–2025 period is the overall time horizon, not a guarantee of complete series. NA indicates a missing observation, not zero. Comparisons refer to individual indicators rather than an overall ranking.","Икономическа дейност":"Economic Activity","Indicator":"Indicator","Year":"Year","Паспорт на indicators":"Indicator Metadata","Методология и източник":"Methodology and Source","Зареждане...":"Loading...","Динамичен анализ":"Dynamic Analysis","Сравнение между години":"Comparison between Years","Сравнение за текущо избраните сектор и показател. Абсолютната промяна при процентни показатели е в процентни пункта; относителната – в проценти.":"Comparison for the selected sector and indicator. Absolute changes in percentage-based indicators are measured in percentage points; relative changes are measured in percent.","Базова година":"Base Year","Сравнителна година":"Comparison Year","Статистически зависимости":"Statistical Relationships","Връзка между показатели":"Relationships between Indicators","Изследвай Pearson r и проста линейна регресия между две променливи по сектори: нива, относителни изменения (%) или лаг. Използват се само наличните двойки.":"Explore Pearson's r and simple linear regression between two variables across sectors: levels, relative changes (%) or lagged relationships. Only available pairs are used.","Тип анализ":"Analysis Type","Нива в една година":"Levels in a Single Year","Изменения между години":"Changes between Years","Лагова зависимост":"Lagged Relationship","Обясняваща променлива X":"Explanatory Variable X","Зависима променлива Y":"Dependent Variable Y","Year на X":"Year of X","Лаг":"Lag","+1 година":"+1 year","+2 години":"+2 years","+3 години":"+3 years","Корелация ≠ причинност. Моделът е изследователски: p-стойностите са номинални, без корекция за множество сравнения; възможни са влияния на трети фактори, размер на сектора и крайни observations. При лаг се сравняват X(t) и Y(t+k), а не се доказва причинен ефект.":"Correlation does not imply causation. The model is exploratory: p-values are nominal and unadjusted for multiple comparisons. Third factors, sector size and extreme observations may influence results. Lagged analysis compares X(t) with Y(t+k) and does not establish a causal effect.","Секторни показатели от 2010 до 2019 г.":"Sectoral Indicators, 2010–2019","Действително налични observations за избрания сектор. Не се използват интерполация, backcasting или заместващи стойности. Проверявай паспорта на indicators за методологически прекъсвания.":"Actual available observations for the selected sector. No interpolation, backcasting or substitute values are used. Consult the indicator metadata for methodological breaks.","Продължи анализа":"Explore Further","Европейските сравнения използват хармонизирани стойности за конкретен сектор, показател и година. Не се използват proxy стойности.":"European comparisons use harmonized values for the same sector, indicator and year. Proxy values are not used.","Европейско сравнение →":"European Benchmark →","Организационен анализ →":"Organizational Analysis →","Данни и измерители →":"Data and Indicators →","Университет за национално и световно стопанство":"University of National and World Economy","Научноизследователски проект № 6/2024":"Research Project No. 6/2024","„Дигитална конкурентоспособност на социално-икономическата система на България“":"Digital Competitiveness of the Socio-Economic System of Bulgaria","© 2026 Дигитална конкурентоспособност на социално-икономическата система на България":"© 2026 Digital Competitiveness of the Socio-Economic System of Bulgaria","Dimension":"Dimension","Unit of measurement":"Unit of Measurement","Official dataset":"Official Dataset","Actual availability":"Actual Availability","Coverage:":"Coverage:","Official source ↗":"Official Source ↗","Not specified":"Not specified","Not specified":"Not specified","See the methodological note":"See methodological note","No additional methodological note.":"No additional methodological note.","Insufficient data for a time series.":"Insufficient data for a time series.","Historical series":"Historical Series","Current panel":"Current Panel","Value":"Value","Absolute change (full series)":"Absolute Change (Full Series)","Relative change (full series)":"Relative Change (Full Series)","Available years":"Available Years","No observations":"No observations","Status":"Status","Available":"Available","without interpolation":"without interpolation","Comparison of all indicators":"Comparison of All Indicators","Selected economic activity":"Selected Economic Sector","No historical numerical values are available for this sector in the loaded dataset.":"No numerical historical observations for this sector in the loaded dataset.","No numerical records have been loaded for 2010–2019.":"No numerical records loaded for 2010–2019.","Check the files":"Check the files","No data":"No data","Other":"Other","very weak":"very weak","weak":"weak","moderate":"moderate","strong":"strong","very strong":"very strong","Absolute change":"Absolute Change","Relative change":"Relative Change","Trend":"Trend","Sector":"Sector","Източник":"Source","Period":"Period","млн. евро":"million EUR","хил. лица":"thousand persons","хил. часа":"thousand hours","евро на час":"EUR/hour","евро/час":"EUR/hour","% от предприятията":"% of enterprises","% от заетите лица":"% of employed persons","pp":"pp"};
 
                     function translateNode(node) {
 

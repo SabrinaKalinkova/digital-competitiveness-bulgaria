@@ -2434,7 +2434,8 @@ button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{
 
         }
 
-    </style></head>
+    </style><script src="localization.js"></script>
+</head>
 <body>
 <!-- =========================================================
      HEADER
@@ -2498,13 +2499,13 @@ button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{
           </a>
 </div>
 </div>
-<a href="../results.html">
+<a href="results.html">
         Results
       </a>
-<a href="../publications.html">
+<a href="publications.html">
         Publications
       </a>
-<a href="../team.html">
+<a href="team.html">
         Team
       </a>
 </nav>
@@ -2560,13 +2561,13 @@ button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{
 <a aria-current="page" class="mobile-sub active" href="benchmark.html">
       European Benchmark
     </a>
-<a href="../results.html">
+<a href="results.html">
       Results
     </a>
-<a href="../publications.html">
+<a href="publications.html">
       Publications
     </a>
-<a href="../team.html">
+<a href="team.html">
       Team
     </a>
 </div>
@@ -2868,7 +2869,7 @@ button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{
           Indicators such as DII may use different methodological versions across years. Comparisons follow the official structure of the source and do not assume automatic continuity.
         </p>
 </article>
-</div></details><div class="compact-links"><a href="national.html">← National Analysis</a><a href="sectors.html">Sectoral Analysis</a><a href="../results.html">Explore the Results →</a></div></div></section>
+</div></details><div class="compact-links"><a href="national.html">← National Analysis</a><a href="sectors.html">Sectoral Analysis</a><a href="results.html">Explore the Results →</a></div></div></section>
 <!-- =========================================================
      FINAL CTA
 ========================================================= -->
@@ -2918,13 +2919,13 @@ button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{
 <a href="benchmark.html">
           European Benchmark
         </a>
-<a href="../results.html">
+<a href="results.html">
           Results
         </a>
-<a href="../publications.html">
+<a href="publications.html">
           Publications
         </a>
-<a href="../team.html">
+<a href="team.html">
           Team
         </a>
 </div>
@@ -2946,34 +2947,34 @@ button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{
      COUNTRY NAMES
   ========================================================= */
   const countryNames = {
-    EU27_2020: "ЕС-27",
-    AT: "Австрия",
-    BE: "Белгия",
-    BG: "България",
-    HR: "Хърватия",
-    CY: "Кипър",
-    CZ: "Чехия",
-    DK: "Дания",
-    EE: "Естония",
-    FI: "Финландия",
-    FR: "Франция",
-    DE: "Германия",
-    EL: "Гърция",
-    HU: "Унгария",
-    IE: "Ирландия",
-    IT: "Италия",
-    LV: "Латвия",
-    LT: "Литва",
-    LU: "Люксембург",
-    MT: "Малта",
-    NL: "Нидерландия",
-    PL: "Полша",
-    PT: "Португалия",
-    RO: "Румъния",
-    SK: "Словакия",
-    SI: "Словения",
-    ES: "Испания",
-    SE: "Швеция"
+    EU27_2020: "EU-27",
+    AT: "Austria",
+    BE: "Belgium",
+    BG: "Bulgaria",
+    HR: "Croatia",
+    CY: "Cyprus",
+    CZ: "Czechia",
+    DK: "Denmark",
+    EE: "Estonia",
+    FI: "Finland",
+    FR: "France",
+    DE: "Germany",
+    EL: "Greece",
+    HU: "Hungary",
+    IE: "Ireland",
+    IT: "Italy",
+    LV: "Latvia",
+    LT: "Lithuania",
+    LU: "Luxembourg",
+    MT: "Malta",
+    NL: "Netherlands",
+    PL: "Poland",
+    PT: "Portugal",
+    RO: "Romania",
+    SK: "Slovakia",
+    SI: "Slovenia",
+    ES: "Spain",
+    SE: "Sweden"
   };
   function countryName(
     code,
@@ -3123,7 +3124,7 @@ button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{
     digits = 2
   ){
     if(!safe(value)){
-      return "Няма данни";
+      return "No data";
     }
     return new Intl.NumberFormat(
       "en-GB",
@@ -3140,7 +3141,7 @@ button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{
     unit
   ){
     if(!safe(value)){
-      return "Няма данни";
+      return "No data";
     }
     const formatted =
       numberBG(
@@ -3168,7 +3169,7 @@ button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{
       !safe(bg) ||
       !safe(comparison)
     ){
-      return "Няма данни";
+      return "No data";
     }
     const gap =
       bg -
@@ -3181,7 +3182,7 @@ button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{
       return (
         sign +
         numberBG(gap) +
-        " пр.п."
+        " pp"
       );
     }
     return (
@@ -3224,7 +3225,7 @@ button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{
     value
   ){
     if(!safe(value)){
-      return "Няма данни";
+      return "No data";
     }
     return (
       (
@@ -3300,7 +3301,7 @@ button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{
       function(ind){
         const dimension =
           ind.dimension ||
-          "Други";
+          "Other";
         if(!groups[dimension]){
           groups[dimension] = [];
         }
@@ -3367,7 +3368,7 @@ button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{
               b.code,
               b.name
             ),
-            "bg"
+            "en"
           )
       )
       .forEach(
@@ -3411,7 +3412,7 @@ button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{
     if(all.length < 1){
       return `
         <div class="empty">
-          Няма налични наблюдения за времевата серия.
+          No observations are available for the time series.
         </div>
       `;
     }
@@ -3557,7 +3558,7 @@ button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{
       <div class="svg-wrap">
         <svg
           viewBox="0 0 ${W} ${H}"
-          aria-label="Сравнителна времева линия"
+          aria-label="Comparative time series"
         >
           ${grid}
           ${
@@ -3583,9 +3584,9 @@ button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{
           font-size:12px;
         "
       >
-        Синя линия: ${labelA}
+        Blue line: ${labelA}
         &nbsp; | &nbsp;
-        Тюркоазена прекъсната линия: ${labelB}
+        Turquoise dashed line: ${labelB}
       </div>
     `;
   }
@@ -3594,30 +3595,30 @@ button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{
   ========================================================= */
   function escapeHtml(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
   function barScale(items,unit){const vals=items.map(i=>i.value).filter(safe);const lo=Math.min(0,...vals);const hi=Math.max(0,...vals);return [lo,hi===lo?lo+1:hi];}
-  function barMarkup(item,scale){const [lo,hi]=scale;const zero=100*(0-lo)/(hi-lo);if(!safe(item.value))return `<div class="track" title="Няма данни"></div>`;const x=100*(item.value-lo)/(hi-lo);const cls=item.value<0?'neg':(item.code==='BG'||item.name==='България')?'bg':(item.code==='EU27_2020'||item.name==='ЕС-27')?'eu':'other';return `<div class="track"><div class="zero-line" style="left:${zero}%"></div><div class="bar ${cls}" style="left:${Math.min(x,zero)}%;width:${Math.abs(x-zero)}%"></div></div>`;}
+  function barMarkup(item,scale){const [lo,hi]=scale;const zero=100*(0-lo)/(hi-lo);if(!safe(item.value))return `<div class="track" title="No data"></div>`;const x=100*(item.value-lo)/(hi-lo);const cls=item.value<0?'neg':(item.code==='BG'||item.name==='Bulgaria')?'bg':(item.code==='EU27_2020'||item.name==='EU-27')?'eu':'other';return `<div class="track"><div class="zero-line" style="left:${zero}%"></div><div class="bar ${cls}" style="left:${Math.min(x,zero)}%;width:${Math.abs(x-zero)}%"></div></div>`;}
   function rankAt(ranking,index){return ranking.findIndex(i=>i.value===ranking[index].value)+1;}
-  function countryBars(items,unit){if(!items.some(i=>safe(i.value)))return '<div class="empty">Няма съпоставими стойности.</div>';const scale=barScale(items,unit);return `<div class="country-bars">${items.map(item=>`<div class="country-bar-row"><div class="country-bar-label" title="${escapeHtml(item.name)}">${escapeHtml(item.name)}</div>${barMarkup(item,scale)}<div class="country-value">${formatValue(item.value,unit)}</div></div>`).join('')}</div>`;}
-  function rankingHtml(ranking,unit){if(!ranking.length)return '<div class="empty">Няма национални наблюдения за подреждане.</div>';const scale=barScale(ranking,unit);return `<div class="ranking-list">${ranking.map((item,index)=>`<div class="ranking-row ${item.code==='BG'?'bg-row':''}"><div class="rank-no">${rankAt(ranking,index)}</div><div class="rank-name" title="${escapeHtml(item.name)}">${escapeHtml(item.name)}</div>${barMarkup(item,scale)}<div class="country-value">${formatValue(item.value,unit)}</div></div>`).join('')}</div><p style="font-size:12px;margin-top:8px;color:#64768a">Равните стойности имат еднаква позиция. Подреждането обхваща държавите с налични данни.</p>`;}
+  function countryBars(items,unit){if(!items.some(i=>safe(i.value)))return '<div class="empty">No comparable values are available.</div>';const scale=barScale(items,unit);return `<div class="country-bars">${items.map(item=>`<div class="country-bar-row"><div class="country-bar-label" title="${escapeHtml(item.name)}">${escapeHtml(item.name)}</div>${barMarkup(item,scale)}<div class="country-value">${formatValue(item.value,unit)}</div></div>`).join('')}</div>`;}
+  function rankingHtml(ranking,unit){if(!ranking.length)return '<div class="empty">No national observations are available for ranking.</div>';const scale=barScale(ranking,unit);return `<div class="ranking-list">${ranking.map((item,index)=>`<div class="ranking-row ${item.code==='BG'?'bg-row':''}"><div class="rank-no">${rankAt(ranking,index)}</div><div class="rank-name" title="${escapeHtml(item.name)}">${escapeHtml(item.name)}</div>${barMarkup(item,scale)}<div class="country-value">${formatValue(item.value,unit)}</div></div>`).join('')}</div><p style="font-size:12px;margin-top:8px;color:#64768a">Equal values receive the same rank. The ranking includes countries with available data.</p>`;}
   function countryTable(
     ranking,
     unit
   ){
     return `
-      <details class="table-disclosure"><summary>Пълна таблица с държавите (${ranking.length})</summary><div class="table-wrap">
+      <details class="table-disclosure"><summary>Complete country table (${ranking.length})</summary><div class="table-wrap">
         <table class="country-table">
           <thead>
             <tr>
               <th>
-                Държава
+                Country
               </th>
               <th>
-                Код
+                Code
               </th>
               <th>
-                Стойност
+                Value
               </th>
               <th>
-                Позиция
+                Rank
               </th>
             </tr>
           </thead>
@@ -3776,23 +3777,23 @@ button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{
       <div class="passport-grid">
         <div class="passport-item">
           <span>
-            Измерение
+            Dimension
           </span>
           <strong>
-            ${ind.dimension || "Не е посочено"}
+            ${ind.dimension || "Not specified"}
           </strong>
         </div>
         <div class="passport-item">
           <span>
-            Мерна единица
+            Unit of measurement
           </span>
           <strong>
-            ${ind.unit || "Не е посочена"}
+            ${ind.unit || "Not specified"}
           </strong>
         </div>
         <div class="passport-item">
           <span>
-            Период
+            Period
           </span>
           <strong>
             ${
@@ -3804,21 +3805,15 @@ button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{
         </div>
         <div class="passport-item">
           <span>
-            Географски обхват
+            Geographical coverage
           </span>
           <strong>
-            ЕС-27 и 27 държави членки
+            EU-27 and 27 Member States
           </strong>
         </div>
       </div>
       <div class="passport-note">
-        Националното сравнение
-        е по един и същ показател
-        и година.
-        Официалният агрегат ЕС-27
-        е отделен референтен показател
-        и не участва
-        в подреждането на държавите.
+        National comparisons use the same indicator and year. The official EU-27 aggregate is a separate reference value and is excluded from country rankings.
       </div>
     `;
   }
@@ -3829,12 +3824,10 @@ button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{
     if(!nationalData){
       $("nationalContent").innerHTML = `
         <div class="load-error">
-          Националният benchmark
-          не може да бъде зареден.
-          Качи
+          The national benchmark could not be loaded.
+          Check
           <strong>eu27-national-benchmark-data.json</strong>
-          в същата папка
-          като benchmark.html.
+          in the project root directory.
         </div>
       `;
       return;
@@ -3894,7 +3887,7 @@ button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{
           " / " +
           ranking.length
         )
-      : "Няма данни";
+      : "No data";
     const color =
       colorClass(
         bg,
@@ -3918,10 +3911,10 @@ button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{
           <div class="card">
             <div class="card-head">
               <strong>
-                България и ЕС-27 във времето
+                Bulgaria and EU-27 over time
               </strong>
               <span>
-                национално равнище
+                national level
               </span>
             </div>
             ${
@@ -3936,18 +3929,18 @@ button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{
                 ),
                 nationalData.period,
                 ind.unit,
-                "България",
-                "ЕС-27"
+                "Bulgaria",
+                "EU-27"
               )
             }
           </div>
           <div class="card">
             <div class="card-head">
               <strong>
-                Стойности през ${year} г.
+                Values in ${year}
               </strong>
               <span>
-                директно сравнение
+                direct comparison
               </span>
             </div>
             ${
@@ -3955,13 +3948,13 @@ button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{
                 [
                   {
                     name:
-                      "България",
+                      "Bulgaria",
                     value:
                       bg
                   },
                   {
                     name:
-                      "ЕС-27",
+                      "EU-27",
                     value:
                       eu
                   }
@@ -3979,10 +3972,10 @@ button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{
           <div class="card">
             <div class="card-head">
               <strong>
-                Подреждане по показателя
+                Ranking by indicator
               </strong>
               <span>
-                само държави членки с налична стойност
+                Member States with available values only
               </span>
             </div>
             ${
@@ -3995,10 +3988,10 @@ button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{
           <div class="card">
             <div class="card-head">
               <strong>
-                България и ЕС-27
+                Bulgaria and EU-27
               </strong>
               <span>
-                контекст на позицията
+                ranking context
               </span>
             </div>
             ${
@@ -4006,13 +3999,13 @@ button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{
                 [
                   {
                     name:
-                      "България",
+                      "Bulgaria",
                     value:
                       bg
                   },
                   {
                     name:
-                      "ЕС-27",
+                      "EU-27",
                     value:
                       eu
                   }
@@ -4021,14 +4014,13 @@ button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{
               )
             }
             <div class="benchmark-interpret">
-              Позицията
+              The rank
               <strong>
                 ${position}
               </strong>
-              се отнася само
-              до показателя
+              refers only to the indicator
               „${ind.label}“
-              през ${year} г.
+              in ${year}
             </div>
           </div>
         </div>
@@ -4046,10 +4038,10 @@ button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{
           <div class="card">
             <div class="card-head">
               <strong>
-                България, ${selectedName} и ЕС-27
+                Bulgaria, ${selectedName} and EU-27
               </strong>
               <span>
-                ${year} г.
+                ${year}
               </span>
             </div>
             ${
@@ -4057,7 +4049,7 @@ button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{
                 [
                   {
                     name:
-                      "България",
+                      "Bulgaria",
                     value:
                       bg
                   },
@@ -4069,7 +4061,7 @@ button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{
                   },
                   {
                     name:
-                      "ЕС-27",
+                      "EU-27",
                     value:
                       eu
                   }
@@ -4081,10 +4073,10 @@ button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{
           <div class="card">
             <div class="card-head">
               <strong>
-                Двустранна динамика
+                Bilateral trends
               </strong>
               <span>
-                България и ${selectedName}
+                Bulgaria and ${selectedName}
               </span>
             </div>
             ${
@@ -4099,7 +4091,7 @@ button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{
                 ),
                 nationalData.period,
                 ind.unit,
-                "България",
+                "Bulgaria",
                 selectedName
               )
             }
@@ -4110,14 +4102,11 @@ button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{
     $("nationalContent").innerHTML = `
       <div class="benchmark-banner">
         <strong>
-          Национален benchmark · ${year}
+          National benchmark · ${year}
         </strong>
         <p>
           ${ind.label}.
-          Сравнението е индикаторно
-          и не представлява
-          общ рейтинг
-          на дигиталната конкурентоспособност.
+          The comparison is indicator-specific and does not constitute an overall ranking of digital competitiveness.
         </p>
         <span class="benchmark-status">
           EU-27 national panel
@@ -4126,7 +4115,7 @@ button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{
       <div class="benchmark-kpis">
         <div class="benchmark-kpi">
           <span>
-            България
+            Bulgaria
           </span>
           <strong>
             ${formatValue(bg, ind.unit)}
@@ -4137,52 +4126,52 @@ button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{
         </div>
         <div class="benchmark-kpi">
           <span>
-            ЕС-27
+            EU-27
           </span>
           <strong>
             ${formatValue(eu, ind.unit)}
           </strong>
           <small>
-            официален агрегат
+            official aggregate
           </small>
         </div>
         <div class="benchmark-kpi">
           <span>
-            Разлика България – ЕС-27
+            Gap: Bulgaria – EU-27
           </span>
           <strong class="${color}">
             ${gap}
           </strong>
           <small>
-            абсолютна разлика
+            absolute gap
           </small>
         </div>
         <div class="benchmark-kpi">
           <span>
-            Относителна разлика
+            Relative gap
           </span>
           <strong class="${color}">
             ${
               relative === "na"
-              ? "Неприложимо"
+              ? "Not applicable"
               : relative === null
-                ? "Няма данни"
+                ? "No data"
                 : pct(relative)
             }
           </strong>
           <small>
-            спрямо ЕС-27 (при положителна база)
+            relative to EU-27 (positive reference value required)
           </small>
         </div>
         <div class="benchmark-kpi">
           <span>
-            Позиция
+            Rank
           </span>
           <strong>
             ${position}
           </strong>
           <small>
-            държави с налични данни
+            countries with available data
           </small>
         </div>
       </div>
@@ -4192,29 +4181,29 @@ button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{
           safe(bg) &&
           safe(eu)
           ? (
-              "За " +
+              "In " +
               year +
-              " г. България има стойност " +
+              ", Bulgaria recorded a value of " +
               "<strong>" +
               formatValue(
                 bg,
                 ind.unit
               ) +
-              "</strong>, а официалният агрегат ЕС-27 е " +
+              "</strong>, and the official EU-27 aggregate is " +
               "<strong>" +
               formatValue(
                 eu,
                 ind.unit
               ) +
               "</strong>. " +
-              "Абсолютната разлика е <strong>" +
+              "The absolute gap is <strong>" +
               gap +
               "</strong>."
             )
           : (
-              "За избраната комбинация " +
-              "липсва една от необходимите " +
-              "съпоставими стойности."
+              "For the selected combination,  " +
+              "one of the required  " +
+              "comparable values is missing."
             )
         }
       </div>
@@ -4365,23 +4354,23 @@ button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{
       <div class="passport-grid">
         <div class="passport-item">
           <span>
-            Измерение
+            Dimension
           </span>
           <strong>
-            ${ind.dimension || "Не е посочено"}
+            ${ind.dimension || "Not specified"}
           </strong>
         </div>
         <div class="passport-item">
           <span>
-            Мерна единица
+            Unit of measurement
           </span>
           <strong>
-            ${ind.unit || "Не е посочена"}
+            ${ind.unit || "Not specified"}
           </strong>
         </div>
         <div class="passport-item">
           <span>
-            Икономическа дейност
+            Economic activity
           </span>
           <strong>
             ${section} · ${sectorInfo(section)?.name || ""}
@@ -4389,13 +4378,13 @@ button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{
         </div>
         <div class="passport-item">
           <span>
-            Enterprise ICT обхват
+            Enterprise ICT coverage
           </span>
           <strong>
             ${
               directEnterprise
-              ? "Директно секторно покритие"
-              : "Зависи от показателя"
+              ? "Direct sectoral coverage"
+              : "Depends on the indicator"
             }
           </strong>
         </div>
@@ -4404,13 +4393,13 @@ button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{
         ${
           directEnterprise
           ? (
-              "Избраният сектор е сред директните " +
-              "NACE секции в enterprise ICT benchmark."
+              "The selected sector is among the directly covered " +
+              "NACE sections in the enterprise ICT benchmark."
             )
           : (
-              "За този сектор голяма част от enterprise ICT " +
-              "показателите може да нямат директна хармонизирана стойност. " +
-              "Производителността и ИКТ специалистите имат по-широко секторно покритие."
+              "For this sector, many enterprise ICT " +
+              "indicators may lack directly harmonized values. " +
+              "Productivity and ICT specialist indicators have broader sectoral coverage."
             )
         }
       </div>
@@ -4423,12 +4412,10 @@ button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{
     if(!sectorData){
       $("sectorContent").innerHTML = `
         <div class="load-error">
-          Секторният European Benchmark
-          не може да бъде зареден.
-          Качи
+          The sectoral European Benchmark could not be loaded.
+          Check
           <strong>a21-eu-benchmark-data.json</strong>
-          в същата папка
-          като benchmark.html.
+          in the project root directory.
         </div>
       `;
       return;
@@ -4488,7 +4475,7 @@ button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{
           " / " +
           ranking.length
         )
-      : "Няма данни";
+      : "No data";
     const gap =
       absoluteGap(
         bg,
@@ -4520,15 +4507,7 @@ button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{
     if(!hasAny){
       mainVisual = `
         <div class="empty">
-          Няма хармонизирано
-          европейско секторно сравнение
-          за избраната комбинация.
-          Това означава,
-          че за този сектор,
-          показател
-          и година
-          липсват съпоставими наблюдения
-          в benchmark файла.
+          No harmonized European sectoral comparison is available for the selected combination. The benchmark file has no comparable observations for this sector, indicator and year.
         </div>
       `;
     }
@@ -4538,10 +4517,10 @@ button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{
           <div class="card">
             <div class="card-head">
               <strong>
-                България и ЕС-27 във времето
+                Bulgaria and EU-27 over time
               </strong>
               <span>
-                сектор ${section} · ${sec?.name || ""}
+                sector ${section} · ${sec?.name || ""}
               </span>
             </div>
             ${
@@ -4558,18 +4537,18 @@ button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{
                 ),
                 sectorData.period,
                 ind.unit,
-                "България",
-                "ЕС-27"
+                "Bulgaria",
+                "EU-27"
               )
             }
           </div>
           <div class="card">
             <div class="card-head">
               <strong>
-                Подреждане на държавите
+                Country ranking
               </strong>
               <span>
-                ${year} г. · само налични наблюдения
+                ${year} · available observations only
               </span>
             </div>
             ${
@@ -4588,10 +4567,10 @@ button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{
           <div class="card">
             <div class="card-head">
               <strong>
-                България, ${selectedName} и ЕС-27
+                Bulgaria, ${selectedName} and EU-27
               </strong>
               <span>
-                ${year} г.
+                ${year}
               </span>
             </div>
             ${
@@ -4599,7 +4578,7 @@ button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{
                 [
                   {
                     name:
-                      "България",
+                      "Bulgaria",
                     value:
                       bg
                   },
@@ -4611,7 +4590,7 @@ button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{
                   },
                   {
                     name:
-                      "ЕС-27",
+                      "EU-27",
                     value:
                       eu
                   }
@@ -4623,10 +4602,10 @@ button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{
           <div class="card">
             <div class="card-head">
               <strong>
-                България и ${selectedName} във времето
+                Bulgaria and ${selectedName} over time
               </strong>
               <span>
-                същият сектор и показател
+                same sector and indicator
               </span>
             </div>
             ${
@@ -4643,7 +4622,7 @@ button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{
                 ),
                 sectorData.period,
                 ind.unit,
-                "България",
+                "Bulgaria",
                 selectedName
               )
             }
@@ -4657,9 +4636,8 @@ button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{
           ${section} · ${sec?.name || ""}
         </strong>
         <p>
-          ${ind.label} · ${year} г.
-          Сравнението е по един
-          хармонизиран секторен показател.
+          ${ind.label} · ${year}
+          The comparison is based on one harmonized sectoral indicator.
         </p>
         <span class="benchmark-status">
           ${sectorData.source || "Eurostat"}
@@ -4668,82 +4646,77 @@ button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{
       <div class="benchmark-kpis">
         <div class="benchmark-kpi">
           <span>
-            България
+            Bulgaria
           </span>
           <strong>
             ${formatValue(bg, ind.unit)}
           </strong>
           <small>
-            BG · сектор ${section}
+            BG · sector ${section}
           </small>
         </div>
         <div class="benchmark-kpi">
           <span>
-            ЕС-27
+            EU-27
           </span>
           <strong>
             ${formatValue(eu, ind.unit)}
           </strong>
           <small>
-            официален агрегат
+            official aggregate
           </small>
         </div>
         <div class="benchmark-kpi">
           <span>
-            Разлика България – ЕС-27
+            Gap: Bulgaria – EU-27
           </span>
           <strong class="${color}">
             ${gap}
           </strong>
           <small>
-            абсолютна разлика
+            absolute gap
           </small>
         </div>
         <div class="benchmark-kpi">
           <span>
-            Относителна разлика
+            Relative gap
           </span>
           <strong class="${color}">
             ${
               relative === "na"
-              ? "Неприложимо"
+              ? "Not applicable"
               : relative === null
-                ? "Няма данни"
+                ? "No data"
                 : pct(relative)
             }
           </strong>
           <small>
-            спрямо ЕС-27 (при положителна база)
+            relative to EU-27 (positive reference value required)
           </small>
         </div>
         <div class="benchmark-kpi">
           <span>
-            Позиция
+            Rank
           </span>
           <strong>
             ${position}
           </strong>
           <small>
-            държави с налични данни
+            countries with available data
           </small>
         </div>
       </div>
       ${mainVisual}
       <div class="benchmark-interpret">
-        Позицията
+        The rank
         <strong>
           ${position}
         </strong>
-        се отнася единствено
-        до показателя
+        refers exclusively to the indicator
         „${ind.label}“,
-        сектор ${section}
-        и ${year} г.
-        Тя не представлява
-        общ рейтинг
-        на сектора
-        или на националната
-        дигитална конкурентоспособност.
+        sector ${section}
+        and ${year}
+        It does not constitute an overall sectoral or national digital competitiveness ranking.
       </div>
     `;
     renderSectorPassport();
@@ -4756,17 +4729,17 @@ button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{
   ){
     try{
       const response =
-        await fetch(new URL(path, "https://sabrinakalinkova.github.io/digital-competitiveness-bulgaria/"));
+        await fetch(new URL("../" + path, document.baseURI));
       if(!response.ok){
         return null;
       }
-      const data=await response.json();
+      const data=await DCBLocale.readJSON(response);
       if(!data || !Array.isArray(data.records) || !Array.isArray(data.indicators) || !data.indicators.length || !Array.isArray(data.period) || !data.period.length || !Array.isArray(data.countries) || (path.startsWith("a21-") && (!Array.isArray(data.sectors) || !data.sectors.length))) return null;
       return data;
     }
     catch(error){
       console.warn(
-        "Неуспешно зареждане:",
+        "Loading failed:",
         path,
         error
       );
