@@ -1,0 +1,771 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Data and Indicators | Digital Competitiveness of Bulgaria</title>
+<meta name="description" content="Research datasets, statistical indicators, indices, measurement frameworks and metadata of Research Project No. 6/2024.">
+
+<link rel="alternate" hreflang="bg" href="https://sabrinakalinkova.github.io/digital-competitiveness-bulgaria/data-indices.html">
+<link rel="alternate" hreflang="en" href="https://sabrinakalinkova.github.io/digital-competitiveness-bulgaria/en/data-indices.html">
+<link rel="canonical" href="https://sabrinakalinkova.github.io/digital-competitiveness-bulgaria/en/data-indices.html">
+
+<style>
+:root {
+    --navy:#102b4c;
+    --navy-dark:#081f38;
+    --blue:#2457c5;
+    --cyan:#28a9c7;
+    --turquoise:#01c9bc;
+    --text:#213247;
+    --muted:#64768a;
+    --white:#fff;
+    --background:#f5f8fb;
+    --background-soft:#eef5f9;
+    --border:#dce7ef;
+    --shadow:0 14px 40px rgba(16,43,76,.08);
+    --max-width:1260px;
+}
+
+* {box-sizing:border-box;margin:0;padding:0}
+html {scroll-behavior:smooth}
+body {font-family:Arial,Helvetica,sans-serif;color:var(--text);background:var(--white);line-height:1.6}
+a {color:inherit;text-decoration:none}
+button {font:inherit}
+.container {width:min(92%,var(--max-width));margin-inline:auto}
+
+/* HEADER */
+
+header {position:sticky;top:0;z-index:1000;background:rgba(255,255,255,.97);border-bottom:1px solid var(--border);backdrop-filter:blur(12px)}
+.navbar {min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand {display:flex;align-items:center;gap:13px;flex-shrink:0}
+.logo-mark {display:flex;align-items:flex-end;gap:4px;height:42px}
+.logo-mark span {display:block;width:9px;border-radius:3px 3px 0 0}
+.logo-mark span:nth-child(1) {height:15px;background:#7fd9e6}
+.logo-mark span:nth-child(2) {height:23px;background:#46bfd3}
+.logo-mark span:nth-child(3) {height:31px;background:#2499c2}
+.logo-mark span:nth-child(4) {height:41px;background:#1557a0}
+.brand-text strong {display:block;color:var(--navy);font-size:16px;line-height:1.02;text-transform:uppercase}
+.brand-text small {display:block;margin-top:5px;color:var(--muted);font-size:10px;white-space:nowrap}
+
+.desktop-nav {display:flex;align-items:center;gap:20px;color:#34475a;font-size:13px;font-weight:700}
+.desktop-nav>a {padding:31px 0 25px;border-bottom:3px solid transparent;transition:.2s ease}
+.desktop-nav>a:hover,.desktop-nav>a.active {color:var(--blue);border-bottom-color:var(--turquoise)}
+
+/* DROPDOWN */
+
+.nav-dropdown {position:relative}
+.nav-dropdown>button {min-height:82px;display:flex;align-items:center;gap:6px;border:0;border-bottom:3px solid transparent;background:transparent;color:#34475a;font-size:13px;font-weight:700;cursor:pointer}
+.nav-dropdown.active>button,.nav-dropdown>button:hover,.nav-dropdown:focus-within>button {color:var(--blue);border-bottom-color:var(--turquoise)}
+.dropdown-arrow {font-size:9px;transition:transform .2s ease}
+.nav-dropdown:hover .dropdown-arrow,.nav-dropdown:focus-within .dropdown-arrow {transform:rotate(180deg)}
+.dropdown-menu {position:absolute;top:calc(100% - 1px);left:50%;width:245px;padding:9px;border:1px solid var(--border);border-radius:14px;background:white;box-shadow:0 18px 50px rgba(16,43,76,.13);opacity:0;visibility:hidden;pointer-events:none;transform:translateX(-50%) translateY(8px);transition:.18s ease}
+.nav-dropdown:hover .dropdown-menu,.nav-dropdown:focus-within .dropdown-menu {opacity:1;visibility:visible;pointer-events:auto;transform:translateX(-50%) translateY(0)}
+.dropdown-menu a {display:block;padding:11px 13px;border-radius:9px;color:#435568;font-size:12px;font-weight:700}
+.dropdown-menu a:hover,.dropdown-menu a.active {color:var(--blue);background:#f2f7fb}
+
+/* LANGUAGE SWITCHER */
+
+.language {display:flex;align-items:center;gap:4px;color:var(--blue);font-size:12px;font-weight:700;white-space:nowrap;flex-shrink:0}
+.language a {padding:5px 8px;border-radius:5px;color:var(--muted);transition:.2s ease}
+.language a:hover {background:#eef5f9;color:var(--blue)}
+.language a[aria-current="page"] {background:var(--navy);color:white}
+
+/* MOBILE MENU */
+
+.mobile-toggle {display:none;width:42px;height:42px;border:1px solid var(--border);border-radius:8px;background:white;color:var(--navy);cursor:pointer;font-size:20px}
+.mobile-menu {display:none;padding:12px 4% 18px;border-top:1px solid var(--border);background:white}
+.mobile-menu a {display:block;padding:11px 0;border-bottom:1px solid #edf2f5;color:var(--navy);font-size:14px;font-weight:700}
+.mobile-menu a.active {color:var(--blue)}
+.mobile-group-label {padding:15px 0 5px;color:var(--cyan);font-size:10px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase}
+.mobile-menu .mobile-sub {padding-left:17px;color:#51677a;font-size:13px}
+
+a:focus-visible,button:focus-visible,summary:focus-visible {outline:3px solid #269fb2;outline-offset:3px}
+main section[id] {scroll-margin-top:105px}
+
+/* HERO */
+
+.page-hero {color:white;background:linear-gradient(116deg,#10213b,#233f5c 65%,#315873);position:relative;overflow:hidden}
+.page-hero::before {content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:62px 62px;pointer-events:none}
+.hero-inner {position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding:40px 0}
+.eyebrow,.section-label {font-size:11px;letter-spacing:1.5px;font-weight:800;text-transform:uppercase;color:#217c93;margin-bottom:8px}
+.eyebrow {color:#9be0e6}
+h1 {font-size:clamp(34px,4vw,52px);line-height:1.1;letter-spacing:-1.3px;margin:10px 0 14px}
+.hero-inner p {color:#d8e7ef;max-width:680px;font-size:16px;line-height:1.6}
+.hero-links {display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.hero-links a {border:1px solid #ffffff40;border-radius:8px;padding:8px 13px;font-size:13px;font-weight:bold}
+.hero-links a:first-child {background:#75c9c4;color:#142d40;border-color:#75c9c4}
+.hero-links a:hover {background:#ffffff20}
+.hero-links a:first-child:hover {background:#96dfd9}
+.hero-facts {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.hero-facts div {background:#ffffff0b;border:1px solid #ffffff24;border-radius:12px;padding:15px}
+.hero-facts strong {display:block;font-size:27px;line-height:1.1;margin-bottom:6px}
+.hero-facts span {font-size:12px;line-height:1.4;color:#d4e5ee;display:block}
+
+/* DATA CATALOGUE */
+
+.section {padding:40px 0}
+.alt {background:var(--background)}
+h2 {font-size:clamp(25px,2.7vw,35px);line-height:1.18;color:var(--navy);letter-spacing:-.7px}
+h3 {font-size:17px;color:var(--navy);line-height:1.35}
+.lead {color:var(--muted);max-width:960px;font-size:14px;margin:10px 0 20px}
+.grid {display:grid;gap:12px;margin-top:18px}
+.g3 {grid-template-columns:repeat(3,minmax(0,1fr))}
+.g4 {grid-template-columns:repeat(4,minmax(0,1fr))}
+.card {background:white;border:1px solid var(--border);border-radius:13px;padding:19px;min-width:0}
+.card p {font-size:13px;color:var(--muted);margin:7px 0;line-height:1.55}
+.metric {color:var(--navy);font-size:30px;font-weight:800;line-height:1.1;margin:7px 0 9px}
+.tag {color:#217c93;font-size:11px;font-weight:800;letter-spacing:.6px}
+.note {color:#536c7d;font-size:13px;line-height:1.6;margin-top:14px}
+.subhead {margin-top:24px}
+.sources {display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.sources span {background:#eef5f9;border:1px solid var(--border);border-radius:6px;padding:7px 11px;font-size:12px;color:#344e62}
+
+/* INDEX MATRIX */
+
+.matrix {margin-top:18px;border:1px solid var(--border);border-radius:13px;overflow:hidden;background:white}
+.matrix-row {display:grid;grid-template-columns:95px minmax(0,1.3fr) minmax(0,1.55fr) minmax(0,.8fr);gap:12px;padding:13px 16px;align-items:start;border-top:1px solid var(--border);font-size:13px}
+.matrix-row:first-child {border-top:0;background:#eaf3f7;font-weight:700;color:var(--navy)}
+.matrix-row .code {font-size:14px;color:#217c93;font-weight:800}
+.matrix-row strong {color:var(--navy);font-size:13px;line-height:1.4;display:block}
+.matrix-row small {display:block;font-size:12px;color:var(--muted);margin-top:4px}
+.status {color:#405c6f;font-size:12px;font-weight:700}
+
+/* ANALYTICAL DIMENSIONS */
+
+.dimensions {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}
+.dimensions div {border:1px solid var(--border);padding:11px 13px;border-radius:8px;background:#fff;font-size:12px;color:#536c7d}
+.dimensions strong {display:block;color:var(--navy);font-size:13px;margin-bottom:3px}
+
+/* DATA FILES AND METADATA */
+
+.file-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:18px}
+.file {display:flex;align-items:center;gap:13px;padding:15px;border:1px solid var(--border);border-radius:10px;background:white;min-width:0}
+.file:hover {border-color:#69b7c5;background:#f8fcfd}
+.file-icon {font-size:10px;font-weight:800;color:#217c93;background:#eaf4f6;padding:10px 7px;border-radius:6px;flex-shrink:0}
+.file strong {display:block;color:var(--navy);font-size:13px;overflow-wrap:anywhere}
+.file small {display:block;color:var(--muted);font-size:12px}
+.file .arrow {margin-left:auto;color:var(--blue)}
+
+details {margin-top:18px;border:1px solid var(--border);border-radius:10px;background:white}
+summary {padding:15px 18px;font-weight:700;color:var(--navy);cursor:pointer;font-size:14px}
+.rules {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:0 18px 18px}
+.rules p {font-size:13px;color:var(--muted)}
+.rules strong {color:var(--navy);display:block}
+.next {display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.next a,.card a {font-weight:700;color:var(--blue);font-size:13px}
+.next a {padding:8px 12px;border:1px solid var(--border);border-radius:8px;background:white}
+.next a:hover,.card a:hover {text-decoration:underline}
+
+/* FOOTER */
+
+footer {padding:42px 0 24px;background:#0b253f;color:white}
+.footer-grid {display:grid;grid-template-columns:1.1fr 1fr;gap:55px}
+.footer-project strong {display:block;margin-bottom:8px;font-size:14px}
+.footer-project p {max-width:520px;color:#b7cdd8;font-size:11px;line-height:1.65}
+.footer-links {display:flex;flex-wrap:wrap;justify-content:flex-end;gap:9px 18px}
+.footer-links a {color:#c3d7df;font-size:11px;font-weight:700}
+.footer-links a:hover {color:#7ce0e5}
+.copyright {margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,255,255,.09);color:#829eac;font-size:10px}
+
+/* RESPONSIVE DESIGN */
+
+@media(max-width:1200px) {
+    .desktop-nav {display:none}
+    .mobile-toggle {display:block}
+    .language {margin-left:auto}
+}
+
+@media(min-width:1201px) {
+    .mobile-menu {display:none!important}
+}
+
+@media(max-width:960px) {
+    .hero-inner {grid-template-columns:1fr;gap:22px}
+    .g4,.g3 {grid-template-columns:repeat(2,minmax(0,1fr))}
+    .footer-grid {grid-template-columns:1fr;gap:24px}
+    .footer-links {justify-content:flex-start}
+    .matrix-row {grid-template-columns:75px minmax(0,1fr) minmax(0,1fr)}
+    .matrix-row .status {grid-column:2 / -1}
+    .matrix-row:first-child .status {display:none}
+}
+
+@media(max-width:600px) {
+    .brand-text small {display:none}
+    .brand-text strong {font-size:12px;overflow-wrap:anywhere}
+    .brand {min-width:0;flex-shrink:1;gap:7px}
+    .navbar {gap:8px;min-height:64px}
+    .logo-mark {gap:3px;flex-shrink:0}
+    .logo-mark span {width:7px}
+    .mobile-toggle {flex-shrink:0}
+    .language a {padding:4px}
+    .mobile-menu {max-height:calc(100dvh - 65px);overflow:auto}
+    .section {padding:30px 0}
+    .hero-inner {padding:30px 0}
+    .g3,.g4,.file-grid,.dimensions,.rules {grid-template-columns:1fr}
+    .matrix-row {grid-template-columns:1fr;gap:5px;padding:14px}
+    .matrix-row:first-child {display:none}
+    .matrix-row .status {grid-column:auto}
+    .hero-facts div {padding:12px}
+    .hero-facts strong {font-size:23px}
+    .footer-grid {gap:20px}
+    main section[id] {scroll-margin-top:80px}
+}
+
+@media(prefers-reduced-motion:reduce) {
+    html {scroll-behavior:auto}
+    * {transition:none!important}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container navbar">
+
+    <a href="index.html" class="brand" aria-label="Home">
+        <div class="logo-mark" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+        </div>
+        <div class="brand-text">
+            <strong>Digital<br>Competitiveness</strong>
+            <small>of Bulgaria's socio-economic system</small>
+        </div>
+    </a>
+
+    <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About the Project</a>
+        <a href="methodology.html">Methodology</a>
+
+        <div class="nav-dropdown active">
+            <button type="button" aria-haspopup="true">
+                Data &amp; Analysis
+                <span class="dropdown-arrow">▼</span>
+            </button>
+            <div class="dropdown-menu">
+                <a href="data-indices.html" class="active" aria-current="page">Data and Indicators</a>
+                <a href="../national.html">National Analysis</a>
+                <a href="../regions.html">Regional Analysis</a>
+                <a href="../sectors.html">Sectoral Analysis</a>
+                <a href="../organizations.html">Organizational Analysis</a>
+                <a href="../benchmark.html">European Benchmark</a>
+            </div>
+        </div>
+
+        <a href="../results.html">Results</a>
+        <a href="../publications.html">Publications</a>
+        <a href="../team.html">Team</a>
+    </nav>
+
+    <div class="language" role="group" aria-label="Language">
+        <a href="../data-indices.html" lang="bg" hreflang="bg" aria-label="Български">BG</a>
+        <span aria-hidden="true">|</span>
+        <a href="data-indices.html" lang="en" hreflang="en" aria-current="page" aria-label="English">EN</a>
+    </div>
+
+    <button class="mobile-toggle" id="mobileToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        ☰
+    </button>
+
+</div>
+
+<div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Home</a>
+    <a href="about.html">About the Project</a>
+    <a href="methodology.html">Methodology</a>
+
+    <div class="mobile-group-label">Data &amp; Analysis</div>
+
+    <a class="mobile-sub active" href="data-indices.html" aria-current="page">Data and Indicators</a>
+    <a class="mobile-sub" href="../national.html">National Analysis</a>
+    <a class="mobile-sub" href="../regions.html">Regional Analysis</a>
+    <a class="mobile-sub" href="../sectors.html">Sectoral Analysis</a>
+    <a class="mobile-sub" href="../organizations.html">Organizational Analysis</a>
+    <a class="mobile-sub" href="../benchmark.html">European Benchmark</a>
+
+    <a href="../results.html">Results</a>
+    <a href="../publications.html">Publications</a>
+    <a href="../team.html">Team</a>
+</div>
+</header>
+
+<main>
+
+<!-- 01. HERO -->
+
+<section class="page-hero">
+<div class="container hero-inner">
+
+    <div>
+        <div class="eyebrow">
+            Data Foundation · Research Project No. 6/2024 · UNWE
+        </div>
+
+        <h1>Data and Indicators</h1>
+
+        <p>
+            A catalogue of empirical datasets, official statistical series, research-team measurement instruments and metadata used in the project.
+        </p>
+
+        <nav class="hero-links" aria-label="Page contents">
+            <a href="#data">Data</a>
+            <a href="#indices">Measurement Instruments</a>
+            <a href="#files">Files and Metadata</a>
+        </nav>
+    </div>
+
+    <div class="hero-facts" aria-label="Scope of the data foundation">
+        <div>
+            <strong>4,206</strong>
+            <span>observations in education</span>
+        </div>
+        <div>
+            <strong>286</strong>
+            <span>healthcare respondents</span>
+        </div>
+        <div>
+            <strong>633</strong>
+            <span>valid observations in business</span>
+        </div>
+        <div>
+            <strong>29</strong>
+            <span>sectoral indicators</span>
+        </div>
+    </div>
+
+</div>
+</section>
+
+<!-- 02. PRIMARY AND SECONDARY DATA -->
+
+<section class="section" id="data">
+<div class="container">
+
+    <div class="section-label">01 / Data Foundation</div>
+
+    <h2>Primary and Secondary Data</h2>
+
+    <p class="lead">
+        Independent empirical studies and harmonized statistical series with different scopes and units of observation.
+    </p>
+
+    <div class="grid g3">
+
+        <article class="card">
+            <span class="tag">EDU</span>
+            <div class="metric">4,206</div>
+            <h3>Education</h3>
+            <p>
+                Infrastructure, digital competencies, technology use and organizational constraints.
+            </p>
+            <a href="../regions.html">Regional Analysis →</a>
+        </article>
+
+        <article class="card">
+            <span class="tag">HLT</span>
+            <div class="metric">286</div>
+            <h3>Healthcare</h3>
+            <p>
+                Technological readiness, human capital, training and organizational conditions.
+            </p>
+            <a href="../regions.html">Regional Analysis →</a>
+        </article>
+
+        <article class="card">
+            <span class="tag">BUS</span>
+            <div class="metric">633</div>
+            <h3>Business and Industry</h3>
+            <p>
+                Investment, digital maturity, strategic integration and innovation performance.
+            </p>
+            <a href="../organizations.html">Organizational Analysis →</a>
+        </article>
+
+    </div>
+
+    <p class="note">
+        Additional empirical and documentary sources cover traditional industries, public administration, civil society and volunteering. The three principal datasets represent independent studies rather than a single representative sample.
+    </p>
+
+    <h3 class="subhead">Official Statistical and Comparative Datasets</h3>
+
+    <div class="grid g3">
+
+        <article class="card">
+            <span class="tag">NATIONAL DATASET</span>
+            <div class="metric">13</div>
+            <h3>Core Indicators</h3>
+            <p>
+                A harmonized panel for 2021, 2023 and 2025.
+            </p>
+            <a href="../national.html">National Analysis →</a>
+        </article>
+
+        <article class="card">
+            <span class="tag">SECTORAL DATASET · A*21</span>
+            <div class="metric">21 × 29</div>
+            <h3>Activities and Indicators</h3>
+            <p>
+                Economic activities A–U under NACE Rev. 2. Overall time horizon: 2010–2025, subject to varying availability across statistical series.
+            </p>
+            <a href="../sectors.html">Sectoral Analysis →</a>
+        </article>
+
+        <article class="card">
+            <span class="tag">EUROPEAN DATASET</span>
+            <div class="metric">EU-27</div>
+            <h3>Comparative Dimension</h3>
+            <p>
+                13 national and 18 sectoral indicators, subject to the availability of comparable data.
+            </p>
+            <a href="../benchmark.html">European Benchmark →</a>
+        </article>
+
+    </div>
+
+    <div class="sources" aria-label="Sources and statistical systems">
+        <span>Eurostat</span>
+        <span>Official National Sources</span>
+        <span>European Digitalization Indicators (DESI / Digital Decade)</span>
+        <span>Digital Intensity Index (DII)</span>
+    </div>
+
+    <p class="note">
+        Eurostat: national accounts, employment, investment, ICT specialists, cloud computing, ERP, CRM, AI, data analytics and e-commerce. The specific source, unit of measurement and coverage are defined separately for each indicator.
+    </p>
+
+</div>
+</section>
+
+<!-- 03. INDICES AND MEASUREMENT FRAMEWORKS -->
+
+<section class="section alt" id="indices">
+<div class="container">
+
+    <div class="section-label">02 / Research-Team Measurement Instruments</div>
+
+    <h2>Indices and Measurement Frameworks</h2>
+
+    <p class="lead">
+        Six instruments with different degrees of empirical application. The overarching multi-level methodology does not constitute a separate numerical index.
+    </p>
+
+    <div class="matrix">
+
+        <div class="matrix-row">
+            <div>Code</div>
+            <div>Measurement Instrument</div>
+            <div>Analytical Scope</div>
+            <div class="status">Status</div>
+        </div>
+
+        <article class="matrix-row">
+            <div class="code">DRI</div>
+            <div>
+                <strong>Digital Readiness Index</strong>
+                <small>National digital readiness</small>
+            </div>
+            <div>
+                Digital skills, business, advanced technologies and the digital market.
+            </div>
+            <div class="status">Proposed index</div>
+        </article>
+
+        <article class="matrix-row">
+            <div class="code">RDRI</div>
+            <div>
+                <strong>Regional Digital Readiness Index</strong>
+                <small>Education · regional level</small>
+            </div>
+            <div>
+                Infrastructure, engagement, competencies and constraints.
+            </div>
+            <div class="status">Calculated index</div>
+        </article>
+
+        <article class="matrix-row">
+            <div class="code">DRI-H</div>
+            <div>
+                <strong>Digital Readiness Index in Healthcare</strong>
+                <small>Healthcare · organizational and regional levels</small>
+            </div>
+            <div>
+                Technological, human and organizational components.
+            </div>
+            <div class="status">Empirically applied instrument</div>
+        </article>
+
+        <article class="matrix-row">
+            <div class="code">BDM-DII</div>
+            <div>
+                <strong>Business Digital Maturity and Data Integration Index</strong>
+                <small>Business · organizational level</small>
+            </div>
+            <div>
+                Digital maturity, data integration, investment and outcomes.
+            </div>
+            <div class="status">Analytical framework</div>
+        </article>
+
+        <article class="matrix-row">
+            <div class="code">ODCR</div>
+            <div>
+                <strong>Organizational Digital Change Readiness Index</strong>
+                <small>Traditional industries · organizational level</small>
+            </div>
+            <div>
+                Organizational readiness, resources, capabilities and change.
+            </div>
+            <div class="status">Measurement framework</div>
+        </article>
+
+        <article class="matrix-row">
+            <div class="code">DVEI</div>
+            <div>
+                <strong>Digital Volunteering and Engagement Index</strong>
+                <small>Civil society · organizational level</small>
+            </div>
+            <div>
+                Digital capabilities, human capital and volunteer engagement.
+            </div>
+            <div class="status">Measurement framework</div>
+        </article>
+
+    </div>
+
+    <p class="note">
+        These instruments should not be equated with the official DII or mechanically aggregated into a single national index.
+        See <a href="methodology.html" style="color:var(--blue);font-weight:bold">the methodology →</a>
+    </p>
+
+    <h3 class="subhead">Analytical Dimensions</h3>
+
+    <div class="dimensions">
+
+        <div>
+            <strong>Economic Foundation</strong>
+            Value added, labour, investment
+        </div>
+
+        <div>
+            <strong>Digital Resources</strong>
+            Infrastructure, technology, connectivity
+        </div>
+
+        <div>
+            <strong>Human Capital</strong>
+            Skills, ICT specialists, training
+        </div>
+
+        <div>
+            <strong>Digital Intensity</strong>
+            Technology use
+        </div>
+
+        <div>
+            <strong>Organizational Capabilities</strong>
+            Readiness, integration, management
+        </div>
+
+        <div>
+            <strong>Outcomes</strong>
+            Productivity, quality, innovation
+        </div>
+
+    </div>
+
+</div>
+</section>
+
+<!-- 04. MACHINE-READABLE DATA AND METADATA -->
+
+<section class="section" id="files">
+<div class="container">
+
+    <div class="section-label">03 / Reproducibility</div>
+
+    <h2>Machine-Readable Data and Metadata</h2>
+
+    <p class="lead">
+        Structured JSON resources support the interactive analytical modules. The links provide access to the files identified in the project.
+    </p>
+
+    <div class="file-grid">
+
+        <a class="file" href="../a21-sector-data.json">
+            <span class="file-icon" aria-hidden="true">JSON</span>
+            <span>
+                <strong>a21-sector-data.json</strong>
+                <small>Sectoral observations and indicator values.</small>
+            </span>
+            <span class="arrow" aria-hidden="true">→</span>
+        </a>
+
+        <a class="file" href="../a21-metadata.json">
+            <span class="file-icon" aria-hidden="true">JSON</span>
+            <span>
+                <strong>a21-metadata.json</strong>
+                <small>Definitions, sources, units and methodological notes.</small>
+            </span>
+            <span class="arrow" aria-hidden="true">→</span>
+        </a>
+
+        <a class="file" href="../historical-availability.json">
+            <span class="file-icon" aria-hidden="true">JSON</span>
+            <span>
+                <strong>historical-availability.json</strong>
+                <small>Historical availability of statistical series.</small>
+            </span>
+            <span class="arrow" aria-hidden="true">→</span>
+        </a>
+
+        <a class="file" href="../eu27-framework.json">
+            <span class="file-icon" aria-hidden="true">JSON</span>
+            <span>
+                <strong>eu27-framework.json</strong>
+                <small>Methodological framework for European comparisons.</small>
+            </span>
+            <span class="arrow" aria-hidden="true">→</span>
+        </a>
+
+    </div>
+
+    <details open>
+
+        <summary>Data Quality and Comparability Rules</summary>
+
+        <div class="rules">
+
+            <p>
+                <strong>Missing Value ≠ 0</strong>
+                Missing observations are not automatically replaced with zeros.
+            </p>
+
+            <p>
+                <strong>Temporal Coverage</strong>
+                The overall time horizon does not imply data availability for every year.
+            </p>
+
+            <p>
+                <strong>Sectoral Coverage</strong>
+                ICT statistics may cover only selected economic activities and enterprise size groups.
+            </p>
+
+            <p>
+                <strong>Methodological Changes</strong>
+                Changes in definitions, versions and coverage are taken into account in the analysis.
+            </p>
+
+            <p>
+                <strong>European Harmonization</strong>
+                Comparisons use consistent definitions, units, years and statistical coverage.
+            </p>
+
+            <p>
+                <strong>Context-Specific Indices</strong>
+                Measurement instruments are not automatically transferred between different studies.
+            </p>
+
+        </div>
+
+    </details>
+
+    <nav class="next" aria-label="Analytical modules">
+        <a href="methodology.html">Methodology →</a>
+        <a href="../national.html">National →</a>
+        <a href="../regions.html">Regional →</a>
+        <a href="../sectors.html">Sectoral →</a>
+        <a href="../organizations.html">Organizational →</a>
+        <a href="../benchmark.html">EU-27 →</a>
+        <a href="../results.html">Results →</a>
+    </nav>
+
+</div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+<div class="container">
+
+    <div class="footer-grid">
+
+        <div class="footer-project">
+            <strong>University of National and World Economy</strong>
+            <p>
+                Research Project No. 6/2024<br>
+                Digital Competitiveness of the Socio-Economic System of Bulgaria
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About the Project</a>
+            <a href="methodology.html">Methodology</a>
+            <a href="data-indices.html">Data and Indicators</a>
+            <a href="../national.html">National Analysis</a>
+            <a href="../regions.html">Regional Analysis</a>
+            <a href="../sectors.html">Sectoral Analysis</a>
+            <a href="../organizations.html">Organizational Analysis</a>
+            <a href="../benchmark.html">European Benchmark</a>
+            <a href="../results.html">Results</a>
+            <a href="../publications.html">Publications</a>
+            <a href="../team.html">Team</a>
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        © 2026 Digital Competitiveness of the Socio-Economic System of Bulgaria
+    </div>
+
+</div>
+</footer>
+
+<script>
+(function() {
+    const mobileToggle = document.getElementById("mobileToggle");
+    const mobileMenu = document.getElementById("mobileMenu");
+
+    function closeMenu() {
+        mobileMenu.style.display = "none";
+        mobileToggle.setAttribute("aria-expanded", "false");
+        mobileToggle.setAttribute("aria-label", "Open menu");
+    }
+
+    mobileToggle.addEventListener("click", function() {
+        const isOpen = mobileMenu.style.display === "block";
+
+        mobileMenu.style.display = isOpen ? "none" : "block";
+
+        mobileToggle.setAttribute("aria-expanded", String(!isOpen));
+        mobileToggle.setAttribute("aria-label", isOpen ? "Open menu" : "Close menu");
+    });
+
+    mobileMenu.querySelectorAll("a").forEach(function(link) {
+        link.addEventListener("click", closeMenu);
+    });
+
+    window.addEventListener("resize", function() {
+        if (window.innerWidth > 1200) {
+            closeMenu();
+        }
+    });
+
+    document.addEventListener("keydown", function(event) {
+        if (event.key === "Escape" && mobileMenu.style.display === "block") {
+            closeMenu();
+            mobileToggle.focus();
+        }
+    });
+})();
+</script>
+
+</body>
+</html>
