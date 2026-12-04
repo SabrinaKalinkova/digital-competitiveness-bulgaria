@@ -1,0 +1,1069 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Results | Digital Competitiveness of Bulgaria</title>
+<meta content="Key findings and consolidated conclusions of Research Project No. 6/2024, Digital Competitiveness of the Socio-Economic System of Bulgaria." name="description">
+<style>
+
+    :root {
+
+      --navy: #102b4c;
+      --navy-dark: #081f38;
+      --navy-mid: #173d63;
+
+      --blue: #2457c5;
+      --cyan: #28a9c7;
+      --turquoise: #01c9bc;
+
+      --text: #213247;
+      --muted: #64768a;
+
+      --white: #ffffff;
+      --background: #f5f8fb;
+      --background-soft: #eef5f9;
+
+      --border: #dce7ef;
+
+      --positive: #167f77;
+      --warning: #987020;
+
+      --shadow:
+        0 14px 40px
+        rgba(16, 43, 76, 0.08);
+
+      --max-width: 1260px;
+
+    }
+
+
+    * {
+
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+
+    }
+
+
+    html {
+
+      scroll-behavior: smooth;
+
+    }
+
+
+    body {
+
+      font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+
+      color: var(--text);
+
+      background: var(--white);
+
+      line-height: 1.6;
+
+    }
+
+
+    a {
+
+      color: inherit;
+      text-decoration: none;
+
+    }
+
+
+    button {
+
+      font: inherit;
+
+    }
+
+
+    .container {
+
+      width: min(
+        92%,
+        var(--max-width)
+      );
+
+      margin-inline: auto;
+
+    }
+
+
+    /* =========================================================
+       HEADER
+    ========================================================= */
+
+
+    header {
+
+      position: sticky;
+      top: 0;
+
+      z-index: 1000;
+
+      background:
+        rgba(255, 255, 255, 0.97);
+
+      border-bottom:
+        1px solid var(--border);
+
+      backdrop-filter:
+        blur(12px);
+
+    }
+
+
+    .navbar {
+
+      min-height: 82px;
+
+      display: flex;
+
+      align-items: center;
+
+      justify-content: space-between;
+
+      gap: 24px;
+
+    }
+
+
+    .brand {
+
+      display: flex;
+
+      align-items: center;
+
+      gap: 13px;
+
+      flex-shrink: 0;
+
+    }
+
+
+    .logo-mark {
+
+      display: flex;
+
+      align-items: flex-end;
+
+      gap: 4px;
+
+      height: 42px;
+
+    }
+
+
+    .logo-mark span {
+
+      display: block;
+
+      width: 9px;
+
+      border-radius:
+        3px 3px 0 0;
+
+    }
+
+
+    .logo-mark span:nth-child(1) {
+
+      height: 15px;
+
+      background: #7fd9e6;
+
+    }
+
+
+    .logo-mark span:nth-child(2) {
+
+      height: 23px;
+
+      background: #46bfd3;
+
+    }
+
+
+    .logo-mark span:nth-child(3) {
+
+      height: 31px;
+
+      background: #2499c2;
+
+    }
+
+
+    .logo-mark span:nth-child(4) {
+
+      height: 41px;
+
+      background: #1557a0;
+
+    }
+
+
+    .brand-text strong {
+
+      display: block;
+
+      color: var(--navy);
+
+      font-size: 16px;
+
+      line-height: 1.02;
+
+      text-transform: uppercase;
+
+    }
+
+
+    .brand-text small {
+
+      display: block;
+
+      margin-top: 5px;
+
+      color: var(--muted);
+
+      font-size: 10px;
+
+      white-space: nowrap;
+
+    }
+
+
+    .desktop-nav {
+
+      display: flex;
+
+      align-items: center;
+
+      gap: 20px;
+
+      color: #34475a;
+
+      font-size: 13px;
+
+      font-weight: 700;
+
+    }
+
+
+    .desktop-nav > a {
+
+      padding:
+        31px 0 25px;
+
+      border-bottom:
+        3px solid transparent;
+
+      transition:
+        0.2s ease;
+
+    }
+
+
+    .desktop-nav > a:hover,
+    .desktop-nav > a.active {
+
+      color: var(--blue);
+
+      border-bottom-color:
+        var(--turquoise);
+
+    }
+
+
+    /* =========================================================
+       DROPDOWN
+    ========================================================= */
+
+
+    .nav-dropdown {
+
+      position: relative;
+
+    }
+
+
+    .nav-dropdown > button {
+
+      min-height: 82px;
+
+      display: flex;
+
+      align-items: center;
+
+      gap: 6px;
+
+      border: 0;
+
+      border-bottom:
+        3px solid transparent;
+
+      background: transparent;
+
+      color: #34475a;
+
+      font-size: 13px;
+
+      font-weight: 700;
+
+      cursor: pointer;
+
+    }
+
+
+    .nav-dropdown > button:hover,
+    .nav-dropdown:focus-within > button {
+
+      color: var(--blue);
+
+      border-bottom-color:
+        var(--turquoise);
+
+    }
+
+
+    .dropdown-arrow {
+
+      font-size: 9px;
+
+      transition:
+        transform 0.2s ease;
+
+    }
+
+
+    .nav-dropdown:hover
+    .dropdown-arrow,
+    .nav-dropdown:focus-within
+    .dropdown-arrow {
+
+      transform:
+        rotate(180deg);
+
+    }
+
+
+    .dropdown-menu {
+
+      position: absolute;
+
+      top: calc(100% - 1px);
+      left: 50%;
+
+      width: 245px;
+
+      padding: 9px;
+
+      border:
+        1px solid var(--border);
+
+      border-radius: 14px;
+
+      background: white;
+
+      box-shadow:
+        0 18px 50px
+        rgba(16, 43, 76, 0.13);
+
+      opacity: 0;
+
+      visibility: hidden;
+
+      pointer-events: none;
+
+      transform:
+        translateX(-50%)
+        translateY(8px);
+
+      transition:
+        0.18s ease;
+
+    }
+
+
+    .nav-dropdown:hover
+    .dropdown-menu,
+    .nav-dropdown:focus-within
+    .dropdown-menu {
+
+      opacity: 1;
+
+      visibility: visible;
+
+      pointer-events: auto;
+
+      transform:
+        translateX(-50%)
+        translateY(0);
+
+    }
+
+
+    .dropdown-menu a {
+
+      display: block;
+
+      padding:
+        11px 13px;
+
+      border-radius: 9px;
+
+      color: #435568;
+
+      font-size: 12px;
+
+      font-weight: 700;
+
+    }
+
+
+    .dropdown-menu a:hover {
+
+      color: var(--blue);
+
+      background:
+        #f2f7fb;
+
+    }
+
+
+    .language {
+
+      color: var(--blue);
+
+      font-size: 12px;
+
+      font-weight: 700;
+
+      white-space: nowrap;
+
+    }
+
+
+    /* =========================================================
+       MOBILE
+    ========================================================= */
+
+
+    .mobile-toggle {
+
+      display: none;
+
+      width: 42px;
+      height: 42px;
+
+      border:
+        1px solid var(--border);
+
+      border-radius: 8px;
+
+      background: white;
+
+      color: var(--navy);
+
+      cursor: pointer;
+
+      font-size: 20px;
+
+    }
+
+
+    .mobile-menu {
+
+      display: none;
+
+      padding:
+        12px 4% 18px;
+
+      border-top:
+        1px solid var(--border);
+
+      background: white;
+
+    }
+
+
+    .mobile-menu a {
+
+      display: block;
+
+      padding:
+        11px 0;
+
+      border-bottom:
+        1px solid #edf2f5;
+
+      color: var(--navy);
+
+      font-size: 14px;
+
+      font-weight: 700;
+
+    }
+
+
+    .mobile-menu a.active {
+
+      color: var(--blue);
+
+    }
+
+
+    .mobile-group-label {
+
+      padding:
+        15px 0 5px;
+
+      color: var(--cyan);
+
+      font-size: 10px;
+
+      font-weight: 800;
+
+      letter-spacing:
+        1.2px;
+
+      text-transform: uppercase;
+
+    }
+
+
+    .mobile-menu .mobile-sub {
+
+      padding-left: 17px;
+
+      color: #51677a;
+
+      font-size: 13px;
+
+    }
+
+
+        footer {
+
+      padding:
+        42px 0 24px;
+
+      background:
+        #0b253f;
+
+      color: white;
+
+    }
+
+
+    .footer-grid {
+
+      display: grid;
+
+      grid-template-columns:
+        1.1fr 1fr;
+
+      gap: 55px;
+
+    }
+
+
+    .footer-project strong {
+
+      display: block;
+
+      margin-bottom: 8px;
+
+      font-size: 14px;
+
+    }
+
+
+    .footer-project p {
+
+      max-width: 520px;
+
+      color: #b7cdd8;
+
+      font-size: 11px;
+
+      line-height: 1.65;
+
+    }
+
+
+    .footer-links {
+
+      display: flex;
+
+      flex-wrap: wrap;
+
+      justify-content: flex-end;
+
+      gap:
+        9px 18px;
+
+    }
+
+
+    .footer-links a {
+
+      color: #c3d7df;
+
+      font-size: 11px;
+
+      font-weight: 700;
+
+    }
+
+
+    .footer-links a:hover {
+
+      color: #7ce0e5;
+
+    }
+
+
+    .copyright {
+
+      margin-top: 30px;
+
+      padding-top: 18px;
+
+      border-top:
+        1px solid
+        rgba(255, 255, 255, 0.09);
+
+      color: #829eac;
+
+      font-size: 10px;
+
+    }
+
+
+    /* =========================================================
+       RESPONSIVE
+    ========================================================= */
+
+
+
+:root { --navy:#192b49; --navy-dark:#132039; --blue:#3455a3; --cyan:#397f98; --turquoise:#70c8bf; --muted:#52677d; --background:#f3f6f9; --ink:#192943; --positive:#167f77; --warning:#866018; }
+a:focus-visible,button:focus-visible,summary:focus-visible {outline:3px solid #65b6c8;outline-offset:3px;}
+section[id] {scroll-margin-top:100px;}
+.results-hero {position:relative;overflow:hidden;color:#fff;background:radial-gradient(circle at 85% 40%,rgba(113,200,196,.14),transparent 38%),linear-gradient(118deg,#132039,#1b304a 65%,#30516c);}
+.results-hero:before {content:"";position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:62px 62px;}
+.hero-inner {position:relative;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:44px;align-items:center;padding:42px 0;}
+.eyebrow,.section-label {font-size:11px;font-weight:800;letter-spacing:1.55px;text-transform:uppercase;margin-bottom:9px;}
+.eyebrow {color:#9fe0e3;} .section-label {color:#397f98;}
+h1 {font-size:clamp(35px,4vw,54px);line-height:1.08;letter-spacing:-1.6px;margin-bottom:12px;}
+.hero-lead {font-size:17px;line-height:1.6;color:#d5e5ee;max-width:760px;}
+.hero-note {padding:23px;border:1px solid rgba(255,255,255,.17);border-radius:15px;background:rgba(255,255,255,.06);}
+.hero-note h2 {font-size:22px;line-height:1.32;} .hero-note p:last-child {font-size:14px;color:#d5e5ee;margin-top:8px;}
+.hero-nav {display:flex;flex-wrap:wrap;gap:8px;margin-top:20px;}
+.hero-nav a {font-size:13px;font-weight:700;color:white;border:1px solid #6b8194;border-radius:8px;padding:8px 13px;} .hero-nav a:first-child{background:#70c8bf;color:#132039;border-color:#70c8bf;}
+.standard-section {padding:37px 0;} .section-alt {background:var(--background);}
+.section-title {font-size:clamp(25px,2.7vw,35px);line-height:1.2;color:var(--ink);letter-spacing:-.7px;}
+.section-description {font-size:15px;color:var(--muted);max-width:1000px;margin-top:8px;line-height:1.6;}
+.result-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;margin-top:20px;}
+.result-card,.panel,.hypothesis,.policy,.scope-note {border:1px solid var(--border);background:white;border-radius:13px;padding:19px;min-width:0;}
+.result-card {display:flex;flex-direction:column;gap:7px;}
+.card-label {font-size:11px;color:var(--cyan);font-weight:800;letter-spacing:.65px;text-transform:uppercase;}
+.result-card h3,.panel h3,.policy h3 {font-size:19px;color:var(--ink);line-height:1.28;}
+.result-card p,.panel p,.hypothesis p,.policy p,.scope-note p {font-size:14px;line-height:1.6;color:var(--muted);}
+.evidence {font-size:13px;line-height:1.5;border-left:3px solid #70c8bf;padding:8px 10px;background:#f1f7f8;color:#304e63;}
+.evidence strong {font-size:17px;color:#167f77;}
+.text-link {color:var(--blue);font-size:13px;font-weight:700;display:inline-block;} .text-link:hover{text-decoration:underline;} .result-card .text-link{margin-top:auto;padding-top:5px;align-self:flex-start;}
+.extra-grid,.contrib-grid,.pub-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin-top:14px;}
+.scope-note {padding:15px 19px;} .scope-note h3 {color:var(--ink);font-size:17px;margin-bottom:5px;}
+.eu-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:15px;}
+.eu-card {background:#fff;border:1px solid var(--border);border-radius:12px;padding:15px;min-width:0;}
+.eu-card h3 {font-size:15px;line-height:1.35;color:var(--ink);min-height:42px;}
+.bar-line {display:grid;grid-template-columns:38px minmax(0,1fr) 61px;gap:7px;align-items:center;margin-top:8px;font-size:12px;color:var(--muted);}
+.bar-line strong {text-align:right;font-size:13px;color:var(--ink);font-variant-numeric:tabular-nums;}
+.track {height:10px;border-radius:4px;background:#edf2f5;overflow:hidden;} .bar {height:100%;background:#3455a3;} .bar.eu {background:#519eaa;}
+.gap-label {font-size:12px;color:#52677d;margin-top:10px;}
+.note {font-size:12px;color:var(--muted);line-height:1.55;margin-top:10px;}
+.hyp-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:20px;}
+.hypothesis {display:grid;grid-template-columns:40px minmax(0,1fr);gap:13px;}
+.hyp-id {width:39px;height:39px;border-radius:8px;background:#e8f1f5;color:#3455a3;font-size:15px;font-weight:800;display:grid;place-items:center;}
+.hypothesis h3 {font-size:16px;line-height:1.35;color:var(--ink);margin-bottom:5px;}
+.status {display:inline-block;font-size:12px;font-weight:800;color:#167f77;margin-bottom:5px;} .status.partial {color:#866018;}
+.panel {padding:20px 22px;} .panel h3{margin-bottom:10px;}
+.panel ul {padding-left:19px;color:var(--muted);font-size:14px;line-height:1.55;} .panel li+li{margin-top:7px;} .panel .text-link{margin-top:13px;}
+.policy-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:18px;} .policy{padding:16px;} .policy h3{font-size:16px;margin-bottom:6px;}
+.pub-grid {grid-template-columns:1.15fr .85fr;}
+.pub-total {display:flex;align-items:baseline;gap:10px;color:var(--ink);margin-bottom:10px;} .pub-total strong{font-size:50px;line-height:1;font-variant-numeric:tabular-nums;} .pub-total span{font-size:17px;font-weight:700;}
+.statusbar {height:14px;border-radius:5px;overflow:hidden;display:flex;margin:14px 0;}
+.statusbar span:nth-child(1){background:#167f77;width:68%;}.statusbar span:nth-child(2){background:#8199b0;width:32%;}
+.pub-status {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;}
+.pub-status div {font-size:12px;line-height:1.4;color:var(--muted);border-top:2px solid #167f77;padding-top:8px;} .pub-status div:nth-child(2){border-color:#8199b0;}
+.pub-status strong{display:block;color:var(--ink);font-size:25px;line-height:1.1;margin-bottom:4px;}
+.year-row {display:grid;grid-template-columns:42px minmax(0,1fr) 24px;gap:8px;align-items:center;font-size:13px;margin:9px 0;color:var(--muted);}
+.year-row .bar {background:#519eaa;} .year-row strong {color:var(--ink);text-align:right;}
+.pub-types {font-size:13px;color:var(--muted);padding-top:10px;border-top:1px solid var(--border);margin-top:13px;}
+.recent {margin-top:14px;border:1px solid var(--border);border-radius:12px;background:white;padding:13px 18px;}
+.recent summary {font-size:15px;color:var(--ink);font-weight:700;cursor:pointer;}
+.recent ul {padding:10px 0 0 20px;font-size:14px;color:var(--muted);line-height:1.5;} .recent li+li {margin-top:8px;} .recent a {color:var(--blue);text-decoration:underline;text-underline-offset:2px;}
+.conclusion {padding:28px 0;background:#192b49;color:white;} .conclusion .container {display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center;}
+.conclusion h2 {font-size:clamp(23px,2.5vw,33px);line-height:1.25;max-width:950px;} .conclusion p {font-size:14px;color:#d5e5ee;margin-top:9px;max-width:900px;}
+.conclusion a {background:#70c8bf;color:#132039;font-size:14px;font-weight:700;border-radius:8px;padding:12px 18px;}
+@media(max-width:1200px){.desktop-nav,.language{display:none;}.mobile-toggle{display:block;}}
+@media(max-width:950px){.hero-inner{grid-template-columns:1fr;gap:17px;}.result-grid,.policy-grid{grid-template-columns:repeat(2,minmax(0,1fr));}.eu-grid{grid-template-columns:1fr;}.eu-card h3{min-height:0;}.footer-grid{grid-template-columns:1fr;gap:20px;}.footer-links{justify-content:flex-start;}}
+@media(max-width:650px){.container{width:92%;}.navbar{min-height:70px;gap:8px;}.brand{min-width:0;gap:8px;flex-shrink:1;}.brand-text{min-width:0;}.brand-text strong{font-size:12px;}.brand-text small{display:none;}.mobile-toggle{flex-shrink:0;}.hero-inner{padding:28px 0;}.hero-lead{font-size:15px;}.hero-note{padding:15px;}.standard-section{padding:27px 0;}.result-grid,.extra-grid,.contrib-grid,.pub-grid,.hyp-grid,.policy-grid{grid-template-columns:1fr;}.conclusion .container{grid-template-columns:1fr;gap:14px;}.conclusion a{justify-self:start;}.hero-nav a{font-size:12px;}.pub-status div{font-size:11px;}.mobile-menu{max-height:calc(100dvh - 70px);overflow:auto;}section[id]{scroll-margin-top:78px;}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto;}}
+</style>
+<link rel="alternate" hreflang="bg" href="https://sabrinakalinkova.github.io/digital-competitiveness-bulgaria/results.html"><link rel="alternate" hreflang="en" href="https://sabrinakalinkova.github.io/digital-competitiveness-bulgaria/en/results.html"><link rel="canonical" href="https://sabrinakalinkova.github.io/digital-competitiveness-bulgaria/en/results.html"><style id="bilingual-language-style">
+        .language {
+            display: flex !important;
+            align-items: center;
+            gap: 4px;
+            flex-shrink: 0;
+            white-space: nowrap;
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        .language a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 5px 8px;
+            border-radius: 5px;
+            color: #52677d;
+            text-decoration: none;
+            transition: .2s ease;
+        }
+
+        .language a:hover {
+            background: #eef5f9;
+            color: #3455a3;
+        }
+
+        .language a[aria-current="page"] {
+            background: #192b49;
+            color: #ffffff;
+        }
+
+        .language a:focus-visible {
+            outline: 2px solid #397f98;
+            outline-offset: 3px;
+        }
+
+        @media (max-width: 1200px) {
+            .language {
+                display: flex !important;
+                margin-left: auto;
+            }
+        }
+
+        @media (max-width: 700px) {
+            .navbar {
+                gap: 8px;
+            }
+
+            .brand {
+                min-width: 0;
+                flex-shrink: 1;
+            }
+
+            .brand-text strong {
+                font-size: 12px;
+                overflow-wrap: anywhere;
+            }
+
+            .brand-text small {
+                display: none;
+            }
+
+            .language a {
+                padding: 4px;
+            }
+
+            .logo-mark,
+            .mobile-toggle {
+                flex-shrink: 0;
+            }
+        }
+    </style></head>
+<body>
+<!-- =========================================================
+     HEADER
+========================================================= -->
+<header>
+<div class="container navbar">
+<a aria-label="Home" class="brand" href="index.html">
+<div aria-hidden="true" class="logo-mark">
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+</div>
+<div class="brand-text">
+<strong>Digital<br>Competitiveness</strong>
+<small>of Bulgaria's socio-economic system</small>
+</div>
+</a>
+<nav aria-label="Main navigation" class="desktop-nav">
+<a href="index.html">Home</a>
+<a href="about.html">About the Project</a>
+<a href="methodology.html">Methodology</a>
+<div class="nav-dropdown">
+<button aria-haspopup="true" type="button">Data &amp; Analysis <span class="dropdown-arrow">
+            ▼
+          </span>
+</button>
+<div class="dropdown-menu">
+<a href="data-indices.html">Data and Indicators</a>
+<a href="national.html">National Analysis</a>
+<a href="regions.html">Regional Analysis</a>
+<a href="sectors.html">Sectoral Analysis</a>
+<a href="organizations.html">Organizational Analysis</a>
+<a href="benchmark.html">European Benchmark</a>
+</div>
+</div>
+<a aria-current="page" class="active" href="results.html">Results</a>
+<a href="../publications.html">Publications</a>
+<a href="../team.html">Team</a>
+</nav>
+<div class="language" role="group" aria-label="Language">
+
+            <a href="https://sabrinakalinkova.github.io/digital-competitiveness-bulgaria/results.html" lang="bg" hreflang="bg" aria-label="Български">
+                BG
+            </a>
+
+            <span aria-hidden="true">|</span>
+
+            <a href="https://sabrinakalinkova.github.io/digital-competitiveness-bulgaria/en/results.html" lang="en" hreflang="en" aria-label="English" aria-current="page">
+                EN
+            </a>
+
+        </div>
+<button aria-controls="mobileMenu" aria-expanded="false" aria-label="Open menu" class="mobile-toggle" id="mobileToggle" type="button">
+      ☰
+    </button>
+</div>
+<div class="mobile-menu" id="mobileMenu">
+<a href="index.html">Home</a>
+<a href="about.html">About the Project</a>
+<a href="methodology.html">Methodology</a>
+<div class="mobile-group-label">Data &amp; Analysis</div>
+<a class="mobile-sub" href="data-indices.html">Data and Indicators</a>
+<a class="mobile-sub" href="national.html">National Analysis</a>
+<a class="mobile-sub" href="regions.html">Regional Analysis</a>
+<a class="mobile-sub" href="sectors.html">Sectoral Analysis</a>
+<a class="mobile-sub" href="organizations.html">Organizational Analysis</a>
+<a class="mobile-sub" href="benchmark.html">European Benchmark</a>
+<a aria-current="page" class="active" href="results.html">Results</a>
+<a href="../publications.html">Publications</a>
+<a href="../team.html">Team</a>
+</div>
+</header>
+<main id="main-content">
+<section aria-labelledby="page-title" class="results-hero"><div class="container hero-inner"><div><p class="eyebrow">Research Project No. 6/2024 · UNWE · 2024–2026</p><h1 id="page-title">Results and Research Contributions</h1><p class="hero-lead">A comprehensive assessment of Bulgaria's digital competitiveness based on national, sectoral, regional and organizational research, complemented by European comparisons.</p><nav aria-label="Page contents" class="hero-nav"><a href="#findings">Key Findings</a><a href="#hypotheses">Hypotheses</a><a href="#contributions">Contributions</a><a href="#recommendations">Recommendations</a><a href="#output">Research Output</a></nav></div><aside class="hero-note"><p class="eyebrow">Central Finding</p><h2>From Technological Resources to Sustainable Outcomes</h2><p>Digital competitiveness is a systemic capability to effectively transform technology, human capital, and organizational and institutional capacity into economic and societal value.</p></aside></div></section>
+<section class="standard-section section-alt" id="findings"><div class="container"><p class="section-label">01 / Empirical Findings</p><h2 class="section-title">Six Systemic Findings</h2><p class="section-description">The findings are based on different measurement instruments and analytical levels. Detailed data and methods are available in the corresponding modules.</p><div class="result-grid"><article class="result-card"><p class="card-label">01 / Systemic</p><h3>Resources Are a Necessary but Insufficient Condition</h3><p>Digital readiness is improving, but its individual components are developing at different rates.</p><div class="evidence"><strong>0.076 → 0.213</strong><br>National DRI, 2021–2025 (research-team normalized measure).</div><a class="text-link" href="national.html">National Analysis →</a></article><article class="result-card"><p class="card-label">02 / Human Capital</p><h3>Skills and Training Matter</h3><p>In healthcare, staff training is positively associated with satisfaction.</p><div class="evidence"><strong>r = 0.495</strong><br>Training and satisfaction; 286 respondents.</div><a class="text-link" href="organizations.html">Organizational Analysis →</a></article><article class="result-card"><p class="card-label">03 / Organizational</p><h3>Strategic Integration Matters for Innovation</h3><p>In the business study, investment intensity and strategic integration exhibit different statistical relationships with innovation performance.</p><div class="evidence"><strong>β = −0.135 / +0.264</strong><br>Investment intensity / strategic integration; N = 633.</div><a class="text-link" href="organizations.html">Business Analysis →</a></article><article class="result-card"><p class="card-label">04 / Regional</p><h3>Regional Differences Are Context-Specific</h3><p>The omnibus test identifies differences in education but does not establish a statistically significant overall difference in healthcare.</p><div class="evidence"><strong>p = 0.033 / 0.122</strong><br>Education / healthcare (Kruskal–Wallis).</div><a class="text-link" href="regions.html">Regional Analysis →</a></article><article class="result-card"><p class="card-label">05 / Sectoral</p><h3>Economic Activities Follow Different Trajectories</h3><p>Sectoral profiles reveal differences in the economic foundation, labour resources, investment and digital characteristics.</p><div class="evidence"><strong>21 activities · 29 indicators</strong><br>Overall time horizon: 2010–2025, with varying data coverage.</div><a class="text-link" href="sectors.html">Sectoral Analysis →</a></article><article class="result-card"><p class="card-label">06 / European</p><h3>Bulgaria's Position Is Multidimensional</h3><p>The magnitude of Bulgaria's gaps varies across key indicators. National performance does not automatically determine sectoral performance.</p><div class="evidence"><strong>−22.14 pp</strong><br>Gap relative to EU-27 in at least basic digital skills (2025).</div><a class="text-link" href="benchmark.html">European Benchmark →</a></article></div><p class="note">Statistical associations do not establish causality. Differences between p-values do not constitute a separate statistical test of differences in the magnitude of the regional effect across the two studies.</p><div class="extra-grid"><article class="scope-note"><h3>Public Administration</h3><p>The analysis of strategic documents for 2003–2024 identifies deficiencies in policy coherence and the ex ante assessment of decisions. The need for a proactive management approach is established.</p></article><article class="scope-note"><h3>Civil Society</h3><p>The study examines the digital capabilities of NGOs, volunteering and social entrepreneurship, including an approach to digital volunteer assessment (VOLUMETRIC).</p></article></div><h3 style="font-size:20px;color:var(--ink);margin-top:24px">Bulgaria in the European Context</h3><div class="eu-grid"><article class="eu-card"><h3>At Least Basic Digital Skills</h3><div class="bar-line"><span>BG</span><div aria-hidden="true" class="track"><div class="bar" style="width:38.26%"></div></div><strong>38.26%</strong></div><div class="bar-line"><span>EU</span><div aria-hidden="true" class="track"><div class="bar eu" style="width:60.4%"></div></div><strong>60.40%</strong></div><p class="gap-label">BG–EU gap: −22.14 pp</p></article><article class="eu-card"><h3>SMEs with At Least Basic Digital Intensity</h3><div class="bar-line"><span>BG</span><div aria-hidden="true" class="track"><div class="bar" style="width:38.33%"></div></div><strong>38.33%</strong></div><div class="bar-line"><span>EU</span><div aria-hidden="true" class="track"><div class="bar eu" style="width:71.39%"></div></div><strong>71.39%</strong></div><p class="gap-label">BG–EU gap: −33.06 pp</p></article><article class="eu-card"><h3>Enterprises Using AI, Cloud Computing or Data Analytics</h3><div class="bar-line"><span>BG</span><div aria-hidden="true" class="track"><div class="bar" style="width:34.62%"></div></div><strong>34.62%</strong></div><div class="bar-line"><span>EU</span><div aria-hidden="true" class="track"><div class="bar eu" style="width:63.2%"></div></div><strong>63.20%</strong></div><p class="gap-label">BG–EU gap: −28.58 pp</p></article></div><p class="note">Reference year: 2025; European Commission, Digital Decade 2026, as reported in the final project report. Comparisons are indicator-specific and do not constitute an overall ranking. <a class="text-link" href="benchmark.html">Explore the European Benchmark →</a></p></div></section>
+<section class="standard-section" id="hypotheses"><div class="container"><p class="section-label">02 / Assessment of Research Propositions</p><h2 class="section-title">Assessment of the Four Working Hypotheses</h2><p class="section-description">A synthesis of the degree of support for the hypotheses formulated in the original project proposal.</p><div class="hyp-grid"><article class="hypothesis"><div class="hyp-id">H1</div><div><h3>Limited Awareness of Digital Competitiveness</h3><span class="status partial">Partial Support</span><p>Indirect evidence from organizational studies; no nationally representative direct measurement of awareness is available.</p></div></article><article class="hypothesis"><div class="hyp-id">H2</div><div><h3>Different Levels of Digital Competitiveness across Research Areas</h3><span class="status">Empirical Support</span><p>Differences in readiness, resources and capabilities are observed. Sector-specific measures are not directly comparable in quantitative terms.</p></div></article><article class="hypothesis"><div class="hyp-id">H3</div><div><h3>Need for an Appropriate Comprehensive Methodology</h3><span class="status">Methodological Support</span><p>A multi-level framework combining harmonized indicators and context-specific measurement instruments has been developed and applied.</p></div></article><article class="hypothesis"><div class="hyp-id">H4</div><div><h3>Bulgaria Performs Below EU Average Levels</h3><span class="status partial">Support across Key Dimensions</span><p>Bulgaria lags behind across several indicators. No single composite competitiveness index has been calculated for the EU.</p></div></article></div></div></section>
+<section class="standard-section section-alt" id="contributions"><div class="container"><p class="section-label">03 / Research Achievements</p><h2 class="section-title">Scientific and Applied Research Value</h2><div class="contrib-grid"><article class="panel"><h3>Scientific Achievements</h3><ul><li>Further development of the concept of digital competitiveness as a systemic capability.</li><li>A multi-level methodology based on a unified analytical logic and differentiated measurement instruments.</li><li>A theoretically grounded multidimensional assessment without mechanical aggregation of incomparable indicators.</li><li>Empirical findings concerning the role of human capital, strategic integration and regional context.</li><li>Extension of the research scope to civil society, artificial intelligence, digital twins and adaptive governance.</li></ul><a class="text-link" href="methodology.html">Explore the Methodology →</a></article><article class="panel"><h3>Applied Research Achievements</h3><ul><li>A public information and analytical platform with interactive modules for independent analysis.</li><li>Six research-team indices and measurement frameworks with different degrees of empirical application.</li><li>Structured national, sectoral and European datasets and machine-readable resources.</li><li>Specialized questionnaires and an approach to digital volunteer assessment.</li><li>Strategic management recommendations and resources for further research and education.</li></ul><a class="text-link" href="data-indices.html">Explore Data and Indicators →</a></article></div><p class="note">The platform creates opportunities for further updates and practical application. This does not constitute evidence of completed institutional implementation.</p></div></section>
+<section class="standard-section" id="recommendations"><div class="container"><p class="section-label">04 / Management Implications</p><h2 class="section-title">Strategic Priorities for Bulgaria</h2><div class="policy-grid"><article class="policy"><h3>Investment and Human Capital</h3><p>Link technological investment to training, competencies and clearly defined outcomes.</p></article><article class="policy"><h3>Differentiated Policies</h3><p>Tailor policy measures to sectoral, regional and organizational contexts.</p></article><article class="policy"><h3>Strategic Integration</h3><p>Direct digital investment towards management processes, innovation and economic performance.</p></article><article class="policy"><h3>Proactive Governance</h3><p>Improve institutional coordination and incorporate forecasting, scenario analysis and ex ante assessment (feedforward).</p></article><article class="policy"><h3>Data and Monitoring</h3><p>Develop comparable information systems and monitor economic and societal outcomes.</p></article><article class="policy"><h3>European Benchmarking</h3><p>Prioritize measures according to specific areas of underperformance rather than an overall ranking position.</p></article></div></div></section>
+<section class="standard-section section-alt" id="output"><div class="container"><p class="section-label">05 / Research Output · 2024–2026</p><h2 class="section-title">Dissemination of Research Findings</h2><div class="pub-grid"><article class="panel"><div class="pub-total"><strong>25</strong><span>research outputs</span></div><div aria-hidden="true" class="statusbar"><span></span><span></span></div><div class="pub-status"><div><strong>17</strong>Published</div><div><strong>8</strong>In the Publication Pipeline</div></div><p class="note">Status according to the supplied publication list as of 2 December 2026.</p><a class="text-link" href="../publications.html">Complete List of Research Outputs →</a></article><article class="panel"><h3>Published Research Outputs by Year</h3><div class="year-row"><span>2024</span><div class="track"><div class="bar" style="width:37.5%"></div></div><strong>3</strong></div><div class="year-row"><span>2025</span><div class="track"><div class="bar" style="width:75%"></div></div><strong>6</strong></div><div class="year-row"><span>2026</span><div class="track"><div class="bar" style="width:100%"></div></div><strong>8</strong></div><p class="pub-types"><b>6</b> journal articles · <b>9</b> papers in conference proceedings · <b>2</b> chapters in edited academic volumes.</p></article></div><details class="recent"><summary>Selected Research Outputs Published in 2026</summary><ul><li>Toncheva-Zlatkova, V., &amp; Kalinkova, S. (2026). <a href="https://doi.org/10.53656/ped2026-8.03">From Chalkboards to Tablets: The Digitalization Process in Bulgarian Educational System.</a> <i>Pedagogika-Pedagogy</i>, 98(8), 1146–1161.</li><li>Kalinkova, S. (2026). <a href="https://doi.org/10.18690/um.epf.7.2026.55">Digital Lag or Sustainable Leap? Strategic Paths for Emerging Economies in the AI Age.</a> University of Maribor Press, 1053–1078.</li><li>Toncheva-Zlatkova, V. (2026). <a href="https://doi.org/10.18690/um.epf.7.2026.54">Artificial Intelligence as a Catalyst for Social Entrepreneurship and Volunteering Engagement.</a> University of Maribor Press, 1035–1052.</li><li>Kalinkova, S., &amp; Ivanov, Ch. (2026). <a href="https://doi.org/10.31410/ERAZ.2025.229">Digital Competitiveness of the Healthcare System in Bulgaria.</a> ERAZ 2025 Conference Proceedings, 229–238.</li></ul></details><p class="note">Research outputs in the publication pipeline are excluded from the count of published works. Publication status and indexing are distinct characteristics.</p></div></section>
+<section aria-labelledby="final-heading" class="conclusion"><div class="container"><div><p class="eyebrow">Conclusion</p><h2 id="final-heading">A Developed Methodology. A Comprehensive Assessment. An Analytical Resource for Further Research.</h2><p>Digital competitiveness depends on the system's ability to transform technological resources into sustainable economic and societal outcomes. The platform provides a foundation for further monitoring and analysis.</p></div><a href="index.html">Return to Home →</a></div></section>
+</main>
+<!-- =========================================================
+     FOOTER
+========================================================= -->
+<footer>
+<div class="container">
+<div class="footer-grid">
+<div class="footer-project">
+<strong>University of National and World Economy</strong>
+<p>Research Project No. 6/2024<br>Digital Competitiveness of the Socio-Economic System of Bulgaria</p>
+</div>
+<div class="footer-links">
+<a href="index.html">Home</a>
+<a href="about.html">About the Project</a>
+<a href="methodology.html">Methodology</a>
+<a href="data-indices.html">Data and Indicators</a>
+<a href="national.html">National Analysis</a>
+<a href="regions.html">Regional Analysis</a>
+<a href="sectors.html">Sectoral Analysis</a>
+<a href="organizations.html">Organizational Analysis</a>
+<a href="benchmark.html">European Benchmark</a>
+<a href="results.html">Results</a>
+<a href="../publications.html">Publications</a>
+<a href="../team.html">Team</a>
+</div>
+</div>
+<div class="copyright">© 2026 Digital Competitiveness of the Socio-Economic System of Bulgaria</div>
+</div>
+</footer>
+<script>
+
+(function(){
+
+  const mobileToggle =
+    document.getElementById(
+      "mobileToggle"
+    );
+
+
+  const mobileMenu =
+    document.getElementById(
+      "mobileMenu"
+    );
+
+
+  mobileToggle.addEventListener(
+    "click",
+    function(){
+
+      const isOpen =
+        mobileMenu.style.display ===
+        "block";
+
+
+      mobileMenu.style.display =
+        isOpen
+        ? "none"
+        : "block";
+
+
+      mobileToggle.setAttribute(
+        "aria-expanded",
+        String(!isOpen)
+      );
+
+    }
+  );
+
+
+  mobileMenu
+    .querySelectorAll("a")
+    .forEach(
+      function(link){
+
+        link.addEventListener(
+          "click",
+          function(){
+
+            mobileMenu.style.display =
+              "none";
+
+
+            mobileToggle.setAttribute(
+              "aria-expanded",
+              "false"
+            );
+
+          }
+        );
+
+      }
+    );
+
+
+  window.addEventListener(
+    "resize",
+    function(){
+
+      if(
+        window.innerWidth > 1200
+      ){
+
+        mobileMenu.style.display =
+          "none";
+
+
+        mobileToggle.setAttribute(
+          "aria-expanded",
+          "false"
+        );
+
+      }
+
+    }
+  );
+
+})();
+
+</script>
+
+
+<script id="bilingual-menu-accessibility">
+
+            (function () {
+
+                const toggle =
+                    document.getElementById("mobileToggle");
+
+                const menu =
+                    document.getElementById("mobileMenu");
+
+                if (!toggle || !menu) return;
+
+                const openLabel =
+                    "Open menu";
+
+                const closeLabel =
+                    "Close menu";
+
+                function updateLabel() {
+
+                    toggle.setAttribute(
+
+                        "aria-label",
+
+                        toggle.getAttribute("aria-expanded") === "true"
+                            ? closeLabel
+                            : openLabel
+
+                    );
+
+                }
+
+                new MutationObserver(updateLabel)
+                    .observe(toggle, {
+
+                        attributes: true,
+
+                        attributeFilter: ["aria-expanded"]
+
+                    });
+
+                document.addEventListener(
+                    "keydown",
+                    function (event) {
+
+                        if (
+
+                            event.key === "Escape" &&
+
+                            toggle.getAttribute(
+                                "aria-expanded"
+                            ) === "true"
+
+                        ) {
+
+                            menu.style.display = "none";
+
+                            toggle.setAttribute(
+                                "aria-expanded",
+                                "false"
+                            );
+
+                            toggle.focus();
+
+                        }
+
+                    }
+                );
+
+                updateLabel();
+
+            })();
+
+        </script></body></html>
