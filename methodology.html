@@ -1,981 +1,1339 @@
-<!DOCTYPE html>
 
+<!DOCTYPE html>
 <html lang="bg">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>
-    Методология | Дигитална конкурентоспособност на България
-  </title>
-<meta content="Методологическа рамка на научноизследователски проект № 6/2024 „Дигитална конкурентоспособност на социално-икономическата система на България“." name="description"/>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Методология | Дигитална конкурентоспособност на България</title>
+
+<meta name="description" content="Методологическа рамка на научноизследователски проект № 6/2024 „Дигитална конкурентоспособност на социално-икономическата система на България“.">
+
+<link rel="alternate" hreflang="bg" href="https://sabrinakalinkova.github.io/digital-competitiveness-bulgaria/methodology.html">
+<link rel="alternate" hreflang="en" href="https://sabrinakalinkova.github.io/digital-competitiveness-bulgaria/en/methodology.html">
+<link rel="canonical" href="https://sabrinakalinkova.github.io/digital-competitiveness-bulgaria/methodology.html">
+
 <style>
-
-    :root {
-      --navy: #102b4c;
-      --navy-dark: #081f38;
-      --navy-mid: #173d63;
-
-      --blue: #2457c5;
-      --cyan: #28a9c7;
-      --turquoise: #01c9bc;
-
-      --text: #213247;
-      --muted: #64768a;
-
-      --white: #ffffff;
-      --background: #f5f8fb;
-      --background-soft: #eef5f9;
-
-      --border: #dce7ef;
-
-      --shadow:
-        0 14px 40px rgba(16, 43, 76, 0.08);
-
-      --radius: 18px;
-      --max-width: 1260px;
-    }
-
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-
-    body {
-      font-family:
-        Arial,
-        Helvetica,
-        sans-serif;
-
-      color: var(--text);
-      background: var(--white);
-      line-height: 1.6;
-    }
-
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-
-    button {
-      font: inherit;
-    }
-
-
-    .container {
-      width: min(
-        92%,
-        var(--max-width)
-      );
-
-      margin-inline: auto;
-    }
-
-
-    /* =========================================================
-       HEADER
-    ========================================================= */
-
-
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 1000;
-
-      background:
-        rgba(255, 255, 255, 0.97);
-
-      border-bottom:
-        1px solid var(--border);
-
-      backdrop-filter:
-        blur(12px);
-    }
-
-
-    .navbar {
-      min-height: 82px;
-
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-
-      gap: 24px;
-    }
-
-
-    .brand {
-      display: flex;
-      align-items: center;
-
-      gap: 13px;
-      flex-shrink: 0;
-    }
-
-
-    .logo-mark {
-      display: flex;
-      align-items: flex-end;
-
-      gap: 4px;
-      height: 42px;
-    }
-
-
-    .logo-mark span {
-      display: block;
-      width: 9px;
-
-      border-radius:
-        3px 3px 0 0;
-    }
-
-
-    .logo-mark span:nth-child(1) {
-      height: 15px;
-      background: #7fd9e6;
-    }
-
-
-    .logo-mark span:nth-child(2) {
-      height: 23px;
-      background: #46bfd3;
-    }
-
-
-    .logo-mark span:nth-child(3) {
-      height: 31px;
-      background: #2499c2;
-    }
-
-
-    .logo-mark span:nth-child(4) {
-      height: 41px;
-      background: #1557a0;
-    }
-
-
-    .brand-text strong {
-      display: block;
-
-      color: var(--navy);
-
-      font-size: 16px;
-      line-height: 1.02;
-
-      text-transform: uppercase;
-    }
-
-
-    .brand-text small {
-      display: block;
-
-      margin-top: 5px;
-
-      color: var(--muted);
-
-      font-size: 10px;
-      white-space: nowrap;
-    }
-
-
-    .desktop-nav {
-      display: flex;
-      align-items: center;
-
-      gap: 20px;
-
-      color: #34475a;
-
-      font-size: 13px;
-      font-weight: 700;
-    }
-
-
-    .desktop-nav > a {
-      padding:
-        31px 0 25px;
-
-      border-bottom:
-        3px solid transparent;
-
-      transition:
-        0.2s ease;
-    }
-
-
-    .desktop-nav > a:hover,
-    .desktop-nav > a.active {
-      color: var(--blue);
-
-      border-bottom-color:
-        var(--turquoise);
-    }
-
-
-    /* =========================================================
-       DROPDOWN
-    ========================================================= */
-
-
-    .nav-dropdown {
-      position: relative;
-    }
-
-
-    .nav-dropdown > button {
-      min-height: 82px;
-
-      display: flex;
-      align-items: center;
-
-      gap: 6px;
-
-      border: 0;
-      border-bottom:
-        3px solid transparent;
-
-      background: transparent;
-
-      color: #34475a;
-
-      font-size: 13px;
-      font-weight: 700;
-
-      cursor: pointer;
-    }
-
-
-    .nav-dropdown > button:hover,
-    .nav-dropdown:focus-within > button {
-      color: var(--blue);
-
-      border-bottom-color:
-        var(--turquoise);
-    }
-
-
-    .dropdown-arrow {
-      font-size: 9px;
-
-      transition:
-        transform 0.2s ease;
-    }
-
-
-    .nav-dropdown:hover
-    .dropdown-arrow,
-    .nav-dropdown:focus-within
-    .dropdown-arrow {
-      transform:
-        rotate(180deg);
-    }
-
-
-    .dropdown-menu {
-      position: absolute;
-
-      top: calc(100% - 1px);
-      left: 50%;
-
-      width: 245px;
-
-      transform:
-        translateX(-50%)
-        translateY(8px);
-
-      padding: 9px;
-
-      border:
-        1px solid var(--border);
-
-      border-radius: 14px;
-
-      background: white;
-
-      box-shadow:
-        0 18px 50px
-        rgba(16, 43, 76, 0.13);
-
-      opacity: 0;
-      visibility: hidden;
-
-      pointer-events: none;
-
-      transition:
-        0.18s ease;
-    }
-
-
-    .nav-dropdown:hover
-    .dropdown-menu,
-    .nav-dropdown:focus-within
-    .dropdown-menu {
-      opacity: 1;
-      visibility: visible;
-
-      pointer-events: auto;
-
-      transform:
-        translateX(-50%)
-        translateY(0);
-    }
-
-
-    .dropdown-menu a {
-      display: block;
-
-      padding:
-        11px 13px;
-
-      border-radius: 9px;
-
-      color: #435568;
-
-      font-size: 12px;
-      font-weight: 700;
-    }
-
-
-    .dropdown-menu a:hover {
-      color: var(--blue);
-
-      background:
-        #f2f7fb;
-    }
-
-
-    .language {
-      color: var(--blue);
-
-      font-size: 12px;
-      font-weight: 700;
-
-      white-space: nowrap;
-    }
-
-
-    .mobile-toggle {
-      display: none;
-
-      width: 42px;
-      height: 42px;
-
-      border:
-        1px solid var(--border);
-
-      border-radius: 8px;
-
-      background: white;
-
-      color: var(--navy);
-
-      font-size: 20px;
-
-      cursor: pointer;
-    }
-
-
-    .mobile-menu {
-      display: none;
-
-      padding:
-        12px 4% 18px;
-
-      border-top:
-        1px solid var(--border);
-
-      background: white;
-    }
-
-
-    .mobile-menu a {
-      display: block;
-
-      padding:
-        11px 0;
-
-      border-bottom:
-        1px solid #edf2f5;
-
-      color: var(--navy);
-
-      font-size: 14px;
-      font-weight: 700;
-    }
-
-
-    .mobile-menu a.active {
-      color: var(--blue);
-    }
-
-
-    .mobile-group-label {
-      padding:
-        15px 0 5px;
-
-      color: var(--cyan);
-
-      font-size: 10px;
-      font-weight: 800;
-
-      letter-spacing:
-        1.2px;
-
-      text-transform: uppercase;
-    }
-
-
-    .mobile-menu .mobile-sub {
-      padding-left: 17px;
-
-      color: #51677a;
-
-      font-size: 13px;
-    }
-
-
-    
-    /* Начална страница — компактна структура */
-    :root {
-      --navy: #192b49;
-      --navy-dark: #132039;
-      --turquoise: #70c8bf;
-      --cyan: #377c98;
-      --blue: #3455a3;
-      --muted: #52677d;
-      --background: #f3f6f9;
-    }
-    a:focus-visible, button:focus-visible { outline: 3px solid #65b6c8; outline-offset: 4px; }
-    section[id] { scroll-margin-top: 95px; }
-/* =========================================================
-       FOOTER
-    ========================================================= */
-
-
-    footer {
-      padding:
-        46px 0 26px;
-
-      background:
-        #0b253f;
-
-      color: white;
-    }
-
-
-    .footer-grid {
-      display: grid;
-
-      grid-template-columns:
-        1.1fr 1fr;
-
-      gap: 55px;
-
-      align-items: start;
-    }
-
-
-    .footer-project strong {
-      display: block;
-
-      margin-bottom: 9px;
-
-      font-size: 14px;
-    }
-
-
-    .footer-project p {
-      max-width: 520px;
-
-      color: #b7cdd8;
-
-      font-size: 11px;
-      line-height: 1.65;
-    }
-
-
-    .footer-links {
-      display: flex;
-      flex-wrap: wrap;
-
-      justify-content: flex-end;
-
-      gap:
-        9px 18px;
-    }
-
-
-    .footer-links a {
-      color: #c3d7df;
-
-      font-size: 11px;
-      font-weight: 700;
-    }
-
-
-    .footer-links a:hover {
-      color: #7ce0e5;
-    }
-
-
-    .copyright {
-      margin-top: 31px;
-
-      padding-top: 19px;
-
-      border-top:
-        1px solid
-        rgba(255, 255, 255, 0.09);
-
-      color: #829eac;
-
-      font-size: 10px;
-    }
-
-
-    
-
-    :root { --ink:#192943; --soft:#f4f7fa; --accent:#4b91a8; }
-    .about-hero { position:relative; overflow:hidden; color:white; background:radial-gradient(circle at 85% 40%,rgba(113,200,196,.14),transparent 38%),linear-gradient(118deg,#132039,#1b304a 65%,#30516c); }
-    .about-hero::before { content:""; position:absolute; inset:0; pointer-events:none; background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px); background-size:62px 62px; }
-    .about-hero-inner { position:relative; display:grid; grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr); align-items:center; gap:48px; padding:46px 0; }
-    .eyebrow,.section-label { font-size:11px; font-weight:800; letter-spacing:1.55px; text-transform:uppercase; margin-bottom:10px; }
-    .eyebrow {color:#9fe0e3;} .section-label {color:#397f98;}
-    .about-hero h1 { font-size:clamp(36px,4vw,54px); line-height:1.08; letter-spacing:-1.6px; margin-bottom:15px; }
-    .hero-lead { max-width:790px; font-size:17px; line-height:1.65; color:#d5e5ee; }
-    .question { padding:23px 26px; border:1px solid rgba(255,255,255,.17); border-radius:15px; background:rgba(255,255,255,.06); }
-    .question h2 { font-size:clamp(19px,2vw,25px); line-height:1.35; }
-    .question p:last-child {color:#d5e5ee; font-size:14px; margin-top:10px;line-height:1.6;}
-    .standard-section {padding:39px 0;} .section-alt {background:var(--soft);}
-    .section-title {color:var(--ink);font-size:clamp(25px,2.7vw,35px);line-height:1.2;letter-spacing:-.7px;}
-    .section-description {color:var(--muted);font-size:15px;line-height:1.65;max-width:950px;margin-top:10px;}
-    .objective {display:grid;grid-template-columns: minmax(0,1.05fr) minmax(0,1fr);gap:14px;margin-top:20px;}
-    .goal {padding:24px;border:1px solid #c9dfe6;background:#edf6f8;border-radius:14px;}
-    .goal h3 {font-size:21px;color:var(--ink);line-height:1.4;margin-bottom:10px;}
-    .goal p,.scope-card p,.task p,.direction p,.stage p,.contribution p {font-size:14px;color:#4f6479;line-height:1.6;}
-    .scope {display:grid;gap:12px;}
-    .scope-card {border:1px solid var(--border);border-radius:13px;padding:17px 20px;background:white;}
-    .scope-card h3 {font-size:17px;color:var(--ink);line-height:1.3;margin-bottom:6px;}
-    .scope-card .section-label {margin-bottom:5px;font-size:10px;color:#397f98;} .goal .section-label {font-size:11px;color:#397f98;}
-    .subheading {font-size:20px;color:var(--ink);margin:24px 0 12px;}
-    .tasks {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;list-style:none;counter-reset:tasks;}
-    .task {counter-increment:tasks;display:grid;grid-template-columns:32px minmax(0,1fr);gap:10px;align-items:start;padding:15px;border:1px solid var(--border);border-radius:11px;background:white;}
-    .task::before {content:counter(tasks,decimal-leading-zero);color:#326f8b;background:#e8f3f6;border-radius:7px;display:grid;place-items:center;height:32px;font-size:12px;font-weight:800;}
-    .task h4 {font-size:15px;line-height:1.35;color:var(--ink);margin-bottom:4px;}
-    .directions {display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:20px;}
-    .direction,.stage,.contribution {padding:18px;border:1px solid var(--border);border-radius:13px;background:white;}
-    .direction h3,.stage h3,.contribution h3 {font-size:17px;line-height:1.35;color:var(--ink);margin-bottom:8px;overflow-wrap:anywhere;}
-    .direction .section-label {font-size:10px;margin-bottom:10px;}
-    .stages,.contributions {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:20px;}
-    .stage {border-top:3px solid #69b4c3;}
-    .stage .year {font-size:29px;font-weight:800;color:#397f98;line-height:1.1;margin-bottom:9px;}
-    .stage h3 {font-size:18px;}
-    .contribution {border:none;background:#eef5f8;}
-    .next-links {display:flex;flex-wrap:wrap;gap:10px 24px;margin-top:20px;}
-    .next-links a {color:var(--blue);font-size:14px;font-weight:800;display:inline-flex;align-items:center;gap:8px;}
-    .next-links a:hover {text-decoration:underline;}
-    a:focus-visible,button:focus-visible {outline:3px solid #2489a3;outline-offset:3px;}
-    @media(max-width:1200px) {.desktop-nav,.language {display:none;} .mobile-toggle {display:block;}}
-    @media(max-width:960px) {.about-hero-inner,.objective {grid-template-columns:1fr;gap:20px;} .about-hero-inner {padding:34px 0;} .tasks,.directions {grid-template-columns:repeat(2,minmax(0,1fr));} .footer-grid {grid-template-columns:1fr;gap:22px;} .footer-links {justify-content:flex-start;}}
-    @media(max-width:600px) {.navbar {min-height:70px;gap:12px;} .brand {gap:8px;min-width:0;flex-shrink:1;} .brand-text small {display:none;} .brand-text strong {font-size:12px;overflow-wrap:anywhere;} .logo-mark,.mobile-toggle {flex-shrink:0;} .mobile-menu {max-height:calc(100dvh - 70px);overflow:auto;} .tasks,.directions,.stages,.contributions {grid-template-columns:1fr;} .standard-section {padding:30px 0;} .about-hero h1 {font-size:36px;} .hero-lead {font-size:16px;} .question,.goal {padding:19px;}}
-    @media(prefers-reduced-motion:reduce) {html {scroll-behavior:auto;} * {transition:none!important;}}
-
-/* Методология — компактна структура */
-.method-hero .question h2 {font-size:23px;}
-.method-hero .question p:last-child {font-size:15px;}
-.local-nav {display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:20px;}
-.local-nav a {font-size:13px;font-weight:700;color:#b9e8e9;}
-.local-nav a:hover{text-decoration:underline;}
-main section[id]{scroll-margin-top:100px;}
-.m-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:18px;}
-.m-card{border:1px solid var(--border);border-radius:13px;background:#fff;padding:19px;min-width:0;}
-.m-card h3,.m-card h4 {color:var(--ink);font-size:17px;line-height:1.35;margin-bottom:8px;overflow-wrap:anywhere;}
-.m-card p,.m-card li,.method-note p,.benchmark-text,.step p {color:#4f6479;font-size:14px;line-height:1.6;}
-.m-card .unit{font-size:12px;color:#397f98;font-weight:700;border-top:1px solid var(--border);padding-top:10px;margin-top:12px;}
-.m-card .go{display:inline-block;font-size:13px;color:var(--blue);font-weight:700;margin-top:10px;}
-.m-card a:hover{text-decoration:underline;}
-.m-card.emphasis{border-top:3px solid #6ab7bd;padding-top:17px;}
-.principles{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;}
-.principles span{color:#315d73;background:#eaf3f6;padding:7px 12px;border-radius:6px;font-size:13px;font-weight:700;}
-.benchmark-strip{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center;margin-top:14px;border:1px solid #c9dfe6;background:#edf6f8;border-radius:13px;padding:18px 22px;}
-.benchmark-strip h3{font-size:18px;color:var(--ink);margin-bottom:5px;}
-.benchmark-strip a{color:var(--blue);font-weight:800;font-size:14px;}
-.sources{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:15px;}
-.sources .m-card{padding:15px;}
-.method-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:15px;}
-.method-grid .m-card{padding:17px;}
-.method-grid .m-card h3{font-size:16px;}
-.method-note{padding:17px 20px;border-left:3px solid #69b4c3;background:#edf6f8;border-radius:0 10px 10px 0;margin-top:16px;}
-.method-note strong{color:var(--ink);}
-.chain{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:18px;}
-.step{border:1px solid var(--border);background:white;border-radius:12px;padding:17px;position:relative;min-width:0;}
-.step:not(:last-child)::after{content:'→';position:absolute;right:-12px;top:17px;z-index:1;background:#f4f7fa;color:#397f98;font-weight:bold;width:14px;text-align:center;}
-.step:last-child{background:#edf6f8;border-color:#c9dfe6;}
-.step b{display:block;color:#397f98;font-size:12px;margin-bottom:7px;}
-.step h3{font-size:16px;line-height:1.3;color:var(--ink);margin-bottom:7px;overflow-wrap:anywhere;}
-.rule-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:15px;}
-.rule-grid .m-card{padding:16px 19px;}
-.rule-grid .m-card h3{font-size:16px;}
-.causal{background:#192e49;color:white;border-radius:13px;padding:20px 24px;margin-top:18px;}
-.causal h3{font-size:19px;margin-bottom:8px;}
-.causal p{color:#d5e5ee;font-size:15px;line-height:1.6;}
-@media(max-width:960px){.m-grid,.sources,.method-grid{grid-template-columns:repeat(2,minmax(0,1fr));}.chain{grid-template-columns:repeat(2,minmax(0,1fr));}.step::after{display:none;}.benchmark-strip{grid-template-columns:1fr;gap:8px;}}
-@media(max-width:600px){.m-grid,.sources,.method-grid,.chain,.rule-grid{grid-template-columns:1fr;}.m-card,.step{padding:16px;}.method-hero .question h2{font-size:20px;}main section[id]{scroll-margin-top:80px;}}
+:root {
+    --navy:#192b49;
+    --navy-dark:#132039;
+    --navy-mid:#173d63;
+    --blue:#3455a3;
+    --cyan:#377c98;
+    --turquoise:#70c8bf;
+    --text:#213247;
+    --muted:#52677d;
+    --white:#ffffff;
+    --background:#f3f6f9;
+    --background-soft:#eef5f9;
+    --border:#dce7ef;
+    --shadow:0 14px 40px rgba(16,43,76,.08);
+    --radius:18px;
+    --max-width:1260px;
+    --ink:#192943;
+    --soft:#f4f7fa;
+    --accent:#4b91a8;
+}
+
+* {box-sizing:border-box;margin:0;padding:0}
+html {scroll-behavior:smooth}
+body {font-family:Arial,Helvetica,sans-serif;color:var(--text);background:var(--white);line-height:1.6}
+a {color:inherit;text-decoration:none}
+button {font:inherit}
+.container {width:min(92%,var(--max-width));margin-inline:auto}
+
+/* HEADER */
+
+header {
+    position:sticky;
+    top:0;
+    z-index:1000;
+    background:rgba(255,255,255,.97);
+    border-bottom:1px solid var(--border);
+    backdrop-filter:blur(12px);
+}
+
+.navbar {min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand {display:flex;align-items:center;gap:13px;flex-shrink:0}
+.logo-mark {display:flex;align-items:flex-end;gap:4px;height:42px}
+.logo-mark span {display:block;width:9px;border-radius:3px 3px 0 0}
+.logo-mark span:nth-child(1) {height:15px;background:#7fd9e6}
+.logo-mark span:nth-child(2) {height:23px;background:#46bfd3}
+.logo-mark span:nth-child(3) {height:31px;background:#2499c2}
+.logo-mark span:nth-child(4) {height:41px;background:#1557a0}
+
+.brand-text strong {
+    display:block;
+    color:var(--navy);
+    font-size:16px;
+    line-height:1.02;
+    text-transform:uppercase;
+}
+
+.brand-text small {
+    display:block;
+    margin-top:5px;
+    color:var(--muted);
+    font-size:10px;
+    white-space:nowrap;
+}
+
+.desktop-nav {display:flex;align-items:center;gap:20px;color:#34475a;font-size:13px;font-weight:700}
+.desktop-nav>a {padding:31px 0 25px;border-bottom:3px solid transparent;transition:.2s ease}
+.desktop-nav>a:hover,.desktop-nav>a.active {color:var(--blue);border-bottom-color:var(--turquoise)}
+
+/* ПАДАЩО МЕНЮ */
+
+.nav-dropdown {position:relative}
+
+.nav-dropdown>button {
+    min-height:82px;
+    display:flex;
+    align-items:center;
+    gap:6px;
+    border:0;
+    border-bottom:3px solid transparent;
+    background:transparent;
+    color:#34475a;
+    font-size:13px;
+    font-weight:700;
+    cursor:pointer;
+}
+
+.nav-dropdown>button:hover,
+.nav-dropdown:focus-within>button {
+    color:var(--blue);
+    border-bottom-color:var(--turquoise);
+}
+
+.dropdown-arrow {font-size:9px;transition:transform .2s ease}
+
+.nav-dropdown:hover .dropdown-arrow,
+.nav-dropdown:focus-within .dropdown-arrow {
+    transform:rotate(180deg);
+}
+
+.dropdown-menu {
+    position:absolute;
+    top:calc(100% - 1px);
+    left:50%;
+    width:245px;
+    transform:translateX(-50%) translateY(8px);
+    padding:9px;
+    border:1px solid var(--border);
+    border-radius:14px;
+    background:white;
+    box-shadow:0 18px 50px rgba(16,43,76,.13);
+    opacity:0;
+    visibility:hidden;
+    pointer-events:none;
+    transition:.18s ease;
+}
+
+.nav-dropdown:hover .dropdown-menu,
+.nav-dropdown:focus-within .dropdown-menu {
+    opacity:1;
+    visibility:visible;
+    pointer-events:auto;
+    transform:translateX(-50%) translateY(0);
+}
+
+.dropdown-menu a {display:block;padding:11px 13px;border-radius:9px;color:#435568;font-size:12px;font-weight:700}
+.dropdown-menu a:hover {color:var(--blue);background:#f2f7fb}
+
+/* ЕЗИКОВ ПРЕВКЛЮЧВАТЕЛ */
+
+.language {
+    display:flex;
+    align-items:center;
+    gap:4px;
+    color:var(--blue);
+    font-size:12px;
+    font-weight:700;
+    white-space:nowrap;
+    flex-shrink:0;
+}
+
+.language a {
+    padding:5px 8px;
+    border-radius:5px;
+    color:var(--muted);
+    transition:.2s ease;
+}
+
+.language a:hover {
+    background:#eef5f9;
+    color:var(--blue);
+}
+
+.language a[aria-current="page"] {
+    background:var(--navy);
+    color:white;
+}
+
+/* МОБИЛНО МЕНЮ */
+
+.mobile-toggle {
+    display:none;
+    width:42px;
+    height:42px;
+    border:1px solid var(--border);
+    border-radius:8px;
+    background:white;
+    color:var(--navy);
+    font-size:20px;
+    cursor:pointer;
+}
+
+.mobile-menu {display:none;padding:12px 4% 18px;border-top:1px solid var(--border);background:white}
+.mobile-menu a {display:block;padding:11px 0;border-bottom:1px solid #edf2f5;color:var(--navy);font-size:14px;font-weight:700}
+.mobile-menu a.active {color:var(--blue)}
+.mobile-group-label {padding:15px 0 5px;color:var(--cyan);font-size:10px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase}
+.mobile-menu .mobile-sub {padding-left:17px;color:#51677a;font-size:13px}
+
+a:focus-visible,button:focus-visible {
+    outline:3px solid #2489a3;
+    outline-offset:3px;
+}
+
+/* НАЧАЛНА СЕКЦИЯ */
+
+.about-hero {
+    position:relative;
+    overflow:hidden;
+    color:white;
+    background:
+        radial-gradient(circle at 85% 40%,rgba(113,200,196,.14),transparent 38%),
+        linear-gradient(118deg,#132039,#1b304a 65%,#30516c);
+}
+
+.about-hero::before {
+    content:"";
+    position:absolute;
+    inset:0;
+    pointer-events:none;
+    background-image:
+        linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),
+        linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);
+    background-size:62px 62px;
+}
+
+.about-hero-inner {
+    position:relative;
+    display:grid;
+    grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);
+    align-items:center;
+    gap:48px;
+    padding:46px 0;
+}
+
+.eyebrow,.section-label {
+    font-size:11px;
+    font-weight:800;
+    letter-spacing:1.55px;
+    text-transform:uppercase;
+    margin-bottom:10px;
+}
+
+.eyebrow {color:#9fe0e3}
+.section-label {color:#397f98}
+
+.about-hero h1 {
+    font-size:clamp(36px,4vw,54px);
+    line-height:1.08;
+    letter-spacing:-1.6px;
+    margin-bottom:15px;
+}
+
+.hero-lead {
+    max-width:790px;
+    font-size:17px;
+    line-height:1.65;
+    color:#d5e5ee;
+}
+
+.question {
+    padding:23px 26px;
+    border:1px solid rgba(255,255,255,.17);
+    border-radius:15px;
+    background:rgba(255,255,255,.06);
+}
+
+.method-hero .question h2 {font-size:23px;line-height:1.35}
+.method-hero .question p:last-child {color:#d5e5ee;font-size:15px;margin-top:10px;line-height:1.6}
+
+/* ВЪТРЕШНА НАВИГАЦИЯ */
+
+.local-nav {
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px 20px;
+    margin-top:20px;
+}
+
+.local-nav a {font-size:13px;font-weight:700;color:#b9e8e9}
+.local-nav a:hover {text-decoration:underline}
+
+main section[id] {scroll-margin-top:100px}
+
+/* ОБЩО ОФОРМЛЕНИЕ НА СЕКЦИИТЕ */
+
+.standard-section {padding:39px 0}
+.section-alt {background:var(--soft)}
+.section-title {color:var(--ink);font-size:clamp(25px,2.7vw,35px);line-height:1.2;letter-spacing:-.7px}
+.section-description {color:var(--muted);font-size:15px;line-height:1.65;max-width:950px;margin-top:10px}
+.subheading {font-size:20px;color:var(--ink);margin:24px 0 12px}
+
+/* ИЗСЛЕДОВАТЕЛСКИ ДИЗАЙН */
+
+.m-grid {
+    display:grid;
+    grid-template-columns:repeat(4,minmax(0,1fr));
+    gap:12px;
+    margin-top:18px;
+}
+
+.m-card {
+    border:1px solid var(--border);
+    border-radius:13px;
+    background:white;
+    padding:19px;
+    min-width:0;
+}
+
+.m-card h3,.m-card h4 {
+    color:var(--ink);
+    font-size:17px;
+    line-height:1.35;
+    margin-bottom:8px;
+    overflow-wrap:anywhere;
+}
+
+.m-card p,.m-card li,.method-note p,.benchmark-text,.step p {
+    color:#4f6479;
+    font-size:14px;
+    line-height:1.6;
+}
+
+.m-card .unit {
+    font-size:12px;
+    color:#397f98;
+    font-weight:700;
+    border-top:1px solid var(--border);
+    padding-top:10px;
+    margin-top:12px;
+}
+
+.m-card .go {
+    display:inline-block;
+    font-size:13px;
+    color:var(--blue);
+    font-weight:700;
+    margin-top:10px;
+}
+
+.m-card a:hover {text-decoration:underline}
+
+.m-card.emphasis {
+    border-top:3px solid #6ab7bd;
+    padding-top:17px;
+}
+
+.principles {
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+    margin-top:16px;
+}
+
+.principles span {
+    color:#315d73;
+    background:#eaf3f6;
+    padding:7px 12px;
+    border-radius:6px;
+    font-size:13px;
+    font-weight:700;
+}
+
+/* ЕВРОПЕЙСКО СРАВНЕНИЕ */
+
+.benchmark-strip {
+    display:grid;
+    grid-template-columns:minmax(0,1fr) auto;
+    gap:20px;
+    align-items:center;
+    margin-top:14px;
+    border:1px solid #c9dfe6;
+    background:#edf6f8;
+    border-radius:13px;
+    padding:18px 22px;
+}
+
+.benchmark-strip h3 {font-size:18px;color:var(--ink);margin-bottom:5px}
+.benchmark-strip a {color:var(--blue);font-weight:800;font-size:14px}
+.benchmark-strip a:hover {text-decoration:underline}
+
+/* ИНФОРМАЦИОННИ ИЗТОЧНИЦИ И МЕТОДИ */
+
+.sources {
+    display:grid;
+    grid-template-columns:repeat(4,minmax(0,1fr));
+    gap:10px;
+    margin-top:15px;
+}
+
+.sources .m-card {padding:15px}
+
+.method-grid {
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:10px;
+    margin-top:15px;
+}
+
+.method-grid .m-card {padding:17px}
+.method-grid .m-card h3 {font-size:16px}
+
+.method-note {
+    padding:17px 20px;
+    border-left:3px solid #69b4c3;
+    background:#edf6f8;
+    border-radius:0 10px 10px 0;
+    margin-top:16px;
+}
+
+.method-note strong {color:var(--ink)}
+
+/* ОПЕРАЦИОНАЛИЗАЦИЯ */
+
+.chain {
+    display:grid;
+    grid-template-columns:repeat(5,minmax(0,1fr));
+    gap:10px;
+    margin-top:18px;
+}
+
+.step {
+    border:1px solid var(--border);
+    background:white;
+    border-radius:12px;
+    padding:17px;
+    position:relative;
+    min-width:0;
+}
+
+.step:not(:last-child)::after {
+    content:"→";
+    position:absolute;
+    right:-12px;
+    top:17px;
+    z-index:1;
+    background:#f4f7fa;
+    color:#397f98;
+    font-weight:bold;
+    width:14px;
+    text-align:center;
+}
+
+.step:last-child {background:#edf6f8;border-color:#c9dfe6}
+.step b {display:block;color:#397f98;font-size:12px;margin-bottom:7px}
+.step h3 {font-size:16px;line-height:1.3;color:var(--ink);margin-bottom:7px;overflow-wrap:anywhere}
+
+/* КАЧЕСТВО И ОГРАНИЧЕНИЯ */
+
+.rule-grid {
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:10px;
+    margin-top:15px;
+}
+
+.rule-grid .m-card {padding:16px 19px}
+.rule-grid .m-card h3 {font-size:16px}
+
+.causal {
+    background:#192e49;
+    color:white;
+    border-radius:13px;
+    padding:20px 24px;
+    margin-top:18px;
+}
+
+.causal h3 {font-size:19px;margin-bottom:8px}
+.causal p {color:#d5e5ee;font-size:15px;line-height:1.6}
+
+.next-links {
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px 24px;
+    margin-top:20px;
+}
+
+.next-links a {
+    color:var(--blue);
+    font-size:14px;
+    font-weight:800;
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+}
+
+.next-links a:hover {text-decoration:underline}
+
+/* FOOTER */
+
+footer {padding:46px 0 26px;background:#0b253f;color:white}
+.footer-grid {display:grid;grid-template-columns:1.1fr 1fr;gap:55px;align-items:start}
+.footer-project strong {display:block;margin-bottom:9px;font-size:14px}
+.footer-project p {max-width:520px;color:#b7cdd8;font-size:11px;line-height:1.65}
+.footer-links {display:flex;flex-wrap:wrap;justify-content:flex-end;gap:9px 18px}
+.footer-links a {color:#c3d7df;font-size:11px;font-weight:700}
+.footer-links a:hover {color:#7ce0e5}
+
+.copyright {
+    margin-top:31px;
+    padding-top:19px;
+    border-top:1px solid rgba(255,255,255,.09);
+    color:#829eac;
+    font-size:10px;
+}
+
+/* АДАПТИВЕН ДИЗАЙН */
+
+@media(max-width:1200px) {
+    .desktop-nav {display:none}
+    .mobile-toggle {display:block}
+    .language {margin-left:auto}
+}
+
+@media(max-width:960px) {
+    .about-hero-inner {grid-template-columns:1fr;gap:20px;padding:34px 0}
+    .m-grid,.sources,.method-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+    .chain {grid-template-columns:repeat(2,minmax(0,1fr))}
+    .step::after {display:none}
+    .benchmark-strip {grid-template-columns:1fr;gap:8px}
+    .footer-grid {grid-template-columns:1fr;gap:22px}
+    .footer-links {justify-content:flex-start}
+}
+
+@media(max-width:600px) {
+    .navbar {min-height:70px;gap:8px}
+    .brand {gap:8px;min-width:0;flex-shrink:1}
+    .brand-text small {display:none}
+    .brand-text strong {font-size:12px;overflow-wrap:anywhere}
+    .logo-mark,.mobile-toggle {flex-shrink:0}
+    .language a {padding:4px}
+    .mobile-menu {max-height:calc(100dvh - 70px);overflow:auto}
+    .m-grid,.sources,.method-grid,.chain,.rule-grid {grid-template-columns:1fr}
+    .standard-section {padding:30px 0}
+    .about-hero h1 {font-size:36px}
+    .hero-lead {font-size:16px}
+    .question {padding:19px}
+    .m-card,.step {padding:16px}
+    .method-hero .question h2 {font-size:20px}
+    main section[id] {scroll-margin-top:80px}
+}
+
+@media(prefers-reduced-motion:reduce) {
+    html {scroll-behavior:auto}
+    * {transition:none!important}
+}
 </style>
 </head>
+
 <body>
-<!-- =========================================================
-     HEADER
-========================================================= -->
+
+<!-- HEADER -->
+
 <header>
 <div class="container navbar">
-<a aria-label="Начална страница" class="brand" href="index.html">
-<div aria-hidden="true" class="logo-mark">
-<span></span>
-<span></span>
-<span></span>
-<span></span>
-</div>
-<div class="brand-text">
-<strong>
-          Дигитална<br/>
-          конкурентоспособност
-        </strong>
-<small>
-          на социално-икономическата система на България
-        </small>
-</div>
-</a>
-<nav aria-label="Основна навигация" class="desktop-nav">
-<a href="index.html">
-        Начало
-      </a>
-<a href="about.html">
-        За проекта
-      </a>
-<a aria-current="page" class="active" href="methodology.html">
-        Методология
-      </a>
-<div class="nav-dropdown">
-<button aria-haspopup="true" type="button">
-          Данни и анализи
 
-          <span class="dropdown-arrow">
-            ▼
-          </span>
-</button>
-<div class="dropdown-menu">
-<a href="data-indices.html">
-            Данни и измерители
-          </a>
-<a href="national.html">
-            Национален анализ
-          </a>
-<a href="regions.html">
-            Регионален анализ
-          </a>
-<a href="sectors.html">
-            Секторен анализ
-          </a>
-<a href="organizations.html">
-            Организационен анализ
-          </a>
-<a href="benchmark.html">
-            European Benchmark
-          </a>
-</div>
-</div>
-<a href="results.html">
-        Резултати
-      </a>
-<a href="publications.html">
-        Публикации
-      </a>
-<a href="team.html">
-        Екип
-      </a>
-</nav>
-<div class="language">
-      BG | EN
+    <a class="brand" href="index.html" aria-label="Начална страница">
+
+        <div class="logo-mark" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+        </div>
+
+        <div class="brand-text">
+            <strong>Дигитална<br>конкурентоспособност</strong>
+            <small>на социално-икономическата система на България</small>
+        </div>
+
+    </a>
+
+    <nav class="desktop-nav" aria-label="Основна навигация">
+
+        <a href="index.html">Начало</a>
+        <a href="about.html">За проекта</a>
+        <a class="active" href="methodology.html" aria-current="page">Методология</a>
+
+        <div class="nav-dropdown">
+
+            <button type="button" aria-haspopup="true">
+                Данни и анализи
+                <span class="dropdown-arrow">▼</span>
+            </button>
+
+            <div class="dropdown-menu">
+                <a href="data-indices.html">Данни и измерители</a>
+                <a href="national.html">Национален анализ</a>
+                <a href="regions.html">Регионален анализ</a>
+                <a href="sectors.html">Секторен анализ</a>
+                <a href="organizations.html">Организационен анализ</a>
+                <a href="benchmark.html">European Benchmark</a>
+            </div>
+
+        </div>
+
+        <a href="results.html">Резултати</a>
+        <a href="publications.html">Публикации</a>
+        <a href="team.html">Екип</a>
+
+    </nav>
+
+    <!-- АКТИВЕН ЕЗИКОВ ПРЕВКЛЮЧВАТЕЛ -->
+
+    <div class="language" role="group" aria-label="Език">
+        <a href="methodology.html" lang="bg" hreflang="bg" aria-current="page" aria-label="Български">BG</a>
+        <span aria-hidden="true">|</span>
+        <a href="en/methodology.html" lang="en" hreflang="en" aria-label="English">EN</a>
     </div>
-<button aria-expanded="false" aria-label="Отвори меню" class="mobile-toggle" id="mobileToggle" type="button">
-      ☰
+
+    <button class="mobile-toggle"
+            id="mobileToggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="mobileMenu"
+            aria-label="Отвори меню">
+        ☰
     </button>
+
 </div>
+
+<!-- МОБИЛНА НАВИГАЦИЯ -->
+
 <div class="mobile-menu" id="mobileMenu">
-<a href="index.html">
-      Начало
-    </a>
-<a href="about.html">
-      За проекта
-    </a>
-<a aria-current="page" class="active" href="methodology.html">
-      Методология
-    </a>
-<div class="mobile-group-label">
-      Данни и анализи
-    </div>
-<a class="mobile-sub" href="data-indices.html">
-      Данни и измерители
-    </a>
-<a class="mobile-sub" href="national.html">
-      Национален анализ
-    </a>
-<a class="mobile-sub" href="regions.html">
-      Регионален анализ
-    </a>
-<a class="mobile-sub" href="sectors.html">
-      Секторен анализ
-    </a>
-<a class="mobile-sub" href="organizations.html">
-      Организационен анализ
-    </a>
-<a class="mobile-sub" href="benchmark.html">
-      European Benchmark
-    </a>
-<a href="results.html">
-      Резултати
-    </a>
-<a href="publications.html">
-      Публикации
-    </a>
-<a href="team.html">
-      Екип
-    </a>
+
+    <a href="index.html">Начало</a>
+    <a href="about.html">За проекта</a>
+    <a class="active" href="methodology.html" aria-current="page">Методология</a>
+
+    <div class="mobile-group-label">Данни и анализи</div>
+
+    <a class="mobile-sub" href="data-indices.html">Данни и измерители</a>
+    <a class="mobile-sub" href="national.html">Национален анализ</a>
+    <a class="mobile-sub" href="regions.html">Регионален анализ</a>
+    <a class="mobile-sub" href="sectors.html">Секторен анализ</a>
+    <a class="mobile-sub" href="organizations.html">Организационен анализ</a>
+    <a class="mobile-sub" href="benchmark.html">European Benchmark</a>
+
+    <a href="results.html">Резултати</a>
+    <a href="publications.html">Публикации</a>
+    <a href="team.html">Екип</a>
+
 </div>
 </header>
+
 <main>
-<section aria-labelledby="page-title" class="about-hero method-hero"><div class="container about-hero-inner">
-<div><p class="eyebrow">Научноизследователски проект № 6/2024 · УНСС</p><h1 id="page-title">Методология</h1><p class="hero-lead">Единна концептуална рамка, диференцирани измерители и съпоставими данни за оценка на дигиталната конкурентоспособност на България.</p>
-<nav aria-label="Съдържание на методологията" class="local-nav"><a href="#design">Дизайн</a><a href="#methods">Данни и методи</a><a href="#measurement">Измерване</a><a href="#quality">Ограничения</a></nav></div>
-<aside class="question"><p class="eyebrow">Основен методологически принцип</p><h2>Единна логика. Различна операционализация.</h2><p>Показателите и методите се адаптират към единицата на наблюдение и изследователския въпрос. Комплексната оценка е аналитичен синтез, а не механично агрегиране в универсален индекс.</p></aside>
-</div></section>
-<section aria-labelledby="design-title" class="standard-section" id="design"><div class="container">
-<p class="section-label">01 / Изследователски дизайн</p><h2 class="section-title" id="design-title">Архитектура на анализа</h2><p class="section-description">Четирите равнища се разграничават по единица на наблюдение и информационна база. Секторното равнище е основен аналитичен фокус, допълнен от националния контекст, регионалните и организационните изследвания.</p>
-<div aria-label="Методологически принципи" class="principles"><span>Многостепенност</span><span>Контекстуалност</span><span>Ориентация към резултатите</span><span>Методологическа прозрачност</span></div>
-<div class="m-grid">
-<article class="m-card"><h3>Национално</h3><p>Динамика на човешкия капитал, технологичното използване и икономическите резултати.</p><p class="unit">Единица: национална икономика</p><a class="go" href="national.html">Национален анализ →</a></article>
-<article class="m-card"><h3>Регионално</h3><p>Териториални профили и различия при надеждно регионално разграничение на данните.</p><p class="unit">Единица: район или териториална група</p><a class="go" href="regions.html">Регионален анализ →</a></article>
-<article class="m-card emphasis"><h3>Секторно</h3><p>Динамика и зависимости между показатели за 21 икономически дейности по A*21, NACE Rev. 2.</p><p class="unit">Единица: икономическа дейност</p><a class="go" href="sectors.html">Секторен анализ →</a></article>
-<article class="m-card"><h3>Организационно</h3><p>Емпиричен анализ според тип, размер, собственост, дигитална готовност и способности.</p><p class="unit">Единица: организация или респондент</p><a class="go" href="organizations.html">Организационен анализ →</a></article>
+
+<!-- 01. МЕТОДОЛОГИЧЕСКА РАМКА -->
+
+<section class="about-hero method-hero" aria-labelledby="page-title">
+
+<div class="container about-hero-inner">
+
+    <div>
+
+        <p class="eyebrow">
+            Научноизследователски проект № 6/2024 · УНСС
+        </p>
+
+        <h1 id="page-title">Методология</h1>
+
+        <p class="hero-lead">
+            Единна концептуална рамка, диференцирани измерители и съпоставими данни за оценка на дигиталната конкурентоспособност на България.
+        </p>
+
+        <nav class="local-nav" aria-label="Съдържание на методологията">
+
+            <a href="#design">Дизайн</a>
+            <a href="#methods">Данни и методи</a>
+            <a href="#measurement">Измерване</a>
+            <a href="#quality">Ограничения</a>
+
+        </nav>
+
+    </div>
+
+    <aside class="question">
+
+        <p class="eyebrow">Основен методологически принцип</p>
+
+        <h2>
+            Единна логика. Различна операционализация.
+        </h2>
+
+        <p>
+            Показателите и методите се адаптират към единицата на наблюдение и изследователския въпрос. Комплексната оценка е аналитичен синтез, а не механично агрегиране в универсален индекс.
+        </p>
+
+    </aside>
+
 </div>
-<div class="benchmark-strip"><div><h3>Европейско сравнително измерение · ЕС-27</h3><p class="benchmark-text">Външна референтна рамка за националния и секторния анализ, а не пето аналитично равнище. Използва еднакви дефиниции, периоди и съпоставимо покритие.</p></div><a href="benchmark.html">European Benchmark →</a></div>
-</div></section>
-<section aria-labelledby="methods-title" class="standard-section section-alt" id="methods"><div class="container">
-<p class="section-label">02 / Инструментариум</p><h2 class="section-title" id="methods-title">Данни и изследователски методи</h2><p class="section-description">Изборът на метод зависи от вида на данните, единицата на наблюдение и изследователската задача.</p>
-<div class="sources">
-<article class="m-card"><h3>Официална статистика</h3><p>Национални и европейски статистически серии.</p></article>
-<article class="m-card"><h3>Първични изследвания</h3><p>Анкетни и организационни данни, включително Likert скали.</p></article>
-<article class="m-card"><h3>Международни данни</h3><p>Хармонизирани сравнителни показатели и системи от измерители.</p></article>
-<article class="m-card"><h3>Документални източници</h3><p>Стратегии, политики, нормативни и институционални документи.</p></article>
+</section>
+
+<!-- 02. ИЗСЛЕДОВАТЕЛСКИ ДИЗАЙН -->
+
+<section class="standard-section" id="design" aria-labelledby="design-title">
+
+<div class="container">
+
+    <p class="section-label">
+        01 / Изследователски дизайн
+    </p>
+
+    <h2 class="section-title" id="design-title">
+        Архитектура на анализа
+    </h2>
+
+    <p class="section-description">
+        Четирите равнища се разграничават по единица на наблюдение и информационна база. Секторното равнище е основен аналитичен фокус, допълнен от националния контекст, регионалните и организационните изследвания.
+    </p>
+
+    <div class="principles" aria-label="Методологически принципи">
+
+        <span>Многостепенност</span>
+        <span>Контекстуалност</span>
+        <span>Ориентация към резултатите</span>
+        <span>Методологическа прозрачност</span>
+
+    </div>
+
+    <div class="m-grid">
+
+        <article class="m-card">
+
+            <h3>Национално</h3>
+
+            <p>
+                Динамика на човешкия капитал, технологичното използване и икономическите резултати.
+            </p>
+
+            <p class="unit">
+                Единица: национална икономика
+            </p>
+
+            <a class="go" href="national.html">
+                Национален анализ →
+            </a>
+
+        </article>
+
+        <article class="m-card">
+
+            <h3>Регионално</h3>
+
+            <p>
+                Териториални профили и различия при надеждно регионално разграничение на данните.
+            </p>
+
+            <p class="unit">
+                Единица: район или териториална група
+            </p>
+
+            <a class="go" href="regions.html">
+                Регионален анализ →
+            </a>
+
+        </article>
+
+        <article class="m-card emphasis">
+
+            <h3>Секторно</h3>
+
+            <p>
+                Динамика и зависимости между показатели за 21 икономически дейности по A*21, NACE Rev. 2.
+            </p>
+
+            <p class="unit">
+                Единица: икономическа дейност
+            </p>
+
+            <a class="go" href="sectors.html">
+                Секторен анализ →
+            </a>
+
+        </article>
+
+        <article class="m-card">
+
+            <h3>Организационно</h3>
+
+            <p>
+                Емпиричен анализ според тип, размер, собственост, дигитална готовност и способности.
+            </p>
+
+            <p class="unit">
+                Единица: организация или респондент
+            </p>
+
+            <a class="go" href="organizations.html">
+                Организационен анализ →
+            </a>
+
+        </article>
+
+    </div>
+
+    <div class="benchmark-strip">
+
+        <div>
+
+            <h3>
+                Европейско сравнително измерение · ЕС-27
+            </h3>
+
+            <p class="benchmark-text">
+                Външна референтна рамка за националния и секторния анализ, а не пето аналитично равнище. Използва еднакви дефиниции, периоди и съпоставимо покритие.
+            </p>
+
+        </div>
+
+        <a href="benchmark.html">
+            European Benchmark →
+        </a>
+
+    </div>
+
 </div>
-<h3 class="subheading">Приложен аналитичен инструментариум</h3>
-<div class="method-grid">
-<article class="m-card"><h3>Системен и структурен анализ</h3><p>Обособяване на аналитичните равнища и изследване на взаимовръзките между тях.</p></article>
-<article class="m-card"><h3>Литературен и методологически анализ</h3><p>Критичен преглед на DESI, Digital Competitiveness Ranking, Digital Capacity Index, Digital Acceleration Index, EGDI, DII и модели на дигитална зрялост.</p></article>
-<article class="m-card"><h3>Документален и казусен анализ</h3><p>Съдържателен анализ на политики и стратегии, конкретни случаи и институционален контекст.</p></article>
-<article class="m-card"><h3>Описателна статистика</h3><p>Честоти, разпределения, средни величини, медиани, вариация и динамика.</p></article>
-<article class="m-card"><h3>Надеждност и структура на скалите</h3><p>Cronbach’s Alpha и анализ на главните компоненти (PCA), включително ротация Oblimin при подходящи данни.</p></article>
-<article class="m-card"><h3>Непараметрични тестове</h3><p>Kruskal–Wallis и Mann–Whitney U за анализ на различия между независими групи.</p></article>
-<article class="m-card"><h3>Корелация и регресия</h3><p>Оценка на статистически зависимости и взаимодействия между обясняващи променливи.</p></article>
-<article class="m-card"><h3>Скалиране и индексен метод</h3><p>Подбор, нормализация, стандартизация и агрегиране при методологическа обоснованост.</p></article>
-<article class="m-card"><h3>Сравнение и аналитичен синтез</h3><p>Динамичен, междусекторен, международен и стратегически анализ; обобщение и визуализация.</p></article>
-</div><div class="next-links"><a href="data-indices.html">Източници, показатели и авторски измерители →</a></div>
-</div></section>
-<section aria-labelledby="measurement-title" class="standard-section" id="measurement"><div class="container">
-<p class="section-label">03 / Операционализация</p><h2 class="section-title" id="measurement-title">От източника до интерпретацията</h2><p class="section-description">Изследователският въпрос определя единицата на анализ и подбора на данни. След проверка на качеството и съпоставимостта се прилага подходящ измервателен инструмент.</p>
-<div class="chain">
-<article class="step"><b>01</b><h3>Източник</h3><p>Подбор на статистически, емпирични или документални данни.</p></article>
-<article class="step"><b>02</b><h3>Показател</h3><p>Дефиниция, единица, период и обхват.</p></article>
-<article class="step"><b>03</b><h3>Измерение</h3><p>Групиране според ресурси, способности, използване и резултати.</p></article>
-<article class="step"><b>04</b><h3>Индекс или профил</h3><p>Композитен измерител или многомерна оценка при обоснованост.</p></article>
-<article class="step"><b>05</b><h3>Интерпретация</h3><p>Проверка на устойчивостта и контекстуална оценка на резултатите.</p></article>
+</section>
+
+<!-- 03. ДАННИ И ИЗСЛЕДОВАТЕЛСКИ МЕТОДИ -->
+
+<section class="standard-section section-alt" id="methods" aria-labelledby="methods-title">
+
+<div class="container">
+
+    <p class="section-label">
+        02 / Инструментариум
+    </p>
+
+    <h2 class="section-title" id="methods-title">
+        Данни и изследователски методи
+    </h2>
+
+    <p class="section-description">
+        Изборът на метод зависи от вида на данните, единицата на наблюдение и изследователската задача.
+    </p>
+
+    <div class="sources">
+
+        <article class="m-card">
+
+            <h3>Официална статистика</h3>
+
+            <p>
+                Национални и европейски статистически серии.
+            </p>
+
+        </article>
+
+        <article class="m-card">
+
+            <h3>Първични изследвания</h3>
+
+            <p>
+                Анкетни и организационни данни, включително Likert скали.
+            </p>
+
+        </article>
+
+        <article class="m-card">
+
+            <h3>Международни данни</h3>
+
+            <p>
+                Хармонизирани сравнителни показатели и системи от измерители.
+            </p>
+
+        </article>
+
+        <article class="m-card">
+
+            <h3>Документални източници</h3>
+
+            <p>
+                Стратегии, политики, нормативни и институционални документи.
+            </p>
+
+        </article>
+
+    </div>
+
+    <h3 class="subheading">
+        Приложен аналитичен инструментариум
+    </h3>
+
+    <div class="method-grid">
+
+        <article class="m-card">
+
+            <h3>Системен и структурен анализ</h3>
+
+            <p>
+                Обособяване на аналитичните равнища и изследване на взаимовръзките между тях.
+            </p>
+
+        </article>
+
+        <article class="m-card">
+
+            <h3>Литературен и методологически анализ</h3>
+
+            <p>
+                Критичен преглед на DESI, Digital Competitiveness Ranking, Digital Capacity Index, Digital Acceleration Index, EGDI, DII и модели на дигитална зрялост.
+            </p>
+
+        </article>
+
+        <article class="m-card">
+
+            <h3>Документален и казусен анализ</h3>
+
+            <p>
+                Съдържателен анализ на политики и стратегии, конкретни случаи и институционален контекст.
+            </p>
+
+        </article>
+
+        <article class="m-card">
+
+            <h3>Описателна статистика</h3>
+
+            <p>
+                Честоти, разпределения, средни величини, медиани, вариация и динамика.
+            </p>
+
+        </article>
+
+        <article class="m-card">
+
+            <h3>Надеждност и структура на скалите</h3>
+
+            <p>
+                Cronbach’s Alpha и анализ на главните компоненти (PCA), включително ротация Oblimin при подходящи данни.
+            </p>
+
+        </article>
+
+        <article class="m-card">
+
+            <h3>Непараметрични тестове</h3>
+
+            <p>
+                Kruskal–Wallis и Mann–Whitney U за анализ на различия между независими групи.
+            </p>
+
+        </article>
+
+        <article class="m-card">
+
+            <h3>Корелация и регресия</h3>
+
+            <p>
+                Оценка на статистически зависимости и взаимодействия между обясняващи променливи.
+            </p>
+
+        </article>
+
+        <article class="m-card">
+
+            <h3>Скалиране и индексен метод</h3>
+
+            <p>
+                Подбор, нормализация, стандартизация и агрегиране при методологическа обоснованост.
+            </p>
+
+        </article>
+
+        <article class="m-card">
+
+            <h3>Сравнение и аналитичен синтез</h3>
+
+            <p>
+                Динамичен, междусекторен, международен и стратегически анализ; обобщение и визуализация.
+            </p>
+
+        </article>
+
+    </div>
+
+    <div class="next-links">
+
+        <a href="data-indices.html">
+            Източници, показатели и авторски измерители →
+        </a>
+
+    </div>
+
 </div>
-<h3 class="subheading">Принципи при конструирането на индекси</h3>
-<div class="m-grid">
-<article class="m-card"><h3>Концептуална валидност</h3><p>Всеки компонент е свързан с измерваното понятие.</p></article>
-<article class="m-card"><h3>Съпоставима посока</h3><p>Хармонизиране на посоката при различно съдържание на показателите.</p></article>
-<article class="m-card"><h3>Прозрачна нормализация</h3><p>Документиране на трансформациите, теглата и формулите според конкретния измерител.</p></article>
-<article class="m-card"><h3>Контекстуална валидност</h3><p>Индексите се интерпретират в собствената им методологическа област.</p></article>
+</section>
+
+<!-- 04. ОПЕРАЦИОНАЛИЗАЦИЯ И ИЗМЕРВАНЕ -->
+
+<section class="standard-section" id="measurement" aria-labelledby="measurement-title">
+
+<div class="container">
+
+    <p class="section-label">
+        03 / Операционализация
+    </p>
+
+    <h2 class="section-title" id="measurement-title">
+        От източника до интерпретацията
+    </h2>
+
+    <p class="section-description">
+        Изследователският въпрос определя единицата на анализ и подбора на данни. След проверка на качеството и съпоставимостта се прилага подходящ измервателен инструмент.
+    </p>
+
+    <div class="chain">
+
+        <article class="step">
+
+            <b>01</b>
+
+            <h3>Източник</h3>
+
+            <p>
+                Подбор на статистически, емпирични или документални данни.
+            </p>
+
+        </article>
+
+        <article class="step">
+
+            <b>02</b>
+
+            <h3>Показател</h3>
+
+            <p>
+                Дефиниция, единица, период и обхват.
+            </p>
+
+        </article>
+
+        <article class="step">
+
+            <b>03</b>
+
+            <h3>Измерение</h3>
+
+            <p>
+                Групиране според ресурси, способности, използване и резултати.
+            </p>
+
+        </article>
+
+        <article class="step">
+
+            <b>04</b>
+
+            <h3>Индекс или профил</h3>
+
+            <p>
+                Композитен измерител или многомерна оценка при обоснованост.
+            </p>
+
+        </article>
+
+        <article class="step">
+
+            <b>05</b>
+
+            <h3>Интерпретация</h3>
+
+            <p>
+                Проверка на устойчивостта и контекстуална оценка на резултатите.
+            </p>
+
+        </article>
+
+    </div>
+
+    <h3 class="subheading">
+        Принципи при конструирането на индекси
+    </h3>
+
+    <div class="m-grid">
+
+        <article class="m-card">
+
+            <h3>Концептуална валидност</h3>
+
+            <p>
+                Всеки компонент е свързан с измерваното понятие.
+            </p>
+
+        </article>
+
+        <article class="m-card">
+
+            <h3>Съпоставима посока</h3>
+
+            <p>
+                Хармонизиране на посоката при различно съдържание на показателите.
+            </p>
+
+        </article>
+
+        <article class="m-card">
+
+            <h3>Прозрачна нормализация</h3>
+
+            <p>
+                Документиране на трансформациите, теглата и формулите според конкретния измерител.
+            </p>
+
+        </article>
+
+        <article class="m-card">
+
+            <h3>Контекстуална валидност</h3>
+
+            <p>
+                Индексите се интерпретират в собствената им методологическа област.
+            </p>
+
+        </article>
+
+    </div>
+
+    <div class="method-note">
+
+        <p>
+            <strong>Комплексната оценка</strong> интегрира количествени и качествени резултати чрез аналитичен синтез. Различните авторски измерители не са взаимозаменяеми и имат различна степен на емпирично приложение.
+        </p>
+
+    </div>
+
+    <div class="next-links">
+
+        <a href="index.html">
+            Концептуален модел →
+        </a>
+
+        <a href="data-indices.html">
+            Данни и измерители →
+        </a>
+
+    </div>
+
 </div>
-<div class="method-note"><p><strong>Комплексната оценка</strong> интегрира количествени и качествени резултати чрез аналитичен синтез. Различните авторски измерители не са взаимозаменяеми и имат различна степен на емпирично приложение.</p></div>
-<div class="next-links"><a href="index.html">Концептуален модел →</a><a href="data-indices.html">Данни и измерители →</a></div>
-</div></section>
-<section aria-labelledby="quality-title" class="standard-section section-alt" id="quality"><div class="container">
-<p class="section-label">04 / Научна достоверност</p><h2 class="section-title" id="quality-title">Правила за качество и граници на интерпретацията</h2><p class="section-description">Метаданните и ограниченията са част от анализа. Сравненията се извършват само когато статистическите единици, определенията и покритието позволяват това.</p>
-<div class="rule-grid">
-<article class="m-card"><h3>Липсващата стойност не е нула</h3><p>Липсващите наблюдения остават липсващи. Не се прилагат автоматично интерполация, backcasting или proxy стойности; изключенията изискват изрична методологическа обосновка и документация.</p></article>
-<article class="m-card"><h3>Различно времево и секторно покритие</h3><p>Общият хоризонт на базата не означава наличност за всяка година. Част от ИКТ показателите не обхващат всички дейности A*21.</p></article>
-<article class="m-card"><h3>Методологически прекъсвания</h3><p>Промени в дефиниции, индексни версии, въпросници и секторен обхват се отчитат при анализа на динамиката.</p></article>
-<article class="m-card"><h3>Различни единици на наблюдение</h3><p>Данни за държави, райони, сектори, организации и респонденти не се обединяват механично. Секторните индекси не формират универсална класация.</p></article>
-<article class="m-card"><h3>Правила за европейско сравнение</h3><p>Използва се официалният агрегат EU27_2020, когато е наличен, а не проста средна на държавите. Секторните сравнения са за еднакъв сектор, показател и година, без proxy стойности.</p></article>
-<article class="m-card"><h3>Метаданни и статистическа съпоставимост</h3><p>Източник, дефиниция, измервателна единица, период и методологически бележки определят допустимите сравнения, рангове и интерпретации.</p></article>
+</section>
+
+<!-- 05. НАУЧНА ДОСТОВЕРНОСТ И ОГРАНИЧЕНИЯ -->
+
+<section class="standard-section section-alt" id="quality" aria-labelledby="quality-title">
+
+<div class="container">
+
+    <p class="section-label">
+        04 / Научна достоверност
+    </p>
+
+    <h2 class="section-title" id="quality-title">
+        Правила за качество и граници на интерпретацията
+    </h2>
+
+    <p class="section-description">
+        Метаданните и ограниченията са част от анализа. Сравненията се извършват само когато статистическите единици, определенията и покритието позволяват това.
+    </p>
+
+    <div class="rule-grid">
+
+        <article class="m-card">
+
+            <h3>Липсващата стойност не е нула</h3>
+
+            <p>
+                Липсващите наблюдения остават липсващи. Не се прилагат автоматично интерполация, backcasting или proxy стойности; изключенията изискват изрична методологическа обосновка и документация.
+            </p>
+
+        </article>
+
+        <article class="m-card">
+
+            <h3>Различно времево и секторно покритие</h3>
+
+            <p>
+                Общият хоризонт на базата не означава наличност за всяка година. Част от ИКТ показателите не обхващат всички дейности A*21.
+            </p>
+
+        </article>
+
+        <article class="m-card">
+
+            <h3>Методологически прекъсвания</h3>
+
+            <p>
+                Промени в дефиниции, индексни версии, въпросници и секторен обхват се отчитат при анализа на динамиката.
+            </p>
+
+        </article>
+
+        <article class="m-card">
+
+            <h3>Различни единици на наблюдение</h3>
+
+            <p>
+                Данни за държави, райони, сектори, организации и респонденти не се обединяват механично. Секторните индекси не формират универсална класация.
+            </p>
+
+        </article>
+
+        <article class="m-card">
+
+            <h3>Правила за европейско сравнение</h3>
+
+            <p>
+                Използва се официалният агрегат EU27_2020, когато е наличен, а не проста средна на държавите. Секторните сравнения са за еднакъв сектор, показател и година, без proxy стойности.
+            </p>
+
+        </article>
+
+        <article class="m-card">
+
+            <h3>Метаданни и статистическа съпоставимост</h3>
+
+            <p>
+                Източник, дефиниция, измервателна единица, период и методологически бележки определят допустимите сравнения, рангове и интерпретации.
+            </p>
+
+        </article>
+
+    </div>
+
+    <aside class="causal">
+
+        <h3>
+            Статистическата зависимост не доказва причинност
+        </h3>
+
+        <p>
+            Корелационните и регресионните резултати описват асоциации в границите на изследователския дизайн. Причинна интерпретация изисква допълнителни условия, включително времева последователност, контрол върху алтернативни обяснения и подходяща моделна спецификация.
+        </p>
+
+    </aside>
+
+    <div class="next-links">
+
+        <a href="data-indices.html">
+            Към данните и измерителите →
+        </a>
+
+        <a href="results.html">
+            Към научните резултати →
+        </a>
+
+    </div>
+
 </div>
-<aside class="causal"><h3>Статистическата зависимост не доказва причинност</h3><p>Корелационните и регресионните резултати описват асоциации в границите на изследователския дизайн. Причинна интерпретация изисква допълнителни условия, включително времева последователност, контрол върху алтернативни обяснения и подходяща моделна спецификация.</p></aside>
-<div class="next-links"><a href="data-indices.html">Към данните и измерителите →</a><a href="results.html">Към научните резултати →</a></div>
-</div></section>
+</section>
+
 </main>
-<!-- =========================================================
-     FOOTER
-========================================================= -->
+
+<!-- FOOTER -->
+
 <footer>
 <div class="container">
-<div class="footer-grid">
-<div class="footer-project">
-<strong>
-          Университет за национално и световно стопанство
-        </strong>
-<p>
-          Научноизследователски проект № 6/2024
-          <br/>
-          „Дигитална конкурентоспособност
-          на социално-икономическата система на България“
-        </p>
-</div>
-<div class="footer-links">
-<a href="index.html">
-          Начало
-        </a>
-<a href="about.html">
-          За проекта
-        </a>
-<a href="methodology.html">
-          Методология
-        </a>
-<a href="data-indices.html">
-          Данни и измерители
-        </a>
-<a href="national.html">
-          Национален анализ
-        </a>
-<a href="regions.html">
-          Регионален анализ
-        </a>
-<a href="sectors.html">
-          Секторен анализ
-        </a>
-<a href="organizations.html">
-          Организационен анализ
-        </a>
-<a href="benchmark.html">
-          European Benchmark
-        </a>
-<a href="results.html">
-          Резултати
-        </a>
-<a href="publications.html">
-          Публикации
-        </a>
-<a href="team.html">
-          Екип
-        </a>
-</div>
-</div>
-<div class="copyright">
-      © 2026 Дигитална конкурентоспособност
-      на социално-икономическата система на България
+
+    <div class="footer-grid">
+
+        <div class="footer-project">
+
+            <strong>Университет за национално и световно стопанство</strong>
+
+            <p>
+                Научноизследователски проект № 6/2024<br>
+                „Дигитална конкурентоспособност на социално-икономическата система на България“
+            </p>
+
+        </div>
+
+        <div class="footer-links">
+
+            <a href="index.html">Начало</a>
+            <a href="about.html">За проекта</a>
+            <a href="methodology.html">Методология</a>
+            <a href="data-indices.html">Данни и измерители</a>
+            <a href="national.html">Национален анализ</a>
+            <a href="regions.html">Регионален анализ</a>
+            <a href="sectors.html">Секторен анализ</a>
+            <a href="organizations.html">Организационен анализ</a>
+            <a href="benchmark.html">European Benchmark</a>
+            <a href="results.html">Резултати</a>
+            <a href="publications.html">Публикации</a>
+            <a href="team.html">Екип</a>
+
+        </div>
+
     </div>
+
+    <div class="copyright">
+        © 2026 Дигитална конкурентоспособност на социално-икономическата система на България
+    </div>
+
 </div>
 </footer>
+
 <script>
+(function() {
 
-(function(){
+    const mobileToggle = document.getElementById("mobileToggle");
+    const mobileMenu = document.getElementById("mobileMenu");
 
-  const mobileToggle =
-    document.getElementById(
-      "mobileToggle"
-    );
-
-
-  const mobileMenu =
-    document.getElementById(
-      "mobileMenu"
-    );
-
-
-  mobileToggle.addEventListener(
-    "click",
-    function(){
-
-      const isOpen =
-        mobileMenu.style.display ===
-        "block";
-
-
-      mobileMenu.style.display =
-        isOpen
-        ? "none"
-        : "block";
-
-
-      mobileToggle.setAttribute(
-        "aria-expanded",
-        String(!isOpen)
-      );
-
+    function closeMenu() {
+        mobileMenu.style.display = "none";
+        mobileToggle.setAttribute("aria-expanded", "false");
+        mobileToggle.setAttribute("aria-label", "Отвори меню");
     }
-  );
 
+    mobileToggle.addEventListener("click", function() {
 
-  mobileMenu
-    .querySelectorAll("a")
-    .forEach(
-      function(link){
+        const isOpen = mobileMenu.style.display === "block";
 
-        link.addEventListener(
-          "click",
-          function(){
+        mobileMenu.style.display = isOpen ? "none" : "block";
 
-            mobileMenu.style.display =
-              "none";
-
-
-            mobileToggle.setAttribute(
-              "aria-expanded",
-              "false"
-            );
-
-          }
-        );
-
-      }
-    );
-
-
-  window.addEventListener(
-    "resize",
-    function(){
-
-      if(
-        window.innerWidth > 1200
-      ){
-
-        mobileMenu.style.display =
-          "none";
-
+        mobileToggle.setAttribute("aria-expanded", String(!isOpen));
 
         mobileToggle.setAttribute(
-          "aria-expanded",
-          "false"
+            "aria-label",
+            isOpen ? "Отвори меню" : "Затвори меню"
         );
 
-      }
+    });
 
-    }
-  );
+    mobileMenu.querySelectorAll("a").forEach(function(link) {
+        link.addEventListener("click", closeMenu);
+    });
+
+    window.addEventListener("resize", function() {
+        if (window.innerWidth > 1200) {
+            closeMenu();
+        }
+    });
+
+    document.addEventListener("keydown", function(event) {
+        if (event.key === "Escape" &&
+            mobileMenu.style.display === "block") {
+            closeMenu();
+            mobileToggle.focus();
+        }
+    });
 
 })();
-
 </script>
+
 </body>
 </html>
