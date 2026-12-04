@@ -3164,6 +3164,88 @@
 @media(max-width:700px){.standard-section{padding:25px 0;scroll-margin-top:80px}.brand{min-width:0;flex-shrink:1;gap:8px}.brand-text strong{font-size:12px;overflow-wrap:anywhere}.logo-mark,.mobile-toggle{flex-shrink:0}.navbar{gap:12px;min-height:70px}.page-hero h1{font-size:34px}.hero-stats,.kpi-grid,.compare-kpis,.stat-grid,.metric-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.shell-main,.history-shell,.toolbar{padding:12px}.card{padding:10px}.comparison-row{grid-template-columns:19px minmax(65px,1fr) minmax(30px,.8fr) minmax(60px,.8fr)}.comparison-row .value,.comparison-row .name{font-size:11px}.passport-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.history-current{gap:8px}.observation-scroll{overflow:auto}.footer-grid{gap:20px}.kpi strong,.stat strong,.compare-kpi strong{font-size:17px}.svg-wrap svg{min-height:160px}.svg-wrap{min-height:160px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
+
+    <style id="bilingual-language-style">
+
+        .language {
+            display: flex !important;
+            align-items: center;
+            gap: 4px;
+            flex-shrink: 0;
+            white-space: nowrap;
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        .language a {
+            padding: 5px 8px;
+            border-radius: 5px;
+            color: #52677d;
+            text-decoration: none;
+            transition: .2s ease;
+        }
+
+        .language a:hover {
+            background: #eef5f9;
+            color: #3455a3;
+        }
+
+        .language a[aria-current="page"] {
+            background: #192b49;
+            color: #ffffff;
+        }
+
+        @media (max-width: 1200px) {
+
+            .language {
+                display: flex !important;
+                margin-left: auto;
+            }
+
+        }
+
+        @media (max-width: 700px) {
+
+            .navbar {
+                gap: 8px;
+            }
+
+            .brand {
+                min-width: 0;
+                flex-shrink: 1;
+            }
+
+            .brand-text strong {
+                font-size: 12px;
+                overflow-wrap: anywhere;
+            }
+
+            .brand-text small {
+                display: none;
+            }
+
+            .language a {
+                padding: 4px;
+            }
+
+            .logo-mark,
+            .mobile-toggle {
+                flex-shrink: 0;
+            }
+
+        }
+
+    </style>
+    
+    <link rel="alternate" hreflang="bg"
+          href="https://sabrinakalinkova.github.io/digital-competitiveness-bulgaria/sectors.html">
+
+    <link rel="alternate" hreflang="en"
+          href="https://sabrinakalinkova.github.io/digital-competitiveness-bulgaria/en/sectors.html">
+
+    <link rel="canonical"
+          href="https://sabrinakalinkova.github.io/digital-competitiveness-bulgaria/sectors.html">
+    
 </head>
 <body>
 <!-- =========================================================
@@ -3238,8 +3320,22 @@
         Екип
       </a>
 </nav>
-<div class="language">
-      BG | EN
+
+    <div class="language" role="group" aria-label="Език">
+
+        <a href="sectors.html"
+           lang="bg"
+           hreflang="bg"
+           aria-current="page"
+           aria-label="Български">BG</a>
+
+        <span aria-hidden="true">|</span>
+
+        <a href="en/sectors.html"
+           lang="en"
+           hreflang="en"
+           aria-label="English">EN</a>
+
     </div>
 <button aria-expanded="false" aria-label="Отвори меню" class="mobile-toggle" id="mobileToggle" type="button">
       ☰
