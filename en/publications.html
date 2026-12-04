@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1" name="viewport"><title>Publications | Digital Competitiveness of Bulgaria</title><meta content="Research output of Project No. 6/2024: published works and works in the publication pipeline." name="description"><style>
+
+    :root {
+
+      --navy: #102b4c;
+      --navy-dark: #081f38;
+
+      --blue: #2457c5;
+      --cyan: #28a9c7;
+      --turquoise: #01c9bc;
+
+      --text: #213247;
+      --muted: #64768a;
+
+      --white: #ffffff;
+      --background: #f5f8fb;
+      --background-soft: #eef5f9;
+
+      --border: #dce7ef;
+
+      --positive: #167f77;
+
+      --shadow:
+        0 14px 40px
+        rgba(16, 43, 76, 0.08);
+
+      --max-width: 1260px;
+
+    }
+
+
+    * {
+
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+
+    }
+
+
+    html {
+
+      scroll-behavior: smooth;
+
+    }
+
+
+    body {
+
+      font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+
+      color: var(--text);
+
+      background: var(--white);
+
+      line-height: 1.6;
+
+    }
+
+
+    a {
+
+      color: inherit;
+      text-decoration: none;
+
+    }
+
+
+    button,
+    input,
+    select {
+
+      font: inherit;
+
+    }
+
+
+    .container {
+
+      width: min(
+        92%,
+        var(--max-width)
+      );
+
+      margin-inline: auto;
+
+    }
+
+
+    /* =========================================================
+       HEADER
+    ========================================================= */
+
+
+    header {
+
+      position: sticky;
+      top: 0;
+
+      z-index: 1000;
+
+      background:
+        rgba(255, 255, 255, 0.97);
+
+      border-bottom:
+        1px solid var(--border);
+
+      backdrop-filter:
+        blur(12px);
+
+    }
+
+
+    .navbar {
+
+      min-height: 82px;
+
+      display: flex;
+
+      align-items: center;
+      justify-content: space-between;
+
+      gap: 24px;
+
+    }
+
+
+    .brand {
+
+      display: flex;
+
+      align-items: center;
+
+      gap: 13px;
+
+      flex-shrink: 0;
+
+    }
+
+
+    .logo-mark {
+
+      display: flex;
+
+      align-items: flex-end;
+
+      gap: 4px;
+
+      height: 42px;
+
+    }
+
+
+    .logo-mark span {
+
+      display: block;
+
+      width: 9px;
+
+      border-radius:
+        3px 3px 0 0;
+
+    }
+
+
+    .logo-mark span:nth-child(1) {
+
+      height: 15px;
+      background: #7fd9e6;
+
+    }
+
+
+    .logo-mark span:nth-child(2) {
+
+      height: 23px;
+      background: #46bfd3;
+
+    }
+
+
+    .logo-mark span:nth-child(3) {
+
+      height: 31px;
+      background: #2499c2;
+
+    }
+
+
+    .logo-mark span:nth-child(4) {
+
+      height: 41px;
+      background: #1557a0;
+
+    }
+
+
+    .brand-text strong {
+
+      display: block;
+
+      color: var(--navy);
+
+      font-size: 16px;
+
+      line-height: 1.02;
+
+      text-transform: uppercase;
+
+    }
+
+
+    .brand-text small {
+
+      display: block;
+
+      margin-top: 5px;
+
+      color: var(--muted);
+
+      font-size: 10px;
+
+      white-space: nowrap;
+
+    }
+
+
+    .desktop-nav {
+
+      display: flex;
+
+      align-items: center;
+
+      gap: 20px;
+
+      color: #34475a;
+
+      font-size: 13px;
+
+      font-weight: 700;
+
+    }
+
+
+    .desktop-nav > a {
+
+      padding:
+        31px 0 25px;
+
+      border-bottom:
+        3px solid transparent;
+
+      transition:
+        0.2s ease;
+
+    }
+
+
+    .desktop-nav > a:hover,
+    .desktop-nav > a.active {
+
+      color: var(--blue);
+
+      border-bottom-color:
+        var(--turquoise);
+
+    }
+
+
+    /* =========================================================
+       DROPDOWN
+    ========================================================= */
+
+
+    .nav-dropdown {
+
+      position: relative;
+
+    }
+
+
+    .nav-dropdown > button {
+
+      min-height: 82px;
+
+      display: flex;
+
+      align-items: center;
+
+      gap: 6px;
+
+      border: 0;
+
+      border-bottom:
+        3px solid transparent;
+
+      background: transparent;
+
+      color: #34475a;
+
+      font-size: 13px;
+
+      font-weight: 700;
+
+      cursor: pointer;
+
+    }
+
+
+    .nav-dropdown > button:hover,
+    .nav-dropdown:focus-within > button {
+
+      color: var(--blue);
+
+      border-bottom-color:
+        var(--turquoise);
+
+    }
+
+
+    .dropdown-arrow {
+
+      font-size: 9px;
+
+      transition:
+        transform 0.2s ease;
+
+    }
+
+
+    .nav-dropdown:hover
+    .dropdown-arrow,
+    .nav-dropdown:focus-within
+    .dropdown-arrow {
+
+      transform:
+        rotate(180deg);
+
+    }
+
+
+    .dropdown-menu {
+
+      position: absolute;
+
+      top: calc(100% - 1px);
+      left: 50%;
+
+      width: 245px;
+
+      padding: 9px;
+
+      border:
+        1px solid var(--border);
+
+      border-radius: 14px;
+
+      background: white;
+
+      box-shadow:
+        0 18px 50px
+        rgba(16, 43, 76, 0.13);
+
+      opacity: 0;
+
+      visibility: hidden;
+
+      pointer-events: none;
+
+      transform:
+        translateX(-50%)
+        translateY(8px);
+
+      transition:
+        0.18s ease;
+
+    }
+
+
+    .nav-dropdown:hover
+    .dropdown-menu,
+    .nav-dropdown:focus-within
+    .dropdown-menu {
+
+      opacity: 1;
+
+      visibility: visible;
+
+      pointer-events: auto;
+
+      transform:
+        translateX(-50%)
+        translateY(0);
+
+    }
+
+
+    .dropdown-menu a {
+
+      display: block;
+
+      padding:
+        11px 13px;
+
+      border-radius: 9px;
+
+      color: #435568;
+
+      font-size: 12px;
+
+      font-weight: 700;
+
+    }
+
+
+    .dropdown-menu a:hover {
+
+      color: var(--blue);
+
+      background:
+        #f2f7fb;
+
+    }
+
+
+    .language {
+
+      color: var(--blue);
+
+      font-size: 12px;
+
+      font-weight: 700;
+
+      white-space: nowrap;
+
+    }
+
+
+    /* =========================================================
+       MOBILE
+    ========================================================= */
+
+
+    .mobile-toggle {
+
+      display: none;
+
+      width: 42px;
+      height: 42px;
+
+      border:
+        1px solid var(--border);
+
+      border-radius: 8px;
+
+      background: white;
+
+      color: var(--navy);
+
+      cursor: pointer;
+
+      font-size: 20px;
+
+    }
+
+
+    .mobile-menu {
+
+      display: none;
+
+      padding:
+        12px 4% 18px;
+
+      border-top:
+        1px solid var(--border);
+
+      background: white;
+
+    }
+
+
+    .mobile-menu a {
+
+      display: block;
+
+      padding:
+        11px 0;
+
+      border-bottom:
+        1px solid #edf2f5;
+
+      color: var(--navy);
+
+      font-size: 14px;
+
+      font-weight: 700;
+
+    }
+
+
+    .mobile-menu a.active {
+
+      color: var(--blue);
+
+    }
+
+
+    .mobile-group-label {
+
+      padding:
+        15px 0 5px;
+
+      color: var(--cyan);
+
+      font-size: 10px;
+
+      font-weight: 800;
+
+      letter-spacing:
+        1.2px;
+
+      text-transform: uppercase;
+
+    }
+
+
+    .mobile-menu .mobile-sub {
+
+      padding-left: 17px;
+
+      color: #51677a;
+
+      font-size: 13px;
+
+    }
+
+
+    /* =========================================================
+       FOOTER
+    ========================================================= */
+
+
+    footer {
+
+      padding:
+        42px 0 24px;
+
+      background:
+        #0b253f;
+
+      color: white;
+
+    }
+
+
+    .footer-grid {
+
+      display: grid;
+
+      grid-template-columns:
+        1.1fr 1fr;
+
+      gap: 55px;
+
+    }
+
+
+    .footer-project strong {
+
+      display: block;
+
+      margin-bottom: 8px;
+
+      font-size: 14px;
+
+    }
+
+
+    .footer-project p {
+
+      max-width: 520px;
+
+      color: #b7cdd8;
+
+      font-size: 11px;
+
+      line-height: 1.65;
+
+    }
+
+
+    .footer-links {
+
+      display: flex;
+
+      flex-wrap: wrap;
+
+      justify-content: flex-end;
+
+      gap:
+        9px 18px;
+
+    }
+
+
+    .footer-links a {
+
+      color: #c3d7df;
+
+      font-size: 11px;
+
+      font-weight: 700;
+
+    }
+
+
+    .footer-links a:hover {
+
+      color: #7ce0e5;
+
+    }
+
+
+    .copyright {
+
+      margin-top: 30px;
+
+      padding-top: 18px;
+
+      border-top:
+        1px solid
+        rgba(255, 255, 255, 0.09);
+
+      color: #829eac;
+
+      font-size: 10px;
+
+    }
+
+
+    
+:root{--navy:#1a2c49;--navy-dark:#132039;--blue:#3455a3;--cyan:#397f98;--turquoise:#6bc5bb;--text:#213247;--muted:#54697d;--border:#dce7ef;--background:#f4f7fa;--max-width:1260px}html{scroll-padding-top:100px}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #217c93;outline-offset:3px}button{cursor:pointer}header .brand-text strong{font-size:15px}.hero{background:radial-gradient(circle at 85% 25%,#38627b88,transparent 45%),linear-gradient(112deg,#132039,#1b304d 60%,#30516c);color:white;position:relative}.hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:62px 62px;pointer-events:none}.hero-layout{position:relative;display:grid;grid-template-columns:1.15fr 1fr;gap:40px;align-items:center;padding:40px 0}.eyebrow{font-size:11px;letter-spacing:1.5px;font-weight:800;color:#9ce0e2}.hero h1{font-size:clamp(34px,4vw,52px);line-height:1.1;margin:10px 0 14px;letter-spacing:-1px}.hero p{font-size:16px;max-width:650px;color:#d4e4ee;line-height:1.65}.hero-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.hero-links a{border:1px solid #ffffff44;padding:9px 14px;border-radius:8px;font-size:13px;font-weight:700}.hero-links a:first-child{background:#75c8bf;color:#132039;border-color:transparent}.hero-summary{background:#ffffff0b;border:1px solid #ffffff26;border-radius:15px;padding:22px}.stat-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0 14px}.stat-grid div{border-right:1px solid #ffffff22;padding-right:8px}.stat-grid div:last-child{border:0}.stat-grid strong{font-size:36px;line-height:1.1;display:block}.stat-grid span{font-size:12px;color:#cbdde8;display:block;margin-top:4px}.progress-bar{height:8px;background:#8199b0;border-radius:6px;overflow:hidden}.progress-bar span{display:block;width:68%;height:100%;background:#75c8bf}.progress-legend{display:flex;justify-content:space-between;font-size:11px;color:#d2e3eb;margin-top:6px}.overview{background:var(--background);border-bottom:1px solid var(--border)}.overview-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;padding:24px 0}.overview h2{font-size:16px;color:var(--navy);margin-bottom:12px}.year-bars{display:grid;gap:5px}.year-bar{display:grid;grid-template-columns:44px 1fr 22px;gap:10px;align-items:center;font-size:13px}.year-bar>div{height:10px;background:#e1e9ee;border-radius:4px}.year-bar i{display:block;height:100%;background:#397f98;border-radius:4px}.types{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.types>div{border-left:2px solid #6bc5bb;padding-left:12px}.types strong{display:block;font-size:28px;line-height:1.2;color:var(--navy)}.types span{font-size:12px;color:var(--muted)}.catalog{padding:32px 0 40px}.catalog-heading{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:16px}.section-label{font-size:11px;font-weight:800;letter-spacing:1.4px;color:var(--cyan)}.catalog-heading h2{font-size:clamp(23px,3vw,34px);line-height:1.2;color:var(--navy);margin-top:5px}.text-link{color:var(--blue);font-weight:700;font-size:13px}.filter-shell{border:1px solid var(--border);background:var(--background);border-radius:12px;padding:16px}.filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 14px}.field{font-weight:700;color:var(--navy);font-size:12px;display:grid;gap:4px;min-width:0}.field input,.field select{width:100%;min-width:0;min-height:40px;padding:8px;border:1px solid #cbd9e4;border-radius:7px;background:white;color:var(--text);font-size:13px;font-weight:400}.filter-bottom{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:12px;font-size:13px;color:var(--muted)}.filter-bottom button,.copy{border:1px solid var(--border);background:white;border-radius:7px;padding:7px 10px;color:var(--blue);font-size:12px;font-weight:700}.method-note{font-size:12px;color:var(--muted);margin:12px 0}.method-note summary,.legacy summary{cursor:pointer;font-weight:700;color:var(--blue)}.method-note p,.legacy p{margin:8px 0 0}.catalog-group{margin-top:24px;scroll-margin-top:100px}.group-title{display:flex;align-items:center;gap:9px;color:var(--navy);font-size:19px;border-bottom:1px solid var(--border);padding-bottom:8px;margin-bottom:10px}.group-count{font-size:13px;font-weight:400;color:var(--muted)}.pub-list{display:grid;gap:8px}.pub{display:grid;grid-template-columns:32px minmax(0,1fr) 165px;gap:14px;border:1px solid var(--border);border-radius:10px;padding:16px;background:#fff}.pub-number{font-size:13px;font-weight:800;color:#397f98;padding-top:1px}.pub-kicker{color:#397f98;font-size:11px;font-weight:700}.pub-kicker span{color:#a7bac8;margin:0 4px}.pub h3{font-size:17px;color:var(--navy);line-height:1.35;margin:5px 0 6px;overflow-wrap:anywhere}.authors{font-size:13px;font-weight:700;color:var(--blue);margin-bottom:4px}.venue,.doi,.pending-note{font-size:12px;color:var(--muted);line-height:1.6;overflow-wrap:anywhere}.pending-note{margin-top:5px}.pub-meta{display:flex;flex-direction:column;align-items:flex-end;justify-content:space-between;gap:10px}.pub-status{font-size:11px;font-weight:700;text-align:right;color:#167f77}.pub-status.pending{color:#61788d}.pub-actions{display:grid;gap:6px;width:100%}.open-link{border:1px solid #3455a3;background:#3455a3;color:white;border-radius:7px;text-align:center;padding:7px 8px;font-size:12px;font-weight:700}.legacy{font-size:11px;color:var(--muted);margin-top:6px}.catalog-end{font-size:12px;color:var(--muted);margin-top:25px}#empty{padding:24px;background:var(--background);border-radius:8px;color:var(--muted)}[hidden]{display:none!important}.mobile-menu{max-height:calc(100dvh - 82px);overflow:auto}.desktop-nav>a[aria-current=page]{color:var(--blue);border-bottom-color:var(--turquoise)}
+@media(max-width:1200px){.desktop-nav,.language{display:none}.mobile-toggle{display:block}}@media(max-width:850px){.hero-layout,.overview-grid,.footer-grid{grid-template-columns:1fr;gap:20px}.footer-links{justify-content:flex-start}.filters{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-layout{padding:28px 0}.pub{grid-template-columns:24px minmax(0,1fr)}.pub-meta{grid-column:2;align-items:flex-start}.pub-actions{display:flex;flex-wrap:wrap}.pub-status{text-align:left}}@media(max-width:520px){.brand-text small{display:none}.brand-text strong{font-size:12px!important}.navbar{gap:10px;min-height:68px}.brand{gap:8px}.logo-mark{height:35px;transform:scale(.85);transform-origin:left center}.hero-summary{padding:16px}.stat-grid strong{font-size:30px}.stat-grid span{font-size:11px}.filters{grid-template-columns:1fr}.types{gap:8px}.types>div{padding-left:7px}.types span{font-size:11px}.catalog-heading{align-items:flex-start;flex-direction:column;gap:6px}.pub{padding:12px;gap:8px}.pub h3{font-size:16px}.progress-legend{font-size:10px}.footer-grid{gap:24px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}@media print{header,footer,.filter-shell,.pub-actions,.hero-links,.method-note,.legacy{display:none!important}.hero{background:white;color:black}.hero p,.eyebrow,.stat-grid span,.progress-legend{color:#333}.pub{break-inside:avoid}.catalog{padding:10px 0}}
+</style><style> .db-summary{border-top:1px solid #ffffff30;margin-top:16px;padding-top:12px}.db-summary>div:first-child{display:flex;align-items:center;gap:12px}.db-summary>div:first-child strong{font-size:30px;line-height:1}.db-summary>div:first-child span{font-size:12px;color:#d4e4ee;line-height:1.4}.db-split{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.db-split a{border:1px solid #ffffff40;border-radius:6px;padding:4px 10px;font-size:12px;color:#fff}.db-split a:hover{background:#ffffff20}.db-summary p{font-size:11px;line-height:1.4;margin-top:9px;color:#cbdde8}.db-info{display:flex;flex-direction:column;align-items:flex-end;gap:4px;width:100%}.db-tag{font-size:11px;line-height:1.35;font-weight:700;border-radius:6px;padding:5px 8px;text-align:right;overflow-wrap:anywhere}.db-tag.scopus{background:#fef2e6;color:#98500e;border:1px solid #e8c69f}.db-tag.wos{background:#f0ecfa;color:#59408c;border:1px solid #d9cdef}.db-tag:hover{text-decoration:underline}.db-note{font-size:10px;color:#54697d;text-align:right}.filters{grid-template-columns:repeat(4,minmax(0,1fr))}.field.search{grid-column:span 2}@media(max-width:850px){.filters{grid-template-columns:repeat(2,minmax(0,1fr))}.db-info{align-items:flex-start}.db-tag,.db-note{text-align:left}}@media(max-width:520px){.filters{grid-template-columns:1fr}.field.search{grid-column:auto}}</style><link rel="alternate" hreflang="bg" href="https://sabrinakalinkova.github.io/digital-competitiveness-bulgaria/publications.html"><link rel="alternate" hreflang="en" href="https://sabrinakalinkova.github.io/digital-competitiveness-bulgaria/en/publications.html"><link rel="canonical" href="https://sabrinakalinkova.github.io/digital-competitiveness-bulgaria/en/publications.html"><style id="bilingual-language-style">.language{display:flex!important;align-items:center;gap:4px;flex-shrink:0;white-space:nowrap;font-size:12px;font-weight:700}.language a{padding:5px 8px;border-radius:5px;color:var(--muted);text-decoration:none}.language a:hover{background:#eef5f9;color:var(--blue)}.language a[aria-current="page"]{background:var(--navy);color:white}@media(max-width:1200px){.language{margin-left:auto}}@media(max-width:700px){.navbar{gap:8px}.brand{min-width:0;flex-shrink:1}.brand-text strong{font-size:12px!important;overflow-wrap:anywhere}.brand-text small{display:none}.language a{padding:4px}.logo-mark,.mobile-toggle{flex-shrink:0}}.translated-title{font-size:13px;color:var(--muted);margin:0 0 6px}</style></head><body><header>
+<div class="container navbar">
+<a aria-label="Home" class="brand" href="index.html">
+<div aria-hidden="true" class="logo-mark">
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+</div>
+<div class="brand-text">
+<strong>
+          Digital<br>
+          Competitiveness
+        </strong>
+<small>
+          of Bulgaria's socio-economic system
+        </small>
+</div>
+</a>
+<nav aria-label="Main navigation" class="desktop-nav">
+<a href="index.html">
+        Home
+      </a>
+<a href="about.html">
+        About the Project
+      </a>
+<a href="methodology.html">
+        Methodology
+      </a>
+<div class="nav-dropdown">
+<button aria-haspopup="true" type="button">
+          Data &amp; Analysis
+
+          <span class="dropdown-arrow">
+            ▼
+          </span>
+</button>
+<div class="dropdown-menu">
+<a href="data-indices.html">
+            Data and Indicators
+          </a>
+<a href="national.html">
+            National Analysis
+          </a>
+<a href="regions.html">
+            Regional Analysis
+          </a>
+<a href="sectors.html">
+            Sectoral Analysis
+          </a>
+<a href="organizations.html">
+            Organizational Analysis
+          </a>
+<a href="benchmark.html">
+            European Benchmark
+          </a>
+</div>
+</div>
+<a href="results.html">
+        Results
+      </a>
+<a aria-current="page" class="active" href="publications.html">
+        Publications
+      </a>
+<a href="../team.html">
+        Team
+      </a>
+</nav>
+<div class="language" role="group" aria-label="Language"><a href="https://sabrinakalinkova.github.io/digital-competitiveness-bulgaria/publications.html" lang="bg" hreflang="bg" aria-label="Български">BG</a><span aria-hidden="true">|</span><a href="https://sabrinakalinkova.github.io/digital-competitiveness-bulgaria/en/publications.html" lang="en" hreflang="en" aria-label="English" aria-current="page">EN</a></div>
+<button aria-expanded="false" aria-label="Open menu" class="mobile-toggle" id="mobileToggle" type="button">
+      ☰
+    </button>
+</div>
+<div class="mobile-menu" id="mobileMenu">
+<a href="index.html">
+      Home
+    </a>
+<a href="about.html">
+      About the Project
+    </a>
+<a href="methodology.html">
+      Methodology
+    </a>
+<div class="mobile-group-label">
+      Data &amp; Analysis
+    </div>
+<a class="mobile-sub" href="data-indices.html">
+      Data and Indicators
+    </a>
+<a class="mobile-sub" href="national.html">
+      National Analysis
+    </a>
+<a class="mobile-sub" href="regions.html">
+      Regional Analysis
+    </a>
+<a class="mobile-sub" href="sectors.html">
+      Sectoral Analysis
+    </a>
+<a class="mobile-sub" href="organizations.html">
+      Organizational Analysis
+    </a>
+<a class="mobile-sub" href="benchmark.html">
+      European Benchmark
+    </a>
+<a href="results.html">
+      Results
+    </a>
+<a aria-current="page" class="active" href="publications.html">
+      Publications
+    </a>
+<a href="../team.html">
+      Team
+    </a>
+</div>
+</header><main id="main"><section class="hero"><div class="container hero-layout"><div><div class="eyebrow">RESEARCH PROJECT NO. 6/2024 · UNWE</div><h1>Publications</h1><p>Research output of the project “Digital Competitiveness of the Socio-Economic System of Bulgaria” for 2024–2026.</p><div class="hero-links"><a href="#catalog">Explore the Catalogue ↓</a><a href="#in-progress" id="pendingJump">In the Publication Pipeline ↓</a></div></div><aside class="hero-summary"><div class="eyebrow">PUBLICATION PROFILE</div><div class="stat-grid"><div><strong>25</strong><span>research outputs</span></div><div><strong>17</strong><span>published</span></div><div><strong>8</strong><span>in the publication pipeline</span></div></div><div aria-label="68 percent published, 32 percent in progress" class="progress-bar"><span></span></div><div class="progress-legend"><span>68% published</span><span>32% in progress</span></div><div class="db-summary"><div><strong>4</strong><span>published works in venues with declared indexing</span></div><div class="db-split"><a data-db-jump="scopus" href="#catalog"><b>2</b> Scopus</a><a data-db-jump="wos" href="#catalog"><b>2</b> Web of Science</a></div><div class="db-split"><a data-db-jump="scopus" data-db-status="pending" href="#catalog"><b>5</b> Scopus · in the publication pipeline</a></div><p>Based on information about publication venues. Individual records have not been verified directly in the databases.</p></div></aside></div></section>
+<section class="overview"><div class="container overview-grid"><div><h2>Published Works by Year</h2><div class="year-bars"><div class="year-bar"><span>2024</span><div><i style="width:37.5%"></i></div><b>3</b></div><div class="year-bar"><span>2025</span><div><i style="width:75.0%"></i></div><b>6</b></div><div class="year-bar"><span>2026</span><div><i style="width:100.0%"></i></div><b>8</b></div></div></div><div><h2>Types of Published Works</h2><div class="types"><div><strong>6</strong><span>Journal articles</span></div><div><strong>9</strong><span>Conference proceedings papers</span></div><div><strong>2</strong><span>Chapters in edited volumes</span></div></div></div></div></section>
+<section class="catalog container" id="catalog"><div class="catalog-heading"><div><div class="section-label">BIBLIOGRAPHIC CATALOGUE</div><h2>All Research Outputs</h2></div><a class="text-link" href="results.html">Explore the Results →</a></div><div class="filter-shell"><div class="filters"><label class="field search" for="search">Search<input id="search" placeholder="Title, author, DOI, publication venue…" type="search"></label><label class="field" for="status">Publication Status<select id="status"><option value="all">All</option><option value="published">Published</option><option value="pending">In the Publication Pipeline</option></select></label><label class="field" for="year">Publication Year<select id="year"><option value="all">All</option><option value="2026">2026</option><option value="2025">2025</option><option value="2024">2024</option><option value="pending">Forthcoming</option></select></label><label class="field" for="author">Author<select id="author"><option value="all">All</option><option value="Christo Ivanov">Christo Ivanov</option><option value="Sabrina Kalinkova">Sabrina Kalinkova</option><option value="Violeta Toncheva-Zlatkova">Violeta Toncheva-Zlatkova</option><option value="Zhelev, Ch.">Zhelev, Ch.</option><option value="Вълчанов, И.">Valchanov, I.</option></select></label><label class="field" for="theme">Research Area<select id="theme"><option value="all">All</option><option value="concept">Digital Competitiveness</option><option value="education">Education</option><option value="health">Healthcare</option><option value="business">Business and Industry</option><option value="government">Public Administration</option><option value="civil">Civil Society</option><option value="strategy">Strategic Management</option><option value="eu">National and European Competitiveness</option><option value="ai">Artificial Intelligence and Digital Twins</option></select></label><label class="field" for="kind">Publication Type / Planned Venue<select id="kind"><option value="all">All</option><option value="journal">Journal Article</option><option value="proceedings">Conference Proceedings Paper</option><option value="chapter">Chapter in an Edited Academic Volume</option></select></label><label class="field" for="index">Venue / Conference Indexing<select id="index"><option value="all">All</option><option value="scopus">Scopus</option><option value="wos">Web of Science</option><option value="unknown">No Confirmed Information</option></select></label></div><div class="filter-bottom"><span aria-live="polite" id="resultCount" role="status">Showing: 25 of 25</span><button id="reset" type="button">Clear Filters</button></div></div><details class="method-note"><summary>Bibliographic Data and Indexing Rules</summary><p>The publication year may differ from the conference year. Unpublished works are classified as “In the Publication Pipeline”. Scopus and Web of Science labels refer to the publication venue or conference. For works in the pipeline, indexing refers to the planned venue rather than the individual work. The absence of a label does not demonstrate a lack of indexing. A DOI is not evidence of indexing. Quartiles are not provided because they require separate verification by year, database and category.</p></details><div hidden="" id="empty">No research outputs match the selected criteria.</div><section class="catalog-group" id="year-2026"><h3 class="group-title">2026 · Published <span class="group-count">8</span></h3><div class="pub-list"><article class="pub" data-author="[&quot;Sabrina Kalinkova&quot;, &quot;Christo Ivanov&quot;]" data-id="9" data-index="unknown" data-kind="proceedings" data-search="Digital Competitiveness of the Healthcare System in Bulgaria Sabrina Kalinkova; Christo Ivanov 11th International Scientific Conference ERAZ 2025 – Conference Proceedings. Association of Economists and Managers of the Balkans, pp. 229–238. ISBN 978-86-80194-99-8. 10.31410/ERAZ.2025.229 Здравеопазване Доклад в конференционен сборник Публикувана  Сабрина Калинкова Kalinkova S. Христо Иванов Ivanov Ch. 09Healthcare · Conference Proceedings PaperDigital Competitiveness of the Healthcare System in BulgariaSabrina Kalinkova; Christo Ivanov11th International Scientific Conference ERAZ 2025 – Conference Proceedings. Association of Economists and Managers of the Balkans, pp. 229–238. ISBN 978-86-80194-99-8.DOI: 10.31410/ERAZ.2025.229PublishedDOI ↗Copy Citation " data-status="published" data-theme="health" data-year="2026"><div class="pub-number">09</div><div class="pub-body"><div class="pub-kicker">Healthcare <span>·</span> Conference Proceedings Paper</div><h3>Digital Competitiveness of the Healthcare System in Bulgaria</h3><div class="authors">Sabrina Kalinkova; Christo Ivanov</div><p class="venue">11th International Scientific Conference ERAZ 2025 – Conference Proceedings. Association of Economists and Managers of the Balkans, pp. 229–238. ISBN 978-86-80194-99-8.</p><p class="doi">DOI: 10.31410/ERAZ.2025.229</p></div><div class="pub-meta"><span class="pub-status published">Published</span><div class="pub-actions"><a class="open-link" href="https://doi.org/10.31410/ERAZ.2025.229" rel="noopener noreferrer" target="_blank">DOI ↗</a><button class="copy" data-citation="Sabrina Kalinkova; Christo Ivanov (2026). Digital Competitiveness of the Healthcare System in Bulgaria. 11th International Scientific Conference ERAZ 2025 – Conference Proceedings. Association of Economists and Managers of the Balkans, pp. 229–238. ISBN 978-86-80194-99-8. https://doi.org/10.31410/ERAZ.2025.229" type="button">Copy Citation</button></div></div></article><article class="pub" data-author="[&quot;Sabrina Kalinkova&quot;]" data-id="10" data-index="unknown" data-kind="proceedings" data-search="From Data to Decisions: Rethinking Strategic Planning in the Digital Age Sabrina Kalinkova 11th International Scientific Conference ERAZ 2025 – Conference Proceedings. Association of Economists and Managers of the Balkans, pp. 417–426. ISBN 978-86-80194-99-8. 10.31410/ERAZ.2025.417 Стратегическо управление Доклад в конференционен сборник Публикувана  Сабрина Калинкова Kalinkova S. 10Strategic Management · Conference Proceedings PaperFrom Data to Decisions: Rethinking Strategic Planning in the Digital AgeSabrina Kalinkova11th International Scientific Conference ERAZ 2025 – Conference Proceedings. Association of Economists and Managers of the Balkans, pp. 417–426. ISBN 978-86-80194-99-8.DOI: 10.31410/ERAZ.2025.417PublishedDOI ↗Copy Citation " data-status="published" data-theme="strategy" data-year="2026"><div class="pub-number">10</div><div class="pub-body"><div class="pub-kicker">Strategic Management <span>·</span> Conference Proceedings Paper</div><h3>From Data to Decisions: Rethinking Strategic Planning in the Digital Age</h3><div class="authors">Sabrina Kalinkova</div><p class="venue">11th International Scientific Conference ERAZ 2025 – Conference Proceedings. Association of Economists and Managers of the Balkans, pp. 417–426. ISBN 978-86-80194-99-8.</p><p class="doi">DOI: 10.31410/ERAZ.2025.417</p></div><div class="pub-meta"><span class="pub-status published">Published</span><div class="pub-actions"><a class="open-link" href="https://doi.org/10.31410/ERAZ.2025.417" rel="noopener noreferrer" target="_blank">DOI ↗</a><button class="copy" data-citation="Sabrina Kalinkova (2026). From Data to Decisions: Rethinking Strategic Planning in the Digital Age. 11th International Scientific Conference ERAZ 2025 – Conference Proceedings. Association of Economists and Managers of the Balkans, pp. 417–426. ISBN 978-86-80194-99-8. https://doi.org/10.31410/ERAZ.2025.417" type="button">Copy Citation</button></div></div></article><article class="pub" data-author="[&quot;Sabrina Kalinkova&quot;]" data-id="11" data-index="unknown" data-kind="proceedings" data-search="Managing Organizational Change in the Context of Digital Modernization: The Bulgarian Experience in Traditional Industries Sabrina Kalinkova 9th International Scientific Conference ITEMA 2025 – Conference Proceedings, pp. 419–428. 10.31410/ITEMA.2025.419 Бизнес и индустрия Доклад в конференционен сборник Публикувана  Сабрина Калинкова Kalinkova S. 11Business and Industry · Conference Proceedings PaperManaging Organizational Change in the Context of Digital Modernization: The Bulgarian Experience in Traditional IndustriesSabrina Kalinkova9th International Scientific Conference ITEMA 2025 – Conference Proceedings, pp. 419–428.DOI: 10.31410/ITEMA.2025.419PublishedDOI ↗Copy Citation " data-status="published" data-theme="business" data-year="2026"><div class="pub-number">11</div><div class="pub-body"><div class="pub-kicker">Business and Industry <span>·</span> Conference Proceedings Paper</div><h3>Managing Organizational Change in the Context of Digital Modernization: The Bulgarian Experience in Traditional Industries</h3><div class="authors">Sabrina Kalinkova</div><p class="venue">9th International Scientific Conference ITEMA 2025 – Conference Proceedings, pp. 419–428.</p><p class="doi">DOI: 10.31410/ITEMA.2025.419</p></div><div class="pub-meta"><span class="pub-status published">Published</span><div class="pub-actions"><a class="open-link" href="https://doi.org/10.31410/ITEMA.2025.419" rel="noopener noreferrer" target="_blank">DOI ↗</a><button class="copy" data-citation="Sabrina Kalinkova (2026). Managing Organizational Change in the Context of Digital Modernization: The Bulgarian Experience in Traditional Industries. 9th International Scientific Conference ITEMA 2025 – Conference Proceedings, pp. 419–428. https://doi.org/10.31410/ITEMA.2025.419" type="button">Copy Citation</button></div></div></article><article class="pub" data-author="[&quot;Violeta Toncheva-Zlatkova&quot;]" data-id="12" data-index="unknown" data-kind="proceedings" data-search="Towards a new approach of assessing volunteers: the digital platform VOLUMETRIC Violeta Toncheva-Zlatkova 9th International Scientific Conference ITEMA 2025 – Conference Proceedings, pp. 625–633. 10.31410/ITEMA.2025.625 Граждански сектор Доклад в конференционен сборник Публикувана  Виолета Тончева-Златкова Toncheva Zlatkova V. 12Civil Society · Conference Proceedings PaperTowards a new approach of assessing volunteers: the digital platform VOLUMETRICVioleta Toncheva-Zlatkova9th International Scientific Conference ITEMA 2025 – Conference Proceedings, pp. 625–633.DOI: 10.31410/ITEMA.2025.625PublishedDOI ↗Copy Citation " data-status="published" data-theme="civil" data-year="2026"><div class="pub-number">12</div><div class="pub-body"><div class="pub-kicker">Civil Society <span>·</span> Conference Proceedings Paper</div><h3>Towards a new approach of assessing volunteers: the digital platform VOLUMETRIC</h3><div class="authors">Violeta Toncheva-Zlatkova</div><p class="venue">9th International Scientific Conference ITEMA 2025 – Conference Proceedings, pp. 625–633.</p><p class="doi">DOI: 10.31410/ITEMA.2025.625</p></div><div class="pub-meta"><span class="pub-status published">Published</span><div class="pub-actions"><a class="open-link" href="https://doi.org/10.31410/ITEMA.2025.625" rel="noopener noreferrer" target="_blank">DOI ↗</a><button class="copy" data-citation="Violeta Toncheva-Zlatkova (2026). Towards a new approach of assessing volunteers: the digital platform VOLUMETRIC. 9th International Scientific Conference ITEMA 2025 – Conference Proceedings, pp. 625–633. https://doi.org/10.31410/ITEMA.2025.625" type="button">Copy Citation</button></div></div></article><article class="pub" data-author="[&quot;Sabrina Kalinkova&quot;]" data-id="17" data-index="scopus" data-kind="journal" data-search="From Currency Board Arrangement to Euro Area: Structural Risks and Opportunities Sabrina Kalinkova Economic Studies, 35(3), pp. 66–89. 10.56497/esj260304 Национална и европейска конкурентоспособност Статия в научно списание Публикувана  Сабрина Калинкова Kalinkova S. Scopus · списание 17National and European Competitiveness · Journal ArticleFrom Currency Board Arrangement to Euro Area: Structural Risks and OpportunitiesSabrina KalinkovaEconomic Studies, 35(3), pp. 66–89.DOI: 10.56497/esj260304PublishedScopus · JournalVenue IndexingDOI ↗Copy Citation " data-status="published" data-theme="eu" data-year="2026"><div class="pub-number">17</div><div class="pub-body"><div class="pub-kicker">National and European Competitiveness <span>·</span> Journal Article</div><h3>From Currency Board Arrangement to Euro Area: Structural Risks and Opportunities</h3><div class="authors">Sabrina Kalinkova</div><p class="venue">Economic Studies, 35(3), pp. 66–89.</p><p class="doi">DOI: 10.56497/esj260304</p></div><div class="pub-meta"><span class="pub-status published">Published</span><div class="db-info"><a class="db-tag scopus" href="https://www.econ-studies.iki.bas.bg/referencing-and-indexing" rel="noopener noreferrer" target="_blank" title="Source: official indexing information for the publication venue or conference">Scopus · Journal</a><span class="db-note">Venue Indexing</span></div><div class="pub-actions"><a class="open-link" href="https://doi.org/10.56497/esj260304" rel="noopener noreferrer" target="_blank">DOI ↗</a><button class="copy" data-citation="Sabrina Kalinkova (2026). From Currency Board Arrangement to Euro Area: Structural Risks and Opportunities. Economic Studies, 35(3), pp. 66–89. https://doi.org/10.56497/esj260304" type="button">Copy Citation</button></div></div></article><article class="pub" data-author="[&quot;Sabrina Kalinkova&quot;]" data-id="18" data-index="unknown" data-kind="chapter" data-search="Digital Lag or Sustainable Leap? Strategic Paths for Emerging Economies in the AI Age Sabrina Kalinkova In J. Belak &amp; S. Oberman Peterka (Eds.), Sustainable Governance in the Age of Artificial Intelligence: Interdisciplinary Perspectives on ESG, Digital Transformation and Corporate Responsibility. University of Maribor Press. pp. 1053–1078. 10.18690/um.epf.7.2026.55 Изкуствен интелект и дигитални двойници Глава в колективен научен том Публикувана  Сабрина Калинкова Kalinkova S. 18Artificial Intelligence and Digital Twins · Chapter in an Edited Academic VolumeDigital Lag or Sustainable Leap? Strategic Paths for Emerging Economies in the AI AgeSabrina KalinkovaIn J. Belak &amp; S. Oberman Peterka (Eds.), Sustainable Governance in the Age of Artificial Intelligence: Interdisciplinary Perspectives on ESG, Digital Transformation and Corporate Responsibility. University of Maribor Press. pp. 1053–1078.DOI: 10.18690/um.epf.7.2026.55PublishedDOI ↗Copy Citation " data-status="published" data-theme="ai" data-year="2026"><div class="pub-number">18</div><div class="pub-body"><div class="pub-kicker">Artificial Intelligence and Digital Twins <span>·</span> Chapter in an Edited Academic Volume</div><h3>Digital Lag or Sustainable Leap? Strategic Paths for Emerging Economies in the AI Age</h3><div class="authors">Sabrina Kalinkova</div><p class="venue">In J. Belak &amp; S. Oberman Peterka (Eds.), Sustainable Governance in the Age of Artificial Intelligence: Interdisciplinary Perspectives on ESG, Digital Transformation and Corporate Responsibility. University of Maribor Press. pp. 1053–1078.</p><p class="doi">DOI: 10.18690/um.epf.7.2026.55</p></div><div class="pub-meta"><span class="pub-status published">Published</span><div class="pub-actions"><a class="open-link" href="https://doi.org/10.18690/um.epf.7.2026.55" rel="noopener noreferrer" target="_blank">DOI ↗</a><button class="copy" data-citation="Sabrina Kalinkova (2026). Digital Lag or Sustainable Leap? Strategic Paths for Emerging Economies in the AI Age. In J. Belak &amp; S. Oberman Peterka (Eds.), Sustainable Governance in the Age of Artificial Intelligence: Interdisciplinary Perspectives on ESG, Digital Transformation and Corporate Responsibility. University of Maribor Press. pp. 1053–1078. https://doi.org/10.18690/um.epf.7.2026.55" type="button">Copy Citation</button></div></div></article><article class="pub" data-author="[&quot;Violeta Toncheva-Zlatkova&quot;]" data-id="19" data-index="unknown" data-kind="chapter" data-search="Artificial Intelligence as a Catalyst for Social Entrepreneurship and Volunteering Engagement Violeta Toncheva-Zlatkova In J. Belak &amp; S. Oberman Peterka (Eds.), Sustainable Governance in the Age of Artificial Intelligence: Interdisciplinary Perspectives on ESG, Digital Transformation and Corporate Responsibility. University of Maribor Press. pp. 1035–1052. 10.18690/um.epf.7.2026.54 Граждански сектор Глава в колективен научен том Публикувана  Виолета Тончева-Златкова Toncheva Zlatkova V. 19Civil Society · Chapter in an Edited Academic VolumeArtificial Intelligence as a Catalyst for Social Entrepreneurship and Volunteering EngagementVioleta Toncheva-ZlatkovaIn J. Belak &amp; S. Oberman Peterka (Eds.), Sustainable Governance in the Age of Artificial Intelligence: Interdisciplinary Perspectives on ESG, Digital Transformation and Corporate Responsibility. University of Maribor Press. pp. 1035–1052.DOI: 10.18690/um.epf.7.2026.54PublishedDOI ↗Copy Citation " data-status="published" data-theme="civil" data-year="2026"><div class="pub-number">19</div><div class="pub-body"><div class="pub-kicker">Civil Society <span>·</span> Chapter in an Edited Academic Volume</div><h3>Artificial Intelligence as a Catalyst for Social Entrepreneurship and Volunteering Engagement</h3><div class="authors">Violeta Toncheva-Zlatkova</div><p class="venue">In J. Belak &amp; S. Oberman Peterka (Eds.), Sustainable Governance in the Age of Artificial Intelligence: Interdisciplinary Perspectives on ESG, Digital Transformation and Corporate Responsibility. University of Maribor Press. pp. 1035–1052.</p><p class="doi">DOI: 10.18690/um.epf.7.2026.54</p></div><div class="pub-meta"><span class="pub-status published">Published</span><div class="pub-actions"><a class="open-link" href="https://doi.org/10.18690/um.epf.7.2026.54" rel="noopener noreferrer" target="_blank">DOI ↗</a><button class="copy" data-citation="Violeta Toncheva-Zlatkova (2026). Artificial Intelligence as a Catalyst for Social Entrepreneurship and Volunteering Engagement. In J. Belak &amp; S. Oberman Peterka (Eds.), Sustainable Governance in the Age of Artificial Intelligence: Interdisciplinary Perspectives on ESG, Digital Transformation and Corporate Responsibility. University of Maribor Press. pp. 1035–1052. https://doi.org/10.18690/um.epf.7.2026.54" type="button">Copy Citation</button></div></div></article><article class="pub" data-author="[&quot;Violeta Toncheva-Zlatkova&quot;, &quot;Sabrina Kalinkova&quot;]" data-id="20" data-index="wos" data-kind="journal" data-search="From Chalkboards to Tablets: The Digitalization Process in Bulgarian Educational System Violeta Toncheva-Zlatkova; Sabrina Kalinkova Pedagogika-Pedagogy, 98(8), pp. 1146–1161. 10.53656/ped2026-8.03 Образование Статия в научно списание Публикувана  Виолета Тончева-Златкова Toncheva Zlatkova V. Сабрина Калинкова Kalinkova S. Web of Science · ESCI 20Education · Journal ArticleFrom Chalkboards to Tablets: The Digitalization Process in Bulgarian Educational SystemVioleta Toncheva-Zlatkova; Sabrina KalinkovaPedagogika-Pedagogy, 98(8), pp. 1146–1161.DOI: 10.53656/ped2026-8.03PublishedWeb of Science · ESCIVenue IndexingDOI ↗Copy Citation " data-status="published" data-theme="education" data-year="2026"><div class="pub-number">20</div><div class="pub-body"><div class="pub-kicker">Education <span>·</span> Journal Article</div><h3>From Chalkboards to Tablets: The Digitalization Process in Bulgarian Educational System</h3><div class="authors">Violeta Toncheva-Zlatkova; Sabrina Kalinkova</div><p class="venue">Pedagogika-Pedagogy, 98(8), pp. 1146–1161.</p><p class="doi">DOI: 10.53656/ped2026-8.03</p></div><div class="pub-meta"><span class="pub-status published">Published</span><div class="db-info"><a class="db-tag wos" href="https://journals.azbuki.bg/en/pedagogy" rel="noopener noreferrer" target="_blank" title="Source: official indexing information for the publication venue or conference">Web of Science · ESCI</a><span class="db-note">Venue Indexing</span></div><div class="pub-actions"><a class="open-link" href="https://doi.org/10.53656/ped2026-8.03" rel="noopener noreferrer" target="_blank">DOI ↗</a><button class="copy" data-citation="Violeta Toncheva-Zlatkova; Sabrina Kalinkova (2026). From Chalkboards to Tablets: The Digitalization Process in Bulgarian Educational System. Pedagogika-Pedagogy, 98(8), pp. 1146–1161. https://doi.org/10.53656/ped2026-8.03" type="button">Copy Citation</button></div></div></article></div></section><section class="catalog-group" id="year-2025"><h3 class="group-title">2025 · Published <span class="group-count">6</span></h3><div class="pub-list"><article class="pub" data-author="[&quot;Christo Ivanov&quot;]" data-id="4" data-index="scopus" data-kind="proceedings" data-search="Financial Sustainability in Bulgaria’s Healthcare: Challenges and Strategic Imperatives Christo Ivanov 10th International Scientific-Business Conference LIMEN 2024 – Conference Proceedings, pp. 457–465. ISBN 978-86-80194-92-9. 10.31410/LIMEN.2024.457 Здравеопазване Доклад в конференционен сборник Публикувана  Христо Иванов Ivanov Ch. Scopus · сборник 04Healthcare · Conference Proceedings PaperFinancial Sustainability in Bulgaria’s Healthcare: Challenges and Strategic ImperativesChristo Ivanov10th International Scientific-Business Conference LIMEN 2024 – Conference Proceedings, pp. 457–465. ISBN 978-86-80194-92-9.DOI: 10.31410/LIMEN.2024.457PublishedScopus · ProceedingsVenue IndexingDOI ↗Copy Citation " data-status="published" data-theme="health" data-year="2025"><div class="pub-number">04</div><div class="pub-body"><div class="pub-kicker">Healthcare <span>·</span> Conference Proceedings Paper</div><h3>Financial Sustainability in Bulgaria’s Healthcare: Challenges and Strategic Imperatives</h3><div class="authors">Christo Ivanov</div><p class="venue">10th International Scientific-Business Conference LIMEN 2024 – Conference Proceedings, pp. 457–465. ISBN 978-86-80194-92-9.</p><p class="doi">DOI: 10.31410/LIMEN.2024.457</p></div><div class="pub-meta"><span class="pub-status published">Published</span><div class="db-info"><a class="db-tag scopus" href="https://limen-conference.com/" rel="noopener noreferrer" target="_blank" title="Source: official indexing information for the publication venue or conference">Scopus · Proceedings</a><span class="db-note">Venue Indexing</span></div><div class="pub-actions"><a class="open-link" href="https://doi.org/10.31410/LIMEN.2024.457" rel="noopener noreferrer" target="_blank">DOI ↗</a><button class="copy" data-citation="Christo Ivanov (2025). Financial Sustainability in Bulgaria’s Healthcare: Challenges and Strategic Imperatives. 10th International Scientific-Business Conference LIMEN 2024 – Conference Proceedings, pp. 457–465. ISBN 978-86-80194-92-9. https://doi.org/10.31410/LIMEN.2024.457" type="button">Copy Citation</button></div></div></article><article class="pub" data-author="[&quot;Sabrina Kalinkova&quot;]" data-id="5" data-index="unknown" data-kind="proceedings" data-search="Electronic Government as an Engine for Bulgaria's Digital Competitiveness Sabrina Kalinkova 33rd NISPAcee Annual Conference: Polycrisis and Multi-Level Governance: Impacts, Lessons Learned, Challenges and Opportunities, Bratislava, 22–24 May 2025. NISPAcee Press, E-proceedings. ISBN 978-80-99939-11-1.  Публично управление Доклад в конференционен сборник Публикувана  Сабрина Калинкова Kalinkova S. 05Public Administration · Conference Proceedings PaperElectronic Government as an Engine for Bulgaria's Digital CompetitivenessSabrina Kalinkova33rd NISPAcee Annual Conference: Polycrisis and Multi-Level Governance: Impacts, Lessons Learned, Challenges and Opportunities, Bratislava, 22–24 May 2025. NISPAcee Press, E-proceedings. ISBN 978-80-99939-11-1.PublishedPublication / Proceedings ↗Copy Citation " data-status="published" data-theme="government" data-year="2025"><div class="pub-number">05</div><div class="pub-body"><div class="pub-kicker">Public Administration <span>·</span> Conference Proceedings Paper</div><h3>Electronic Government as an Engine for Bulgaria's Digital Competitiveness</h3><div class="authors">Sabrina Kalinkova</div><p class="venue">33rd NISPAcee Annual Conference: Polycrisis and Multi-Level Governance: Impacts, Lessons Learned, Challenges and Opportunities, Bratislava, 22–24 May 2025. NISPAcee Press, E-proceedings. ISBN 978-80-99939-11-1.</p></div><div class="pub-meta"><span class="pub-status published">Published</span><div class="pub-actions"><a class="open-link" href="https://www.nispa.org/files/conferences/2025/e-proceedings/system_files/papers/Sabrina_Kalinkova_Article_2025.pdf" rel="noopener noreferrer" target="_blank">Publication / Proceedings ↗</a><button class="copy" data-citation="Sabrina Kalinkova (2025). Electronic Government as an Engine for Bulgaria's Digital Competitiveness. 33rd NISPAcee Annual Conference: Polycrisis and Multi-Level Governance: Impacts, Lessons Learned, Challenges and Opportunities, Bratislava, 22–24 May 2025. NISPAcee Press, E-proceedings. ISBN 978-80-99939-11-1. https://www.nispa.org/files/conferences/2025/e-proceedings/system_files/papers/Sabrina_Kalinkova_Article_2025.pdf" type="button">Copy Citation</button></div></div></article><article class="pub" data-author="[&quot;Violeta Toncheva-Zlatkova&quot;]" data-id="6" data-index="unknown" data-kind="proceedings" data-search="Impact of digitalization on the performance of NGOs: Findings from Bulgaria Violeta Toncheva-Zlatkova 33rd NISPAcee Annual Conference: Polycrisis and Multi-Level Governance: Impacts, Lessons Learned, Challenges and Opportunities, Bratislava, 22–24 May 2025. NISPAcee Press, E-proceedings. ISBN 978-80-99939-11-1.  Граждански сектор Доклад в конференционен сборник Публикувана  Виолета Тончева-Златкова Toncheva Zlatkova V. 06Civil Society · Conference Proceedings PaperImpact of digitalization on the performance of NGOs: Findings from BulgariaVioleta Toncheva-Zlatkova33rd NISPAcee Annual Conference: Polycrisis and Multi-Level Governance: Impacts, Lessons Learned, Challenges and Opportunities, Bratislava, 22–24 May 2025. NISPAcee Press, E-proceedings. ISBN 978-80-99939-11-1.PublishedPublication / Proceedings ↗Copy Citation " data-status="published" data-theme="civil" data-year="2025"><div class="pub-number">06</div><div class="pub-body"><div class="pub-kicker">Civil Society <span>·</span> Conference Proceedings Paper</div><h3>Impact of digitalization on the performance of NGOs: Findings from Bulgaria</h3><div class="authors">Violeta Toncheva-Zlatkova</div><p class="venue">33rd NISPAcee Annual Conference: Polycrisis and Multi-Level Governance: Impacts, Lessons Learned, Challenges and Opportunities, Bratislava, 22–24 May 2025. NISPAcee Press, E-proceedings. ISBN 978-80-99939-11-1.</p></div><div class="pub-meta"><span class="pub-status published">Published</span><div class="pub-actions"><a class="open-link" href="https://www.nispa.org/files/conferences/2025/e-proceedings/system_files/papers/NISPACEE_VZLATKOVA_artical_2025.pdf" rel="noopener noreferrer" target="_blank">Publication / Proceedings ↗</a><button class="copy" data-citation="Violeta Toncheva-Zlatkova (2025). Impact of digitalization on the performance of NGOs: Findings from Bulgaria. 33rd NISPAcee Annual Conference: Polycrisis and Multi-Level Governance: Impacts, Lessons Learned, Challenges and Opportunities, Bratislava, 22–24 May 2025. NISPAcee Press, E-proceedings. ISBN 978-80-99939-11-1. https://www.nispa.org/files/conferences/2025/e-proceedings/system_files/papers/NISPACEE_VZLATKOVA_artical_2025.pdf" type="button">Copy Citation</button></div></div></article><article class="pub" data-author="[&quot;Sabrina Kalinkova&quot;]" data-id="7" data-index="unknown" data-kind="proceedings" data-search="Digital Twins as A Tool for Strategic Planning and Sustainability in Industry Sabrina Kalinkova Industrial and Business Leadership (Industry 5.0, Society 5.0, Education 5.0). Академично издателство УНСС, pp. 113–120. ISBN 978-619-232-952-5.  Изкуствен интелект и дигитални двойници Доклад в конференционен сборник Публикувана  Сабрина Калинкова Kalinkova S. 07Artificial Intelligence and Digital Twins · Conference Proceedings PaperDigital Twins as A Tool for Strategic Planning and Sustainability in IndustrySabrina KalinkovaIndustrial and Business Leadership (Industry 5.0, Society 5.0, Education 5.0). UNWE Academic Publishing House, pp. 113–120. ISBN 978-619-232-952-5.PublishedPublication / Proceedings ↗Copy Citation " data-status="published" data-theme="ai" data-year="2025"><div class="pub-number">07</div><div class="pub-body"><div class="pub-kicker">Artificial Intelligence and Digital Twins <span>·</span> Conference Proceedings Paper</div><h3>Digital Twins as A Tool for Strategic Planning and Sustainability in Industry</h3><div class="authors">Sabrina Kalinkova</div><p class="venue">Industrial and Business Leadership (Industry 5.0, Society 5.0, Education 5.0). UNWE Academic Publishing House, pp. 113–120. ISBN 978-619-232-952-5.</p></div><div class="pub-meta"><span class="pub-status published">Published</span><div class="pub-actions"><a class="open-link" href="https://cal.unwe.bg/Uploads/Cal/_6f0e5_Conf_proceeding-IBL2025.pdf" rel="noopener noreferrer" target="_blank">Publication / Proceedings ↗</a><button class="copy" data-citation="Sabrina Kalinkova (2025). Digital Twins as A Tool for Strategic Planning and Sustainability in Industry. Industrial and Business Leadership (Industry 5.0, Society 5.0, Education 5.0). Академично издателство УНСС, pp. 113–120. ISBN 978-619-232-952-5. https://cal.unwe.bg/Uploads/Cal/_6f0e5_Conf_proceeding-IBL2025.pdf" type="button">Copy Citation</button></div></div></article><article class="pub" data-author="[&quot;Sabrina Kalinkova&quot;]" data-id="8" data-index="wos" data-kind="journal" data-search="From Anticipation to Adaptation: The Missing Feedforward Logic in Bulgaria’s Economic Governance Sabrina Kalinkova Istoriya-History, 33(6s), pp. 80–92. 10.53656/his2025-6s-7-fro Стратегическо управление Статия в научно списание Публикувана  Сабрина Калинкова Kalinkova S. Web of Science · ESCI 08Strategic Management · Journal ArticleFrom Anticipation to Adaptation: The Missing Feedforward Logic in Bulgaria’s Economic GovernanceSabrina KalinkovaIstoriya-History, 33(6s), pp. 80–92.DOI: 10.53656/his2025-6s-7-froPublishedWeb of Science · ESCIVenue IndexingDOI ↗Copy Citation " data-status="published" data-theme="strategy" data-year="2025"><div class="pub-number">08</div><div class="pub-body"><div class="pub-kicker">Strategic Management <span>·</span> Journal Article</div><h3>From Anticipation to Adaptation: The Missing Feedforward Logic in Bulgaria’s Economic Governance</h3><div class="authors">Sabrina Kalinkova</div><p class="venue">Istoriya-History, 33(6s), pp. 80–92.</p><p class="doi">DOI: 10.53656/his2025-6s-7-fro</p></div><div class="pub-meta"><span class="pub-status published">Published</span><div class="db-info"><a class="db-tag wos" href="https://journals.azbuki.bg/history" rel="noopener noreferrer" target="_blank" title="Source: official indexing information for the publication venue or conference">Web of Science · ESCI</a><span class="db-note">Venue Indexing</span></div><div class="pub-actions"><a class="open-link" href="https://doi.org/10.53656/his2025-6s-7-fro" rel="noopener noreferrer" target="_blank">DOI ↗</a><button class="copy" data-citation="Sabrina Kalinkova (2025). From Anticipation to Adaptation: The Missing Feedforward Logic in Bulgaria’s Economic Governance. Istoriya-History, 33(6s), pp. 80–92. https://doi.org/10.53656/his2025-6s-7-fro" type="button">Copy Citation</button></div></div></article><article class="pub" data-author="[&quot;Вълчанов, И.&quot;]" data-id="13" data-index="unknown" data-kind="journal" data-search="Дигитална грамотност и дигитална конкурентоспособност в България: пресечни точки Вълчанов, И. Икономически и социални алтернативи, УНСС, 35(4). 10.37075/ISA.2025.4.08 Дигитална конкурентоспособност Статия в научно списание Публикувана  Valchanov Valtchanov 13Digital Competitiveness · Journal ArticleДигитална грамотност и дигитална конкурентоспособност в България: пресечни точки[English translation: Digital Literacy and Digital Competitiveness in Bulgaria: Points of Intersection]Вълчанов, И.Икономически и социални алтернативи, УНСС, 35(4).DOI: 10.37075/ISA.2025.4.08PublishedDOI ↗Copy Citation Valchanov, I. Economic and Social Alternatives, UNWE" data-status="published" data-theme="concept" data-year="2025"><div class="pub-number">13</div><div class="pub-body"><div class="pub-kicker">Digital Competitiveness <span>·</span> Journal Article</div><h3 lang="bg">Дигитална грамотност и дигитална конкурентоспособност в България: пресечни точки</h3><p class="translated-title">[English translation: Digital Literacy and Digital Competitiveness in Bulgaria: Points of Intersection]</p><div class="authors" lang="bg">Вълчанов, И.</div><p class="venue" lang="bg">Икономически и социални алтернативи, УНСС, 35(4).</p><p class="doi">DOI: 10.37075/ISA.2025.4.08</p></div><div class="pub-meta"><span class="pub-status published">Published</span><div class="pub-actions"><a class="open-link" href="https://doi.org/10.37075/ISA.2025.4.08" rel="noopener noreferrer" target="_blank">DOI ↗</a><button class="copy" data-citation="Вълчанов, И. (2025). Дигитална грамотност и дигитална конкурентоспособност в България: пресечни точки. Икономически и социални алтернативи, УНСС, 35(4). https://doi.org/10.37075/ISA.2025.4.08" type="button">Copy Citation</button></div></div></article></div></section><section class="catalog-group" id="year-2024"><h3 class="group-title">2024 · Published <span class="group-count">3</span></h3><div class="pub-list"><article class="pub" data-author="[&quot;Sabrina Kalinkova&quot;]" data-id="1" data-index="unknown" data-kind="proceedings" data-search="Unraveling the Layers of Digital Competitiveness in the Economic Systems Sabrina Kalinkova 8th FEB International Scientific Conference, University of Maribor, pp. 369–379. 10.18690/um.epf.5.2024.35 Дигитална конкурентоспособност Доклад в конференционен сборник Публикувана  Сабрина Калинкова Kalinkova S. 01Digital Competitiveness · Conference Proceedings PaperUnraveling the Layers of Digital Competitiveness in the Economic SystemsSabrina Kalinkova8th FEB International Scientific Conference, University of Maribor, pp. 369–379.DOI: 10.18690/um.epf.5.2024.35PublishedDOI ↗Copy Citation " data-status="published" data-theme="concept" data-year="2024"><div class="pub-number">01</div><div class="pub-body"><div class="pub-kicker">Digital Competitiveness <span>·</span> Conference Proceedings Paper</div><h3>Unraveling the Layers of Digital Competitiveness in the Economic Systems</h3><div class="authors">Sabrina Kalinkova</div><p class="venue">8th FEB International Scientific Conference, University of Maribor, pp. 369–379.</p><p class="doi">DOI: 10.18690/um.epf.5.2024.35</p></div><div class="pub-meta"><span class="pub-status published">Published</span><div class="pub-actions"><a class="open-link" href="https://doi.org/10.18690/um.epf.5.2024.35" rel="noopener noreferrer" target="_blank">DOI ↗</a><button class="copy" data-citation="Sabrina Kalinkova (2024). Unraveling the Layers of Digital Competitiveness in the Economic Systems. 8th FEB International Scientific Conference, University of Maribor, pp. 369–379. https://doi.org/10.18690/um.epf.5.2024.35" type="button">Copy Citation</button></div></div></article><article class="pub" data-author="[&quot;Sabrina Kalinkova&quot;]" data-id="2" data-index="unknown" data-kind="journal" data-search="The position of Bulgaria in the EU Competitiveness Landscape Sabrina Kalinkova Management and Education, 20(2), pp. 61–68. Prof. Dr. Asen Zlatarev University – Burgas. ISSN 1312-6121.  Национална и европейска конкурентоспособност Статия в научно списание Публикувана  Сабрина Калинкова Kalinkova S. 02National and European Competitiveness · Journal ArticleThe position of Bulgaria in the EU Competitiveness LandscapeSabrina KalinkovaManagement and Education, 20(2), pp. 61–68. Prof. Dr. Asen Zlatarev University – Burgas. ISSN 1312-6121.PublishedPublication / Proceedings ↗Copy Citation " data-status="published" data-theme="eu" data-year="2024"><div class="pub-number">02</div><div class="pub-body"><div class="pub-kicker">National and European Competitiveness <span>·</span> Journal Article</div><h3>The position of Bulgaria in the EU Competitiveness Landscape</h3><div class="authors">Sabrina Kalinkova</div><p class="venue">Management and Education, 20(2), pp. 61–68. Prof. Dr. Asen Zlatarev University – Burgas. ISSN 1312-6121.</p></div><div class="pub-meta"><span class="pub-status published">Published</span><div class="pub-actions"><a class="open-link" href="https://www.conference-burgas.com/maevolumes/vol20_2024/b2_v20.pdf" rel="noopener noreferrer" target="_blank">Publication / Proceedings ↗</a><button class="copy" data-citation="Sabrina Kalinkova (2024). The position of Bulgaria in the EU Competitiveness Landscape. Management and Education, 20(2), pp. 61–68. Prof. Dr. Asen Zlatarev University – Burgas. ISSN 1312-6121. https://www.conference-burgas.com/maevolumes/vol20_2024/b2_v20.pdf" type="button">Copy Citation</button></div></div></article><article class="pub" data-author="[&quot;Violeta Toncheva-Zlatkova&quot;]" data-id="3" data-index="unknown" data-kind="journal" data-search="Разработване на дигитални инструменти за оценка на доброволци Violeta Toncheva-Zlatkova Management and Education, 20(4), pp. 61–68. Prof. Dr. Asen Zlatarev University – Burgas. ISSN 1312-6121.  Граждански сектор Статия в научно списание Публикувана  Виолета Тончева-Златкова Toncheva Zlatkova V. 03Civil Society · Journal ArticleРазработване на дигитални инструменти за оценка на доброволци[English translation: Development of Digital Tools for Volunteer Assessment]Violeta Toncheva-ZlatkovaManagement and Education, 20(4), pp. 61–68. Prof. Dr. Asen Zlatarev University – Burgas. ISSN 1312-6121.PublishedPublication / Proceedings ↗Copy Citation " data-status="published" data-theme="civil" data-year="2024"><div class="pub-number">03</div><div class="pub-body"><div class="pub-kicker">Civil Society <span>·</span> Journal Article</div><h3 lang="bg">Разработване на дигитални инструменти за оценка на доброволци</h3><p class="translated-title">[English translation: Development of Digital Tools for Volunteer Assessment]</p><div class="authors">Violeta Toncheva-Zlatkova</div><p class="venue">Management and Education, 20(4), pp. 61–68. Prof. Dr. Asen Zlatarev University – Burgas. ISSN 1312-6121.</p></div><div class="pub-meta"><span class="pub-status published">Published</span><div class="pub-actions"><a class="open-link" href="https://www.conference-burgas.com/maevolumes/vol20_2024/b4_v20.pdf" rel="noopener noreferrer" target="_blank">Publication / Proceedings ↗</a><button class="copy" data-citation="Violeta Toncheva-Zlatkova (2024). Разработване на дигитални инструменти за оценка на доброволци. Management and Education, 20(4), pp. 61–68. Prof. Dr. Asen Zlatarev University – Burgas. ISSN 1312-6121. https://www.conference-burgas.com/maevolumes/vol20_2024/b4_v20.pdf" type="button">Copy Citation</button></div></div></article></div></section><section class="catalog-group" id="in-progress"><h3 class="group-title">In the Publication Pipeline <span class="group-count">8</span></h3><div class="pub-list"><article class="pub" data-author="[&quot;Christo Ivanov&quot;]" data-id="14" data-index="scopus" data-kind="proceedings" data-search="Between Differences and Similarities: Regional Profile of Digitalization in Bulgarian Healthcare Christo Ivanov 11th International Scientific Conference LIMEN 2025 – планиран сборник.  Здравеопазване Доклад в конференционен сборник В процес на публикуване  Христо Иванов Ivanov Ch. Scopus · планиран сборник 14Healthcare · Conference Proceedings PaperBetween Differences and Similarities: Regional Profile of Digitalization in Bulgarian HealthcareChristo Ivanov11th International Scientific Conference LIMEN 2025 – planned proceedings.In the Publication PipelineScopus · Planned ProceedingsVenue/conference; individual record forthcoming " data-status="pending" data-theme="health" data-year="pending"><div class="pub-number">14</div><div class="pub-body"><div class="pub-kicker">Healthcare <span>·</span> Conference Proceedings Paper</div><h3>Between Differences and Similarities: Regional Profile of Digitalization in Bulgarian Healthcare</h3><div class="authors">Christo Ivanov</div><p class="venue">11th International Scientific Conference LIMEN 2025 – planned proceedings.</p></div><div class="pub-meta"><span class="pub-status pending">In the Publication Pipeline</span><div class="db-info"><a class="db-tag scopus" href="https://limen-conference.com/" rel="noopener noreferrer" target="_blank" title="Source: official indexing information for the publication venue or conference">Scopus · Planned Proceedings</a><span class="db-note">Venue/conference; individual record forthcoming</span></div><div class="pub-actions"></div></div></article><article class="pub" data-author="[&quot;Sabrina Kalinkova&quot;]" data-id="15" data-index="scopus" data-kind="proceedings" data-search="From investment to innovation: the impact of targeted digital spending on business performance Sabrina Kalinkova Organizational Adaptation in Disruptive Times – Proceedings of the 10th International Scientific Conference on Economics &amp; Management (EMAN 2026), Oxford, 25–27 March 2026. Springer, Cham. eBook ISBN 978-3-032-39780-5.  Бизнес и индустрия Доклад в конференционен сборник В процес на публикуване Очаквано публикуване: февруари 2027 г.. Сабрина Калинкова Kalinkova S. Scopus · планиран сборник 15Business and Industry · Conference Proceedings PaperFrom investment to innovation: the impact of targeted digital spending on business performanceSabrina KalinkovaOrganizational Adaptation in Disruptive Times – Proceedings of the 10th International Scientific Conference on Economics &amp; Management (EMAN 2026), Oxford, 25–27 March 2026. Springer, Cham. eBook ISBN 978-3-032-39780-5.Expected publication: February 2027.In the Publication PipelineScopus · Planned ProceedingsIndividual record forthcoming " data-status="pending" data-theme="business" data-year="pending"><div class="pub-number">15</div><div class="pub-body"><div class="pub-kicker">Business and Industry <span>·</span> Conference Proceedings Paper</div><h3>From investment to innovation: the impact of targeted digital spending on business performance</h3><div class="authors">Sabrina Kalinkova</div><p class="venue">Organizational Adaptation in Disruptive Times – Proceedings of the 10th International Scientific Conference on Economics &amp; Management (EMAN 2026), Oxford, 25–27 March 2026. Springer, Cham. eBook ISBN 978-3-032-39780-5.</p><p class="pending-note">Expected publication: February 2027.</p></div><div class="pub-meta"><span class="pub-status pending">In the Publication Pipeline</span><div class="db-info"><span class="db-tag scopus">Scopus · Planned Proceedings</span><span class="db-note">Individual record forthcoming</span></div><div class="pub-actions"></div></div></article><article class="pub" data-author="[&quot;Violeta Toncheva-Zlatkova&quot;]" data-id="16" data-index="scopus" data-kind="proceedings" data-search="Volunteering in the Digital Era: Building Human Capital and Competitiveness Violeta Toncheva-Zlatkova Organizational Adaptation in Disruptive Times – Proceedings of the 10th International Scientific Conference on Economics &amp; Management (EMAN 2026), Oxford, 25–27 March 2026. Springer, Cham. eBook ISBN 978-3-032-39780-5.  Граждански сектор Доклад в конференционен сборник В процес на публикуване Очаквано публикуване: февруари 2027 г.. Виолета Тончева-Златкова Toncheva Zlatkova V. Scopus · планиран сборник 16Civil Society · Conference Proceedings PaperVolunteering in the Digital Era: Building Human Capital and CompetitivenessVioleta Toncheva-ZlatkovaOrganizational Adaptation in Disruptive Times – Proceedings of the 10th International Scientific Conference on Economics &amp; Management (EMAN 2026), Oxford, 25–27 March 2026. Springer, Cham. eBook ISBN 978-3-032-39780-5.Expected publication: February 2027.In the Publication PipelineScopus · Planned ProceedingsIndividual record forthcoming " data-status="pending" data-theme="civil" data-year="pending"><div class="pub-number">16</div><div class="pub-body"><div class="pub-kicker">Civil Society <span>·</span> Conference Proceedings Paper</div><h3>Volunteering in the Digital Era: Building Human Capital and Competitiveness</h3><div class="authors">Violeta Toncheva-Zlatkova</div><p class="venue">Organizational Adaptation in Disruptive Times – Proceedings of the 10th International Scientific Conference on Economics &amp; Management (EMAN 2026), Oxford, 25–27 March 2026. Springer, Cham. eBook ISBN 978-3-032-39780-5.</p><p class="pending-note">Expected publication: February 2027.</p></div><div class="pub-meta"><span class="pub-status pending">In the Publication Pipeline</span><div class="db-info"><span class="db-tag scopus">Scopus · Planned Proceedings</span><span class="db-note">Individual record forthcoming</span></div><div class="pub-actions"></div></div></article><article class="pub" data-author="[&quot;Sabrina Kalinkova&quot;, &quot;Violeta Toncheva-Zlatkova&quot;]" data-id="21" data-index="unknown" data-kind="journal" data-search="Digital Education Gaps Across a System in Transition Sabrina Kalinkova; Violeta Toncheva-Zlatkova Списание „Стратегии на образователната и научната политика“.  Образование Статия в научно списание В процес на публикуване  Сабрина Калинкова Kalinkova S. Виолета Тончева-Златкова Toncheva Zlatkova V. 21Education · Journal ArticleDigital Education Gaps Across a System in TransitionSabrina Kalinkova; Violeta Toncheva-ZlatkovaJournal “Strategies for Policy in Science and Education”.In the Publication Pipeline " data-status="pending" data-theme="education" data-year="pending"><div class="pub-number">21</div><div class="pub-body"><div class="pub-kicker">Education <span>·</span> Journal Article</div><h3>Digital Education Gaps Across a System in Transition</h3><div class="authors">Sabrina Kalinkova; Violeta Toncheva-Zlatkova</div><p class="venue">Journal “Strategies for Policy in Science and Education”.</p></div><div class="pub-meta"><span class="pub-status pending">In the Publication Pipeline</span><div class="pub-actions"></div></div></article><article class="pub" data-author="[&quot;Sabrina Kalinkova&quot;]" data-id="22" data-index="scopus" data-kind="proceedings" data-search="Digital Competitiveness as a Systemic Capability: Cross-Sectoral Lessons from Bulgaria’s Digital Transformation Sabrina Kalinkova Future BME Conference – планиран сборник. ISSN 3042-2728 (print), 3042-2868 (online).  Дигитална конкурентоспособност Доклад в конференционен сборник В процес на публикуване  Сабрина Калинкова Kalinkova S. Scopus · планиран сборник 22Digital Competitiveness · Conference Proceedings PaperDigital Competitiveness as a Systemic Capability: Cross-Sectoral Lessons from Bulgaria’s Digital TransformationSabrina KalinkovaFuture BME Conference – planned proceedings. ISSN 3042-2728 (print), 3042-2868 (online).In the Publication PipelineScopus · Planned ProceedingsVenue/conference; individual record forthcoming " data-status="pending" data-theme="concept" data-year="pending"><div class="pub-number">22</div><div class="pub-body"><div class="pub-kicker">Digital Competitiveness <span>·</span> Conference Proceedings Paper</div><h3>Digital Competitiveness as a Systemic Capability: Cross-Sectoral Lessons from Bulgaria’s Digital Transformation</h3><div class="authors">Sabrina Kalinkova</div><p class="venue">Future BME Conference – planned proceedings. ISSN 3042-2728 (print), 3042-2868 (online).</p></div><div class="pub-meta"><span class="pub-status pending">In the Publication Pipeline</span><div class="db-info"><a class="db-tag scopus" href="https://www.future-bme.ftn.uns.ac.rs/" rel="noopener noreferrer" target="_blank" title="Source: official indexing information for the publication venue or conference">Scopus · Planned Proceedings</a><span class="db-note">Venue/conference; individual record forthcoming</span></div><div class="pub-actions"></div></div></article><article class="pub" data-author="[&quot;Sabrina Kalinkova&quot;]" data-id="23" data-index="unknown" data-kind="proceedings" data-search="The Hidden Cost of Digital Lag: Digital Readiness, Productivity and Innovation in the EU-27 Sabrina Kalinkova ITEMA 2026 – планиран сборник.  Национална и европейска конкурентоспособност Доклад в конференционен сборник В процес на публикуване  Сабрина Калинкова Kalinkova S. 23National and European Competitiveness · Conference Proceedings PaperThe Hidden Cost of Digital Lag: Digital Readiness, Productivity and Innovation in the EU-27Sabrina KalinkovaITEMA 2026 – planned proceedings.In the Publication Pipeline " data-status="pending" data-theme="eu" data-year="pending"><div class="pub-number">23</div><div class="pub-body"><div class="pub-kicker">National and European Competitiveness <span>·</span> Conference Proceedings Paper</div><h3>The Hidden Cost of Digital Lag: Digital Readiness, Productivity and Innovation in the EU-27</h3><div class="authors">Sabrina Kalinkova</div><p class="venue">ITEMA 2026 – planned proceedings.</p></div><div class="pub-meta"><span class="pub-status pending">In the Publication Pipeline</span><div class="pub-actions"></div></div></article><article class="pub" data-author="[&quot;Sabrina Kalinkova&quot;]" data-id="24" data-index="unknown" data-kind="journal" data-search="Artificial Intelligence and Digital Competitiveness: Toward a Smarter Socio-Economic System in Bulgaria Sabrina Kalinkova AI Smart 2026; Balkans Journal of Emerging Trends in Social Sciences (BJETSS) – планирано издание.  Изкуствен интелект и дигитални двойници Статия в научно списание В процес на публикуване  Сабрина Калинкова Kalinkova S. 24Artificial Intelligence and Digital Twins · Journal ArticleArtificial Intelligence and Digital Competitiveness: Toward a Smarter Socio-Economic System in BulgariaSabrina KalinkovaAI Smart 2026; Balkans Journal of Emerging Trends in Social Sciences (BJETSS) – planned publication venue.In the Publication Pipeline " data-status="pending" data-theme="ai" data-year="pending"><div class="pub-number">24</div><div class="pub-body"><div class="pub-kicker">Artificial Intelligence and Digital Twins <span>·</span> Journal Article</div><h3>Artificial Intelligence and Digital Competitiveness: Toward a Smarter Socio-Economic System in Bulgaria</h3><div class="authors">Sabrina Kalinkova</div><p class="venue">AI Smart 2026; Balkans Journal of Emerging Trends in Social Sciences (BJETSS) – planned publication venue.</p></div><div class="pub-meta"><span class="pub-status pending">In the Publication Pipeline</span><div class="pub-actions"></div></div></article><article class="pub" data-author="[&quot;Zhelev, Ch.&quot;, &quot;Sabrina Kalinkova&quot;]" data-id="25" data-index="scopus" data-kind="proceedings" data-search="Managing Digital Transformation under Incomplete Information Zhelev, Ch.; Sabrina Kalinkova LIMEN 2026 – планиран сборник.  Стратегическо управление Доклад в конференционен сборник В процес на публикуване  Желев Хр. Zhelev Сабрина Калинкова Kalinkova S. Scopus · планиран сборник 25Strategic Management · Conference Proceedings PaperManaging Digital Transformation under Incomplete InformationZhelev, Ch.; Sabrina KalinkovaLIMEN 2026 – planned proceedings.In the Publication PipelineScopus · Planned ProceedingsVenue/conference; individual record forthcoming " data-status="pending" data-theme="strategy" data-year="pending"><div class="pub-number">25</div><div class="pub-body"><div class="pub-kicker">Strategic Management <span>·</span> Conference Proceedings Paper</div><h3>Managing Digital Transformation under Incomplete Information</h3><div class="authors">Zhelev, Ch.; Sabrina Kalinkova</div><p class="venue">LIMEN 2026 – planned proceedings.</p></div><div class="pub-meta"><span class="pub-status pending">In the Publication Pipeline</span><div class="db-info"><a class="db-tag scopus" href="https://limen-conference.com/propositions-guidelines/" rel="noopener noreferrer" target="_blank" title="Source: official indexing information for the publication venue or conference">Scopus · Planned Proceedings</a><span class="db-note">Venue/conference; individual record forthcoming</span></div><div class="pub-actions"></div></div></article></div></section><p class="catalog-end">Updated: 3 December 2026 · <a class="text-link" href="results.html">Consolidated Research Findings →</a></p></section></main><footer>
+<div class="container">
+<div class="footer-grid">
+<div class="footer-project">
+<strong>
+          University of National and World Economy
+        </strong>
+<p>
+          Research Project No. 6/2024
+          <br>
+          “Digital Competitiveness of the Socio-Economic System of Bulgaria”
+        </p>
+</div>
+<div class="footer-links">
+<a href="index.html">
+          Home
+        </a>
+<a href="about.html">
+          About the Project
+        </a>
+<a href="methodology.html">
+          Methodology
+        </a>
+<a href="data-indices.html">
+          Data and Indicators
+        </a>
+<a href="national.html">
+          National Analysis
+        </a>
+<a href="regions.html">
+          Regional Analysis
+        </a>
+<a href="sectors.html">
+          Sectoral Analysis
+        </a>
+<a href="organizations.html">
+          Organizational Analysis
+        </a>
+<a href="benchmark.html">
+          European Benchmark
+        </a>
+<a href="results.html">
+          Results
+        </a>
+<a href="publications.html">
+          Publications
+        </a>
+<a href="../team.html">
+          Team
+        </a>
+</div>
+</div>
+<div class="copyright">
+      © 2026 Digital Competitiveness of the Socio-Economic System of Bulgaria
+    </div>
+</div>
+</footer><script>(()=>{"use strict";const $=id=>document.getElementById(id),toggle=$("mobileToggle"),menu=$("mobileMenu");function close(){menu.style.display="none";toggle.setAttribute("aria-expanded","false");toggle.setAttribute("aria-label","Open menu")}toggle.addEventListener("click",()=>{const open=toggle.getAttribute("aria-expanded")==="true";if(open)close();else{menu.style.display="block";toggle.setAttribute("aria-expanded","true");toggle.setAttribute("aria-label","Close menu")}});menu.addEventListener("click",e=>{if(e.target.closest("a"))close()});window.addEventListener("resize",()=>{if(innerWidth>1200)close()});document.addEventListener("keydown",e=>{if(e.key==="Escape")close()});const fields=["status","year","author","theme","kind","index"],cards=[...document.querySelectorAll(".pub")],groups=[...document.querySelectorAll(".catalog-group")];const norm=s=>s.toLocaleLowerCase().normalize("NFKC").replace(/[’‘`]/g,"'").replace(/[-–—]/g," ").replace(/\s+/g," ");function render(){const q=norm($("search").value.trim()).split(" ").filter(Boolean);let n=0;cards.forEach(c=>{const d=c.dataset;const match=q.every(x=>norm(d.search).includes(x))&&fields.every(f=>$(f).value==="all"||(f==="author"?JSON.parse(d.author).includes($(f).value):d[f]===$(f).value));c.hidden=!match;if(match)n++});groups.forEach(g=>{const count=g.querySelectorAll(".pub:not([hidden])").length;g.hidden=count===0;g.querySelector(".group-count").textContent=count});$("resultCount").textContent=`Showing: ${n} of ${cards.length}`;$("empty").hidden=n!==0}function reset(){fields.forEach(f=>$(f).value="all");$("search").value="";render()}fields.forEach(f=>$(f).addEventListener("change",render));$("search").addEventListener("input",render);$("reset").addEventListener("click",reset);$("pendingJump").addEventListener("click",()=>{reset();$("status").value="pending";render()});document.querySelectorAll("[data-db-jump]").forEach(a=>a.addEventListener("click",()=>{reset();$("status").value=a.dataset.dbStatus||"published";$("index").value=a.dataset.dbJump;render()}));document.querySelectorAll(".copy").forEach(b=>b.addEventListener("click",async()=>{try{if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(b.dataset.citation)}else{const t=document.createElement("textarea");t.value=b.dataset.citation;t.style.position="fixed";t.style.opacity="0";document.body.append(t);t.select();const ok=document.execCommand("copy");t.remove();if(!ok)throw Error("copy")}b.textContent="Copied"}catch{b.textContent="Copy Failed"}setTimeout(()=>b.textContent="Copy Citation",1800)}));render()})();</script></body></ht
