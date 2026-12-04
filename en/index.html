@@ -1,1 +1,797 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Digital Competitiveness of Bulgaria | Research Project No. 6/2024</title>
+
+<meta name="description" content="Research project No. 6/2024 of the University of National and World Economy, devoted to the digital competitiveness of Bulgaria's socio-economic system.">
+
+<link rel="alternate" hreflang="bg" href="https://sabrinakalinkova.github.io/digital-competitiveness-bulgaria/index.html">
+<link rel="alternate" hreflang="en" href="https://sabrinakalinkova.github.io/digital-competitiveness-bulgaria/en/index.html">
+<link rel="canonical" href="https://sabrinakalinkova.github.io/digital-competitiveness-bulgaria/en/index.html">
+
+<style>
+:root {
+    --navy:#192b49;
+    --navy-dark:#132039;
+    --navy-mid:#173d63;
+    --blue:#3455a3;
+    --cyan:#377c98;
+    --turquoise:#70c8bf;
+    --text:#213247;
+    --muted:#52677d;
+    --white:#fff;
+    --background:#f3f6f9;
+    --background-soft:#eef5f9;
+    --border:#dce7ef;
+    --shadow:0 14px 40px rgba(16,43,76,.08);
+    --radius:18px;
+    --max-width:1260px;
+}
+
+* {box-sizing:border-box;margin:0;padding:0}
+html {scroll-behavior:smooth}
+body {font-family:Arial,Helvetica,sans-serif;color:var(--text);background:white;line-height:1.6}
+a {color:inherit;text-decoration:none}
+button {font:inherit}
+.container {width:min(92%,var(--max-width));margin-inline:auto}
+
+/* HEADER */
+
+header {
+    position:sticky;
+    top:0;
+    z-index:1000;
+    background:rgba(255,255,255,.97);
+    border-bottom:1px solid var(--border);
+    backdrop-filter:blur(12px);
+}
+
+.navbar {min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand {display:flex;align-items:center;gap:13px;flex-shrink:0}
+.logo-mark {display:flex;align-items:flex-end;gap:4px;height:42px}
+.logo-mark span {display:block;width:9px;border-radius:3px 3px 0 0}
+.logo-mark span:nth-child(1) {height:15px;background:#7fd9e6}
+.logo-mark span:nth-child(2) {height:23px;background:#46bfd3}
+.logo-mark span:nth-child(3) {height:31px;background:#2499c2}
+.logo-mark span:nth-child(4) {height:41px;background:#1557a0}
+.brand-text strong {display:block;color:var(--navy);font-size:16px;line-height:1.02;text-transform:uppercase}
+.brand-text small {display:block;margin-top:5px;color:var(--muted);font-size:10px;white-space:nowrap}
+
+.desktop-nav {display:flex;align-items:center;gap:20px;color:#34475a;font-size:13px;font-weight:700}
+.desktop-nav>a {padding:31px 0 25px;border-bottom:3px solid transparent;transition:.2s ease}
+.desktop-nav>a:hover,.desktop-nav>a.active {color:var(--blue);border-bottom-color:var(--turquoise)}
+
+/* DROPDOWN MENU */
+
+.nav-dropdown {position:relative}
+.nav-dropdown>button {min-height:82px;display:flex;align-items:center;gap:6px;border:0;border-bottom:3px solid transparent;background:transparent;color:#34475a;font-size:13px;font-weight:700;cursor:pointer}
+.nav-dropdown>button:hover,.nav-dropdown:focus-within>button {color:var(--blue);border-bottom-color:var(--turquoise)}
+.dropdown-arrow {font-size:9px;transition:transform .2s ease}
+.nav-dropdown:hover .dropdown-arrow,.nav-dropdown:focus-within .dropdown-arrow {transform:rotate(180deg)}
+
+.dropdown-menu {
+    position:absolute;
+    top:calc(100% - 1px);
+    left:50%;
+    width:245px;
+    transform:translateX(-50%) translateY(8px);
+    padding:9px;
+    border:1px solid var(--border);
+    border-radius:14px;
+    background:white;
+    box-shadow:0 18px 50px rgba(16,43,76,.13);
+    opacity:0;
+    visibility:hidden;
+    pointer-events:none;
+    transition:.18s ease;
+}
+
+.nav-dropdown:hover .dropdown-menu,
+.nav-dropdown:focus-within .dropdown-menu {
+    opacity:1;
+    visibility:visible;
+    pointer-events:auto;
+    transform:translateX(-50%) translateY(0);
+}
+
+.dropdown-menu a {display:block;padding:11px 13px;border-radius:9px;color:#435568;font-size:12px;font-weight:700}
+.dropdown-menu a:hover {color:var(--blue);background:#f2f7fb}
+
+/* LANGUAGE SWITCHER */
+
+.language {
+    display:flex;
+    align-items:center;
+    gap:4px;
+    color:var(--blue);
+    font-size:12px;
+    font-weight:700;
+    white-space:nowrap;
+    flex-shrink:0;
+}
+
+.language a {padding:5px 8px;border-radius:5px;color:var(--muted);transition:.2s ease}
+.language a:hover {background:#eef5f9;color:var(--blue)}
+.language a[aria-current="page"] {background:var(--navy);color:white}
+
+/* MOBILE MENU */
+
+.mobile-toggle {display:none;width:42px;height:42px;border:1px solid var(--border);border-radius:8px;background:white;color:var(--navy);font-size:20px;cursor:pointer}
+.mobile-menu {display:none;padding:12px 4% 18px;border-top:1px solid var(--border);background:white}
+.mobile-menu a {display:block;padding:11px 0;border-bottom:1px solid #edf2f5;color:var(--navy);font-size:14px;font-weight:700}
+.mobile-menu a.active {color:var(--blue)}
+.mobile-group-label {padding:15px 0 5px;color:var(--cyan);font-size:10px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase}
+.mobile-menu .mobile-sub {padding-left:17px;color:#51677a;font-size:13px}
+
+a:focus-visible,button:focus-visible {outline:3px solid #65b6c8;outline-offset:4px}
+section[id] {scroll-margin-top:95px}
+
+/* HERO */
+
+.hero {position:relative;overflow:hidden;color:white;background:linear-gradient(118deg,#132039 0%,#1c2f4d 58%,#31566d 100%)}
+
+.hero::before {
+    content:"";
+    position:absolute;
+    inset:0;
+    pointer-events:none;
+    background-image:
+        linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),
+        linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);
+    background-size:62px 62px;
+}
+
+.hero-inner {position:relative;display:grid;grid-template-columns:minmax(0,1.95fr) minmax(0,1fr);gap:clamp(26px,4vw,60px);align-items:center;padding:52px 0}
+.hero-eyebrow {color:#a0e2e4;font-weight:800;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:20px}
+.hero h1 {font-size:clamp(32px,3.55vw,52px);line-height:1.08;letter-spacing:-1.5px;margin-bottom:19px;text-wrap:balance;overflow-wrap:anywhere}
+.hero-lead {color:#d7e5ef;font-size:clamp(15px,1.35vw,19px);line-height:1.6;max-width:700px}
+.hero-actions {display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+
+.btn {display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 20px;border-radius:9px;font-size:14px;font-weight:800;transition:background .2s,transform .2s}
+.btn-primary {background:var(--turquoise);color:#102b3c}
+.btn-primary:hover {background:#94ded5}
+.btn-secondary {border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.035);color:white}
+.btn-secondary:hover {background:rgba(255,255,255,.12)}
+
+.project-card {padding:23px;border:1px solid rgba(255,255,255,.16);border-radius:17px;background:rgba(255,255,255,.065)}
+.project-card-label {color:#a0e2e4;font-size:11px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;margin-bottom:14px}
+.project-facts {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.project-fact {padding:12px;border-radius:8px;background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.08)}
+.project-fact strong {display:block;font-size:clamp(23px,2.1vw,30px);line-height:1.1;color:white;margin-bottom:6px;font-variant-numeric:tabular-nums}
+.project-fact span {display:block;font-size:12px;line-height:1.4;color:#d5e5ee}
+.project-note {font-size:11px;line-height:1.5;color:#cfdfeb;margin-top:12px}
+
+/* SECTIONS */
+
+.standard-section {padding:49px 0}
+.section-alt {background:var(--background)}
+.section-label {color:var(--cyan);font-size:11px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;margin-bottom:9px}
+.section-title {color:var(--navy);font-size:clamp(26px,2.5vw,36px);letter-spacing:-.7px;line-height:1.15}
+.section-description {color:var(--muted);font-size:15px;line-height:1.65;margin-top:12px;max-width:900px}
+.section-link {display:inline-flex;gap:8px;align-items:center;color:var(--blue);font-size:14px;font-weight:800;margin-top:17px}
+.section-link:hover {text-decoration:underline}
+.section-heading {display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.section-heading .section-link {margin:0}
+
+/* CONCEPTUAL FRAMEWORK */
+
+.concept-chain {display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:24px}
+.concept-step {position:relative;text-align:center;padding:18px 10px;border:1px solid var(--border);background:#f7fafb;border-radius:12px}
+.concept-step:not(:last-child)::after {content:"→";position:absolute;right:-13px;top:34px;color:#397f9a;z-index:2;font-weight:700;font-size:16px}
+.concept-icon {display:grid;place-items:center;width:48px;height:48px;margin:0 auto 12px;background:#e2f0f3;color:#356f91;border-radius:50%}
+
+.concept-icon svg,.level-icon svg {
+    width:25px;height:25px;
+    fill:none;
+    stroke:currentColor;
+    stroke-width:1.7;
+    stroke-linecap:round;
+    stroke-linejoin:round;
+}
+
+.concept-step h3 {font-size:15px;line-height:1.3;color:var(--navy);margin-bottom:6px;overflow-wrap:anywhere}
+.concept-step p {font-size:12px;color:var(--muted);line-height:1.5}
+.concept-step:last-child {background:var(--navy);border-color:var(--navy)}
+.concept-step:last-child .concept-icon {background:#35566e;color:#b5ece5}
+.concept-step:last-child h3 {color:white}
+.concept-step:last-child p {color:#d5e5ee}
+
+/* ANALYTICAL LEVELS */
+
+.levels-grid {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:23px}
+.level-card {display:flex;flex-direction:column;padding:21px;border:1px solid var(--border);border-radius:14px;background:white;transition:border-color .2s,box-shadow .2s}
+.level-card:hover {border-color:#a1c9d4;box-shadow:var(--shadow)}
+.level-top {display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:15px}
+.level-icon {color:#377c98;display:flex}
+.level-number {color:#477c92;font-size:10px;font-weight:800;letter-spacing:.8px}
+.level-card h3 {color:var(--navy);font-size:19px;line-height:1.25;margin-bottom:9px;overflow-wrap:anywhere}
+.level-card p {color:var(--muted);font-size:14px;line-height:1.55;flex:1}
+.level-link {display:block;color:var(--blue);font-size:13px;font-weight:800;margin-top:15px}
+
+.europe-strip {display:flex;align-items:center;gap:17px;background:#e3eef3;color:var(--navy);border:1px solid #c8dfe8;border-radius:12px;padding:18px 22px;margin-top:14px}
+.eu-tag {color:var(--navy);font-size:24px;font-weight:800;white-space:nowrap}
+.europe-strip-copy {flex:1}
+.europe-strip-copy strong {display:block;font-size:16px}
+.europe-strip-copy span {font-size:13px;color:var(--muted)}
+.europe-strip .level-link {margin:0;white-space:nowrap}
+.research-topics {color:var(--muted);font-size:13px;margin-top:17px}
+.research-topics strong {color:var(--navy)}
+
+/* EMPIRICAL FINDINGS */
+
+.results-section {background:linear-gradient(118deg,#132039,#254760);color:white}
+.results-section .section-label {color:#a0e2e4}
+.results-section .section-title {color:white}
+.results-section .section-description {color:#d7e5ef}
+.results-section .section-link {color:#a0e2e4}
+
+.findings-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin-top:25px}
+.finding {display:flex;flex-direction:column;padding:22px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);border-radius:14px}
+.finding-label {color:#a0e2e4;font-size:11px;text-transform:uppercase;font-weight:800;letter-spacing:1px}
+.finding-value {display:block;color:white;font-size:29px;font-weight:800;line-height:1.2;margin:9px 0 4px;font-variant-numeric:tabular-nums}
+.finding h3 {color:white;font-size:16px;line-height:1.35;margin:7px 0}
+.finding p {color:#d7e5ef;font-size:13px;line-height:1.55;flex:1}
+.finding .section-link {font-size:13px;margin-top:16px}
+.results-note {color:#d4e4ed;margin-top:15px;font-size:12px}
+.publication-line {border-top:1px solid rgba(255,255,255,.18);margin-top:24px;padding-top:20px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.publication-line p {color:#d7e5ef;font-size:14px}
+.publication-line strong {color:white}
+.publication-line .section-link {margin:0}
+
+/* FOOTER */
+
+footer {padding:46px 0 26px;background:#0b253f;color:white}
+.footer-grid {display:grid;grid-template-columns:1.1fr 1fr;gap:55px;align-items:start}
+.footer-project strong {display:block;margin-bottom:9px;font-size:14px}
+.footer-project p {max-width:520px;color:#b7cdd8;font-size:11px;line-height:1.65}
+.footer-links {display:flex;flex-wrap:wrap;justify-content:flex-end;gap:9px 18px}
+.footer-links a {color:#c3d7df;font-size:11px;font-weight:700}
+.footer-links a:hover {color:#7ce0e5}
+.copyright {margin-top:31px;padding-top:19px;border-top:1px solid rgba(255,255,255,.09);color:#829eac;font-size:10px}
+
+/* RESPONSIVE DESIGN */
+
+@media(max-width:1200px) {
+    .desktop-nav {display:none}
+    .mobile-toggle {display:block}
+    .language {margin-left:auto}
+}
+
+@media(max-width:960px) {
+    .hero-inner {grid-template-columns:1fr;gap:26px;padding:38px 0}
+    .hero h1 {max-width:800px}
+    .project-facts {grid-template-columns:repeat(3,minmax(0,1fr))}
+    .levels-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+    .findings-grid {grid-template-columns:1fr}
+    .footer-grid {grid-template-columns:1fr;gap:22px}
+    .footer-links {justify-content:flex-start}
+    .concept-chain {grid-template-columns:1fr;gap:9px}
+    .concept-step {display:grid;grid-template-columns:48px 1fr;align-items:center;text-align:left;gap:13px;padding:12px 16px}
+    .concept-icon {margin:0}
+    .concept-step:not(:last-child)::after {content:none}
+}
+
+@media(max-width:600px) {
+    .navbar {min-height:70px;gap:8px}
+    .brand {gap:8px;min-width:0;flex-shrink:1}
+    .brand-text small {display:none}
+    .brand-text strong {font-size:12px;overflow-wrap:anywhere}
+    .logo-mark,.mobile-toggle {flex-shrink:0}
+    .language a {padding:4px}
+    .mobile-menu {max-height:calc(100dvh - 70px);overflow:auto}
+    .hero h1 {font-size:clamp(27px,7vw,37px);letter-spacing:-.6px;text-wrap:initial}
+    .hero-eyebrow {font-size:10px}
+    .hero-inner {padding:32px 0}
+    .project-card {padding:16px}
+    .project-facts {grid-template-columns:repeat(2,minmax(0,1fr))}
+    .standard-section {padding:34px 0}
+    .levels-grid {grid-template-columns:1fr}
+    .europe-strip {flex-wrap:wrap;padding:15px;gap:10px}
+    .europe-strip-copy {min-width:180px}
+    .europe-strip .level-link {flex-basis:100%}
+    .finding {padding:17px}
+}
+
+@media(prefers-reduced-motion:reduce) {
+    html {scroll-behavior:auto}
+    * {transition:none!important}
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+<div class="container navbar">
+
+    <a class="brand" href="index.html" aria-label="Home">
+        <div class="logo-mark" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+        </div>
+
+        <div class="brand-text">
+            <strong>Digital<br>Competitiveness</strong>
+            <small>of Bulgaria's socio-economic system</small>
+        </div>
+    </a>
+
+    <nav class="desktop-nav" aria-label="Main navigation">
+
+        <a class="active" href="index.html" aria-current="page">Home</a>
+        <a href="../about.html">About the Project</a>
+        <a href="../methodology.html">Methodology</a>
+
+        <div class="nav-dropdown">
+
+            <button type="button" aria-haspopup="true">
+                Data &amp; Analysis
+                <span class="dropdown-arrow">▼</span>
+            </button>
+
+            <div class="dropdown-menu">
+                <a href="../data-indices.html">Data and Indicators</a>
+                <a href="../national.html">National Analysis</a>
+                <a href="../regions.html">Regional Analysis</a>
+                <a href="../sectors.html">Sectoral Analysis</a>
+                <a href="../organizations.html">Organizational Analysis</a>
+                <a href="../benchmark.html">European Benchmark</a>
+            </div>
+
+        </div>
+
+        <a href="../results.html">Results</a>
+        <a href="../publications.html">Publications</a>
+        <a href="../team.html">Team</a>
+
+    </nav>
+
+    <!-- ACTIVE LANGUAGE SWITCHER -->
+
+    <div class="language" role="group" aria-label="Language">
+        <a href="../index.html" lang="bg" hreflang="bg" aria-label="Български">BG</a>
+        <span aria-hidden="true">|</span>
+        <a href="index.html" lang="en" hreflang="en" aria-current="page" aria-label="English">EN</a>
+    </div>
+
+    <button class="mobile-toggle" id="mobileToggle" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu">
+        ☰
+    </button>
+
+</div>
+
+<!-- MOBILE NAVIGATION -->
+
+<div class="mobile-menu" id="mobileMenu">
+
+    <a class="active" href="index.html" aria-current="page">Home</a>
+    <a href="../about.html">About the Project</a>
+    <a href="../methodology.html">Methodology</a>
+
+    <div class="mobile-group-label">Data &amp; Analysis</div>
+
+    <a class="mobile-sub" href="../data-indices.html">Data and Indicators</a>
+    <a class="mobile-sub" href="../national.html">National Analysis</a>
+    <a class="mobile-sub" href="../regions.html">Regional Analysis</a>
+    <a class="mobile-sub" href="../sectors.html">Sectoral Analysis</a>
+    <a class="mobile-sub" href="../organizations.html">Organizational Analysis</a>
+    <a class="mobile-sub" href="../benchmark.html">European Benchmark</a>
+
+    <a href="../results.html">Results</a>
+    <a href="../publications.html">Publications</a>
+    <a href="../team.html">Team</a>
+
+</div>
+</header>
+
+<main id="main-content">
+
+<!-- 01. PROJECT OVERVIEW -->
+
+<section class="hero" aria-labelledby="home-title">
+
+<div class="container hero-inner">
+
+    <div>
+
+        <p class="hero-eyebrow">
+            Research Project No. 6/2024 · UNWE · 2024–2026
+        </p>
+
+        <h1 id="home-title">
+            Digital Competitiveness of the Socio-Economic System of Bulgaria
+        </h1>
+
+        <p class="hero-lead">
+            From digital resources and human capital to measurable economic and societal outcomes.
+        </p>
+
+        <div class="hero-actions">
+            <a class="btn btn-primary" href="#analysis">Data &amp; Analysis</a>
+            <a class="btn btn-secondary" href="../results.html">Key Findings</a>
+        </div>
+
+    </div>
+
+    <aside class="project-card" aria-label="The project in numbers">
+
+        <h2 class="project-card-label">The Project in Numbers</h2>
+
+        <div class="project-facts">
+
+            <div class="project-fact">
+                <strong>4</strong>
+                <span>levels of analysis</span>
+            </div>
+
+            <div class="project-fact">
+                <strong>5</strong>
+                <span>research areas</span>
+            </div>
+
+            <div class="project-fact">
+                <strong>21</strong>
+                <span>economic activities (A*21)</span>
+            </div>
+
+            <div class="project-fact">
+                <strong>EU-27</strong>
+                <span>European comparison</span>
+            </div>
+
+            <div class="project-fact">
+                <strong>5,125</strong>
+                <span>empirical observations*</span>
+            </div>
+
+            <div class="project-fact">
+                <strong>25</strong>
+                <span>research outputs</span>
+            </div>
+
+        </div>
+
+        <p class="project-note">
+            * Total observations from three separate studies: education (4,206), healthcare (286) and business (633); these do not constitute a single sample.
+        </p>
+
+    </aside>
+
+</div>
+</section>
+
+<!-- 02. CONCEPTUAL FRAMEWORK -->
+
+<section class="standard-section" aria-labelledby="concept-title">
+<div class="container">
+
+    <div class="section-heading">
+        <div>
+            <p class="section-label">Conceptual Framework</p>
+            <h2 class="section-title" id="concept-title">From Resources to Competitiveness</h2>
+        </div>
+
+        <a class="section-link" href="../methodology.html">Methodological Framework →</a>
+    </div>
+
+    <p class="section-description">
+        The availability of technology is a prerequisite. Competitiveness depends on the system's ability to use technology effectively and achieve sustainable outcomes.
+    </p>
+
+    <div class="concept-chain">
+
+        <article class="concept-step">
+            <span class="concept-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false">
+                    <rect x="3" y="4" width="18" height="13" rx="2"/>
+                    <path d="M8 21h8m-4-4v4M7 8h10m-10 4h7"/>
+                </svg>
+            </span>
+            <div>
+                <h3>Digital Resources</h3>
+                <p>Technology, infrastructure, investment</p>
+            </div>
+        </article>
+
+        <article class="concept-step">
+            <span class="concept-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false">
+                    <circle cx="12" cy="7" r="4"/>
+                    <path d="M4 21v-2a8 8 0 0 1 16 0v2"/>
+                </svg>
+            </span>
+            <div>
+                <h3>Digital Capabilities</h3>
+                <p>Skills, competencies, capacity</p>
+            </div>
+        </article>
+
+        <article class="concept-step">
+            <span class="concept-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false">
+                    <rect x="8" y="2" width="8" height="6" rx="1"/>
+                    <rect x="2" y="16" width="8" height="6" rx="1"/>
+                    <rect x="14" y="16" width="8" height="6" rx="1"/>
+                    <path d="M12 8v4H6v4m6-4h6v4"/>
+                </svg>
+            </span>
+            <div>
+                <h3>Effective Use</h3>
+                <p>Integration into processes and decisions</p>
+            </div>
+        </article>
+
+        <article class="concept-step">
+            <span class="concept-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false">
+                    <path d="M3 3v18h18M7 16l5-6 4 3 5-7m-5 0h5v5"/>
+                </svg>
+            </span>
+            <div>
+                <h3>Outcomes</h3>
+                <p>Efficiency, quality, innovation</p>
+            </div>
+        </article>
+
+        <article class="concept-step">
+            <span class="concept-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false">
+                    <circle cx="12" cy="12" r="9"/>
+                    <circle cx="12" cy="12" r="5"/>
+                    <circle cx="12" cy="12" r="1"/>
+                </svg>
+            </span>
+            <div>
+                <h3>Competitiveness</h3>
+                <p>Capacity for sustainable transformation</p>
+            </div>
+        </article>
+
+    </div>
+
+</div>
+</section>
+
+<!-- 03. ANALYTICAL ARCHITECTURE -->
+
+<section class="standard-section section-alt" id="analysis" aria-labelledby="analysis-title">
+<div class="container">
+
+    <div class="section-heading">
+        <div>
+            <p class="section-label">Analytical Architecture</p>
+            <h2 class="section-title" id="analysis-title">Four Levels of Analysis</h2>
+        </div>
+
+        <a class="section-link" href="../data-indices.html">Data and Indicators →</a>
+    </div>
+
+    <div class="levels-grid">
+
+        <a class="level-card" href="../national.html">
+            <div class="level-top">
+                <span class="level-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" focusable="false">
+                        <path d="m3 9 9-6 9 6H3zm2 3v7m5-7v7m4-7v7m5-7v7M3 21h18"/>
+                    </svg>
+                </span>
+                <span class="level-number">01 / NATIONAL</span>
+            </div>
+            <h3>National</h3>
+            <p>Digital readiness, human capital and the institutional environment.</p>
+            <span class="level-link">National Analysis →</span>
+        </a>
+
+        <a class="level-card" href="../regions.html">
+            <div class="level-top">
+                <span class="level-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" focusable="false">
+                        <path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3V6zm6-3v15m6-12v15"/>
+                    </svg>
+                </span>
+                <span class="level-number">02 / REGIONAL</span>
+            </div>
+            <h3>Regional</h3>
+            <p>Territorial disparities in education and healthcare.</p>
+            <span class="level-link">Regional Analysis →</span>
+        </a>
+
+        <a class="level-card" href="../sectors.html">
+            <div class="level-top">
+                <span class="level-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" focusable="false">
+                        <path d="M3 3v18h18M7 17v-6m5 6V7m5 10V4"/>
+                    </svg>
+                </span>
+                <span class="level-number">03 / SECTORAL</span>
+            </div>
+            <h3>Sectoral</h3>
+            <p>Interactive analysis of 21 economic activities and 29 indicators.</p>
+            <span class="level-link">Sectoral Analysis →</span>
+        </a>
+
+        <a class="level-card" href="../organizations.html">
+            <div class="level-top">
+                <span class="level-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" focusable="false">
+                        <rect x="3" y="3" width="8" height="8" rx="1"/>
+                        <rect x="13" y="13" width="8" height="8" rx="1"/>
+                        <path d="M15 5h4v4M19 5l-6 6M5 15v4h4m-4 0 6-6"/>
+                    </svg>
+                </span>
+                <span class="level-number">04 / ORGANIZATIONAL</span>
+            </div>
+            <h3>Organizational</h3>
+            <p>Digital maturity, investment, managerial capabilities and outcomes.</p>
+            <span class="level-link">Organizational Analysis →</span>
+        </a>
+
+    </div>
+
+    <a class="europe-strip" href="../benchmark.html">
+
+        <span class="eu-tag">EU-27</span>
+
+        <div class="europe-strip-copy">
+            <strong>European Comparative Dimension</strong>
+            <span>National and sectoral comparisons of Bulgaria with EU Member States.</span>
+        </div>
+
+        <span class="level-link">European Benchmark →</span>
+
+    </a>
+
+    <p class="research-topics">
+        <strong>Research areas:</strong>
+        education · healthcare · business and industry · public administration · civil society.
+        <a class="section-link" href="../about.html" style="margin-top:0">About the Project →</a>
+    </p>
+
+</div>
+</section>
+
+<!-- 04. KEY EMPIRICAL FINDINGS -->
+
+<section class="standard-section results-section" aria-labelledby="results-title">
+<div class="container">
+
+    <div class="section-heading">
+        <div>
+            <p class="section-label">Selected Empirical Findings</p>
+            <h2 class="section-title" id="results-title">What Did We Find?</h2>
+        </div>
+        <a class="section-link" href="../results.html">All Results →</a>
+    </div>
+
+    <div class="findings-grid">
+
+        <article class="finding">
+            <p class="finding-label">Education</p>
+            <strong class="finding-value">p = 0.033</strong>
+            <h3>Significant Regional Differences</h3>
+            <p>
+                The South-West region has the highest RDRI value (0.8791), while the South-East region has the lowest (0.7921).
+            </p>
+            <a class="section-link" href="../regions.html">Regional Analysis →</a>
+        </article>
+
+        <article class="finding">
+            <p class="finding-label">Healthcare</p>
+            <strong class="finding-value">p = 0.122</strong>
+            <h3>A Different Role of the Territorial Factor</h3>
+            <p>
+                No statistically significant overall difference was found between the territorial groups examined.
+            </p>
+            <a class="section-link" href="../regions.html">Regional Analysis →</a>
+        </article>
+
+        <article class="finding">
+            <p class="finding-label">Business</p>
+            <strong class="finding-value">β = 0.264</strong>
+            <h3>Strategic Integration Matters</h3>
+            <p>
+                The strategic integration of technology is positively associated with innovation performance (p &lt; 0.001).
+            </p>
+            <a class="section-link" href="../organizations.html">Organizational Analysis →</a>
+        </article>
+
+    </div>
+
+    <p class="results-note">
+        The findings originate from separate empirical studies. Statistical associations do not establish causal relationships.
+    </p>
+
+    <div class="publication-line">
+        <p>
+            <strong>25 research outputs:</strong>
+            17 published · 1 accepted · 7 intended for publication (as of December 2026).
+        </p>
+        <a class="section-link" href="../publications.html">Publications →</a>
+    </div>
+
+</div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+<div class="container">
+
+    <div class="footer-grid">
+
+        <div class="footer-project">
+            <strong>University of National and World Economy</strong>
+            <p>
+                Research Project No. 6/2024<br>
+                Digital Competitiveness of the Socio-Economic System of Bulgaria
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="../about.html">About the Project</a>
+            <a href="../methodology.html">Methodology</a>
+            <a href="../data-indices.html">Data and Indicators</a>
+            <a href="../national.html">National Analysis</a>
+            <a href="../regions.html">Regional Analysis</a>
+            <a href="../sectors.html">Sectoral Analysis</a>
+            <a href="../organizations.html">Organizational Analysis</a>
+            <a href="../benchmark.html">European Benchmark</a>
+            <a href="../results.html">Results</a>
+            <a href="../publications.html">Publications</a>
+            <a href="../team.html">Team</a>
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        © 2026 Digital Competitiveness of the Socio-Economic System of Bulgaria
+    </div>
+
+</div>
+</footer>
+
+<script>
+(function() {
+
+    const mobileToggle = document.getElementById("mobileToggle");
+    const mobileMenu = document.getElementById("mobileMenu");
+
+    function closeMenu() {
+        mobileMenu.style.display = "none";
+        mobileToggle.setAttribute("aria-expanded", "false");
+    }
+
+    mobileToggle.addEventListener("click", function() {
+
+        const isOpen = mobileMenu.style.display === "block";
+
+        mobileMenu.style.display = isOpen ? "none" : "block";
+
+        mobileToggle.setAttribute("aria-expanded", String(!isOpen));
+
+    });
+
+    mobileMenu.querySelectorAll("a").forEach(function(link) {
+        link.addEventListener("click", closeMenu);
+    });
+
+    window.addEventListener("resize", function() {
+        if (window.innerWidth > 1200) {
+            closeMenu();
+        }
+    });
+
+})();
+</script>
+
+</body>
+</html>
+
