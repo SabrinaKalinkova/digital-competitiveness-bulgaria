@@ -1,0 +1,2506 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>
+    Team | Digital Competitiveness of Bulgaria
+  </title>
+<meta content="Research team of Project No. 6/2024, Digital Competitiveness of the Socio-Economic System of Bulgaria." name="description"/>
+<style>
+
+    :root {
+
+      --navy: #102b4c;
+      --navy-dark: #081f38;
+
+      --blue: #2457c5;
+      --cyan: #28a9c7;
+      --turquoise: #01c9bc;
+
+      --text: #213247;
+      --muted: #64768a;
+
+      --white: #ffffff;
+      --background: #f5f8fb;
+      --soft: #eef5f9;
+
+      --border: #dce7ef;
+
+      --shadow:
+        0 14px 40px
+        rgba(16, 43, 76, 0.08);
+
+      --max-width: 1260px;
+
+    }
+
+
+    * {
+
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+
+    }
+
+
+    html {
+
+      scroll-behavior: smooth;
+
+    }
+
+
+    body {
+
+      font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+
+      color: var(--text);
+
+      background: white;
+
+      line-height: 1.6;
+
+    }
+
+
+    a {
+
+      color: inherit;
+      text-decoration: none;
+
+    }
+
+
+    button {
+
+      font: inherit;
+
+    }
+
+
+    .container {
+
+      width: min(
+        92%,
+        var(--max-width)
+      );
+
+      margin-inline: auto;
+
+    }
+
+
+    /* =========================================================
+       HEADER
+    ========================================================= */
+
+
+    header {
+
+      position: sticky;
+      top: 0;
+
+      z-index: 1000;
+
+      background:
+        rgba(255, 255, 255, 0.97);
+
+      border-bottom:
+        1px solid var(--border);
+
+      backdrop-filter:
+        blur(12px);
+
+    }
+
+
+    .navbar {
+
+      min-height: 82px;
+
+      display: flex;
+
+      align-items: center;
+      justify-content: space-between;
+
+      gap: 24px;
+
+    }
+
+
+    .brand {
+
+      display: flex;
+
+      align-items: center;
+
+      gap: 13px;
+
+      flex-shrink: 0;
+
+    }
+
+
+    .logo-mark {
+
+      display: flex;
+
+      align-items: flex-end;
+
+      gap: 4px;
+
+      height: 42px;
+
+    }
+
+
+    .logo-mark span {
+
+      display: block;
+
+      width: 9px;
+
+      border-radius:
+        3px 3px 0 0;
+
+    }
+
+
+    .logo-mark span:nth-child(1) {
+
+      height: 15px;
+      background: #7fd9e6;
+
+    }
+
+
+    .logo-mark span:nth-child(2) {
+
+      height: 23px;
+      background: #46bfd3;
+
+    }
+
+
+    .logo-mark span:nth-child(3) {
+
+      height: 31px;
+      background: #2499c2;
+
+    }
+
+
+    .logo-mark span:nth-child(4) {
+
+      height: 41px;
+      background: #1557a0;
+
+    }
+
+
+    .brand-text strong {
+
+      display: block;
+
+      color: var(--navy);
+
+      font-size: 16px;
+
+      line-height: 1.02;
+
+      text-transform: uppercase;
+
+    }
+
+
+    .brand-text small {
+
+      display: block;
+
+      margin-top: 5px;
+
+      color: var(--muted);
+
+      font-size: 10px;
+
+      white-space: nowrap;
+
+    }
+
+
+    .desktop-nav {
+
+      display: flex;
+
+      align-items: center;
+
+      gap: 20px;
+
+      color: #34475a;
+
+      font-size: 13px;
+
+      font-weight: 700;
+
+    }
+
+
+    .desktop-nav > a {
+
+      padding:
+        31px 0 25px;
+
+      border-bottom:
+        3px solid transparent;
+
+      transition:
+        0.2s ease;
+
+    }
+
+
+    .desktop-nav > a:hover,
+    .desktop-nav > a.active {
+
+      color: var(--blue);
+
+      border-bottom-color:
+        var(--turquoise);
+
+    }
+
+
+    /* =========================================================
+       DROPDOWN
+    ========================================================= */
+
+
+    .nav-dropdown {
+
+      position: relative;
+
+    }
+
+
+    .nav-dropdown > button {
+
+      min-height: 82px;
+
+      display: flex;
+
+      align-items: center;
+
+      gap: 6px;
+
+      border: 0;
+
+      border-bottom:
+        3px solid transparent;
+
+      background: transparent;
+
+      color: #34475a;
+
+      font-size: 13px;
+
+      font-weight: 700;
+
+      cursor: pointer;
+
+    }
+
+
+    .nav-dropdown > button:hover,
+    .nav-dropdown:focus-within > button {
+
+      color: var(--blue);
+
+      border-bottom-color:
+        var(--turquoise);
+
+    }
+
+
+    .dropdown-arrow {
+
+      font-size: 9px;
+
+      transition:
+        transform 0.2s ease;
+
+    }
+
+
+    .nav-dropdown:hover .dropdown-arrow,
+    .nav-dropdown:focus-within .dropdown-arrow {
+
+      transform:
+        rotate(180deg);
+
+    }
+
+
+    .dropdown-menu {
+
+      position: absolute;
+
+      top: calc(100% - 1px);
+      left: 50%;
+
+      width: 245px;
+
+      padding: 9px;
+
+      border:
+        1px solid var(--border);
+
+      border-radius: 14px;
+
+      background: white;
+
+      box-shadow:
+        0 18px 50px
+        rgba(16, 43, 76, 0.13);
+
+      opacity: 0;
+
+      visibility: hidden;
+
+      pointer-events: none;
+
+      transform:
+        translateX(-50%)
+        translateY(8px);
+
+      transition:
+        0.18s ease;
+
+    }
+
+
+    .nav-dropdown:hover .dropdown-menu,
+    .nav-dropdown:focus-within .dropdown-menu {
+
+      opacity: 1;
+
+      visibility: visible;
+
+      pointer-events: auto;
+
+      transform:
+        translateX(-50%)
+        translateY(0);
+
+    }
+
+
+    .dropdown-menu a {
+
+      display: block;
+
+      padding:
+        11px 13px;
+
+      border-radius: 9px;
+
+      color: #435568;
+
+      font-size: 12px;
+
+      font-weight: 700;
+
+    }
+
+
+    .dropdown-menu a:hover {
+
+      color: var(--blue);
+
+      background:
+        #f2f7fb;
+
+    }
+
+
+    .language {
+
+      color: var(--blue);
+
+      font-size: 12px;
+
+      font-weight: 700;
+
+      white-space: nowrap;
+
+    }
+
+
+    /* =========================================================
+       MOBILE
+    ========================================================= */
+
+
+    .mobile-toggle {
+
+      display: none;
+
+      width: 42px;
+      height: 42px;
+
+      border:
+        1px solid var(--border);
+
+      border-radius: 8px;
+
+      background: white;
+
+      color: var(--navy);
+
+      cursor: pointer;
+
+      font-size: 20px;
+
+    }
+
+
+    .mobile-menu {
+
+      display: none;
+
+      padding:
+        12px 4% 18px;
+
+      border-top:
+        1px solid var(--border);
+
+      background: white;
+
+    }
+
+
+    .mobile-menu a {
+
+      display: block;
+
+      padding:
+        11px 0;
+
+      border-bottom:
+        1px solid #edf2f5;
+
+      color: var(--navy);
+
+      font-size: 14px;
+
+      font-weight: 700;
+
+    }
+
+
+    .mobile-menu a.active {
+
+      color: var(--blue);
+
+    }
+
+
+    .mobile-group-label {
+
+      padding:
+        15px 0 5px;
+
+      color: var(--cyan);
+
+      font-size: 10px;
+
+      font-weight: 800;
+
+      letter-spacing:
+        1.2px;
+
+      text-transform: uppercase;
+
+    }
+
+
+    .mobile-menu .mobile-sub {
+
+      padding-left: 17px;
+
+      color: #51677a;
+
+      font-size: 13px;
+
+    }
+
+
+    /* =========================================================
+       HERO
+    ========================================================= */
+
+
+    .page-hero {
+
+      position: relative;
+
+      overflow: hidden;
+
+      color: white;
+
+      background:
+
+        radial-gradient(
+          circle at 82% 35%,
+          rgba(1, 201, 188, 0.18),
+          transparent 26%
+        ),
+
+        linear-gradient(
+          116deg,
+          #081f38 0%,
+          #102f51 60%,
+          #145b7d 100%
+        );
+
+    }
+
+
+    .page-hero::before {
+
+      content: "";
+
+      position: absolute;
+
+      inset: 0;
+
+      background-image:
+
+        linear-gradient(
+          rgba(82, 215, 226, 0.045) 1px,
+          transparent 1px
+        ),
+
+        linear-gradient(
+          90deg,
+          rgba(82, 215, 226, 0.045) 1px,
+          transparent 1px
+        );
+
+      background-size:
+        62px 62px;
+
+    }
+
+
+    .page-hero-inner {
+
+      position: relative;
+
+      z-index: 1;
+
+      min-height: 440px;
+
+      display: grid;
+
+      grid-template-columns:
+        1.15fr 0.85fr;
+
+      gap: 70px;
+
+      align-items: center;
+
+      padding:
+        75px 0;
+
+    }
+
+
+    .hero-eyebrow {
+
+      margin-bottom: 18px;
+
+      color: #86e3e8;
+
+      font-size: 11px;
+
+      font-weight: 800;
+
+      letter-spacing:
+        1.9px;
+
+      text-transform: uppercase;
+
+    }
+
+
+    .page-hero h1 {
+
+      margin-bottom: 20px;
+
+      font-size:
+        clamp(
+          45px,
+          5vw,
+          66px
+        );
+
+      line-height: 1.03;
+
+      letter-spacing:
+        -2px;
+
+    }
+
+
+    .hero-description {
+
+      max-width: 720px;
+
+      color: #d4e6ee;
+
+      font-size: 17px;
+
+      line-height: 1.72;
+
+    }
+
+
+    .hero-panel {
+
+      padding: 30px;
+
+      border:
+        1px solid
+        rgba(255, 255, 255, 0.14);
+
+      border-radius: 18px;
+
+      background:
+        rgba(255, 255, 255, 0.045);
+
+    }
+
+
+    .hero-panel-label {
+
+      margin-bottom: 15px;
+
+      color: #82e1e6;
+
+      font-size: 9px;
+
+      font-weight: 800;
+
+      letter-spacing:
+        1.4px;
+
+      text-transform: uppercase;
+
+    }
+
+
+    .hero-panel strong {
+
+      display: block;
+
+      color: white;
+
+      font-size: 48px;
+
+      line-height: 1;
+
+    }
+
+
+    .hero-panel p {
+
+      margin-top: 13px;
+
+      color: #c4dce5;
+
+      font-size: 11px;
+
+      line-height: 1.65;
+
+    }
+
+
+    /* =========================================================
+       GENERAL
+    ========================================================= */
+
+
+    .standard-section {
+
+      padding:
+        82px 0;
+
+    }
+
+
+    .section-alt {
+
+      background:
+        var(--background);
+
+    }
+
+
+    .section-label {
+
+      margin-bottom: 10px;
+
+      color: var(--cyan);
+
+      font-size: 10px;
+
+      font-weight: 800;
+
+      text-transform: uppercase;
+
+      letter-spacing:
+        1.8px;
+
+    }
+
+
+    .section-title {
+
+      color: var(--navy);
+
+      font-size:
+        clamp(
+          29px,
+          3.2vw,
+          42px
+        );
+
+      line-height: 1.13;
+
+      letter-spacing:
+        -0.9px;
+
+    }
+
+
+    .section-description {
+
+      max-width: 900px;
+
+      margin-top: 17px;
+
+      color: var(--muted);
+
+      font-size: 15px;
+
+      line-height: 1.75;
+
+    }
+
+
+    /* =========================================================
+       PROJECT LEADER
+    ========================================================= */
+
+
+    .leader-card {
+
+      display: grid;
+
+      grid-template-columns:
+        285px 1fr;
+
+      gap: 40px;
+
+      margin-top: 40px;
+
+      padding: 34px;
+
+      border:
+        1px solid var(--border);
+
+      border-radius: 20px;
+
+      background: white;
+
+      box-shadow:
+        var(--shadow);
+
+    }
+
+
+    .leader-photo-wrap {
+
+      overflow: hidden;
+
+      min-height: 360px;
+
+      border-radius: 15px;
+
+      background:
+        #eaf2f6;
+
+    }
+
+
+    .leader-photo {
+
+      display: block;
+
+      width: 100%;
+      height: 100%;
+
+      min-height: 360px;
+
+      object-fit: cover;
+
+      object-position: center top;
+
+    }
+
+
+    .leader-label {
+
+      display: inline-flex;
+
+      align-items: center;
+
+      min-height: 27px;
+
+      padding:
+        0 10px;
+
+      margin-bottom: 19px;
+
+      border-radius: 20px;
+
+      background:
+        #eaf6f8;
+
+      color: #37778b;
+
+      font-size: 9px;
+
+      font-weight: 800;
+
+      letter-spacing:
+        0.8px;
+
+      text-transform: uppercase;
+
+    }
+
+
+    .leader-content h2 {
+
+      color: var(--navy);
+
+      font-size: 30px;
+
+      line-height: 1.2;
+
+    }
+
+
+    .leader-position {
+
+      margin-top: 7px;
+
+      color: var(--blue);
+
+      font-size: 13px;
+
+      font-weight: 700;
+
+    }
+
+
+    .leader-institution {
+
+      margin-top: 4px;
+
+      color: var(--muted);
+
+      font-size: 11px;
+
+      line-height: 1.55;
+
+    }
+
+
+    .leader-divider {
+
+      width: 58px;
+      height: 3px;
+
+      margin:
+        22px 0;
+
+      border-radius: 10px;
+
+      background:
+        var(--turquoise);
+
+    }
+
+
+    .leader-bio {
+
+      max-width: 780px;
+
+      color: #536b7c;
+
+      font-size: 12px;
+
+      line-height: 1.72;
+
+    }
+
+
+    .info-block {
+
+      margin-top: 25px;
+
+    }
+
+
+    .info-block h3 {
+
+      margin-bottom: 10px;
+
+      color: var(--navy);
+
+      font-size: 12px;
+
+      text-transform: uppercase;
+
+      letter-spacing:
+        0.6px;
+
+    }
+
+
+    .tags {
+
+      display: flex;
+
+      flex-wrap: wrap;
+
+      gap: 7px;
+
+    }
+
+
+    .tag {
+
+      padding:
+        6px 9px;
+
+      border:
+        1px solid #dce7ec;
+
+      border-radius: 20px;
+
+      color: #587181;
+
+      background:
+        #fbfdfe;
+
+      font-size: 9px;
+
+      font-weight: 700;
+
+    }
+
+
+    .leader-links {
+
+      display: flex;
+
+      flex-wrap: wrap;
+
+      gap: 8px;
+
+      margin-top: 20px;
+
+    }
+
+
+    .profile-link {
+
+      display: inline-flex;
+
+      align-items: center;
+      justify-content: center;
+
+      min-height: 36px;
+
+      padding:
+        0 13px;
+
+      border:
+        1px solid var(--border);
+
+      border-radius: 8px;
+
+      color: var(--blue);
+
+      background: white;
+
+      font-size: 9px;
+
+      font-weight: 800;
+
+      transition:
+        0.2s ease;
+
+    }
+
+
+    .profile-link:hover {
+
+      border-color:
+        #b8d8e4;
+
+      background:
+        #f4fafc;
+
+      color:
+        #1748a7;
+
+    }
+
+
+    /* =========================================================
+       TEAM MEMBERS
+    ========================================================= */
+
+
+    .team-grid {
+
+      display: grid;
+
+      grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+      gap: 20px;
+
+      margin-top: 40px;
+
+      align-items: stretch;
+
+    }
+
+
+    .team-card {
+
+      display: grid;
+
+      grid-template-columns:
+        122px 1fr;
+
+      gap: 23px;
+
+      min-width: 0;
+
+      padding: 27px;
+
+      border:
+        1px solid var(--border);
+
+      border-radius: 17px;
+
+      background: white;
+
+      box-shadow:
+        0 8px 24px
+        rgba(16, 43, 76, 0.04);
+
+    }
+
+
+    .member-content {
+
+      display: flex;
+
+      flex-direction: column;
+
+      height: 100%;
+
+      min-width: 0;
+
+    }
+
+
+    .member-photo {
+
+      width: 122px;
+      height: 145px;
+
+      overflow: hidden;
+
+      border-radius: 12px;
+
+      background:
+        linear-gradient(
+          145deg,
+          #eaf4f7,
+          #dceaf0
+        );
+
+    }
+
+
+    .member-photo img {
+
+      width: 100%;
+      height: 100%;
+
+      display: block;
+
+      object-fit: cover;
+
+      object-position: center top;
+
+    }
+
+
+    .placeholder-photo {
+
+      display: flex;
+
+      flex-direction: column;
+
+      align-items: center;
+      justify-content: center;
+
+      gap: 7px;
+
+      color: #2f7591;
+
+      background:
+        linear-gradient(
+          145deg,
+          #edf7f9,
+          #dcecf2
+        );
+
+    }
+
+
+    .placeholder-photo strong {
+
+      font-size: 24px;
+
+      line-height: 1;
+
+    }
+
+
+    .placeholder-photo span {
+
+      color: #7894a3;
+
+      font-size: 7px;
+
+      font-weight: 800;
+
+      letter-spacing:
+        1px;
+
+      text-transform: uppercase;
+
+    }
+
+
+    .member-role {
+
+      margin-bottom: 8px;
+
+      color: var(--cyan);
+
+      font-size: 8px;
+
+      font-weight: 800;
+
+      letter-spacing:
+        0.9px;
+
+      text-transform: uppercase;
+
+    }
+
+
+    .member-content h3 {
+
+      color: var(--navy);
+
+      font-size: 18px;
+
+      line-height: 1.3;
+
+    }
+
+
+    .member-position {
+
+      margin-top: 6px;
+
+      color: var(--blue);
+
+      font-size: 10px;
+
+      font-weight: 700;
+
+    }
+
+
+    .member-institution {
+
+      margin-top: 4px;
+
+      color: #7a8d9b;
+
+      font-size: 9px;
+
+      line-height: 1.55;
+
+    }
+
+
+    .member-description {
+
+      margin-top: 14px;
+
+      color: var(--muted);
+
+      font-size: 10px;
+
+      line-height: 1.65;
+
+    }
+
+
+    .member-focus {
+
+      margin-top: 15px;
+
+      color: #526b7c;
+
+      font-size: 9px;
+
+      line-height: 1.62;
+
+    }
+
+
+    .member-focus strong {
+
+      color: var(--navy);
+
+    }
+
+
+    /* Бутоните застават на едно ниво
+       в картите от един и същи ред */
+
+    .member-links {
+
+      display: flex;
+
+      flex-wrap: wrap;
+
+      gap: 8px;
+
+      margin-top: auto;
+
+      padding-top: 20px;
+
+    }
+
+
+    /* =========================================================
+       YOUNG RESEARCHER
+    ========================================================= */
+
+
+    .team-card.young-researcher {
+
+      grid-column:
+        1 / -1;
+
+      width: 62%;
+
+      justify-self: center;
+
+      grid-template-columns:
+        105px 1fr;
+
+      gap: 24px;
+
+      padding:
+        23px 27px;
+
+      align-items: center;
+
+    }
+
+
+    .young-researcher .member-photo {
+
+      width: 105px;
+      height: 118px;
+
+    }
+
+
+    .young-researcher .member-description {
+
+      margin-top: 10px;
+
+    }
+
+
+    .young-researcher .member-focus {
+
+      margin-top: 10px;
+
+    }
+
+
+    /* =========================================================
+       TEAM LOGIC
+    ========================================================= */
+
+
+    .roles-grid {
+
+      display: grid;
+
+      grid-template-columns:
+        repeat(3, 1fr);
+
+      gap: 15px;
+
+      margin-top: 38px;
+
+    }
+
+
+    .role-card {
+
+      min-height: 220px;
+
+      padding: 27px;
+
+      border:
+        1px solid var(--border);
+
+      border-radius: 15px;
+
+      background: white;
+
+    }
+
+
+    .role-number {
+
+      margin-bottom: 25px;
+
+      color: #94cad5;
+
+      font-size: 10px;
+
+      font-weight: 800;
+
+    }
+
+
+    .role-card h3 {
+
+      margin-bottom: 9px;
+
+      color: var(--navy);
+
+      font-size: 17px;
+
+    }
+
+
+    .role-card p {
+
+      color: var(--muted);
+
+      font-size: 11px;
+
+      line-height: 1.65;
+
+    }
+
+
+    /* =========================================================
+       FOOTER
+    ========================================================= */
+
+
+    footer {
+
+      padding:
+        42px 0 24px;
+
+      background:
+        #0b253f;
+
+      color: white;
+
+    }
+
+
+    .footer-grid {
+
+      display: grid;
+
+      grid-template-columns:
+        1.1fr 1fr;
+
+      gap: 55px;
+
+    }
+
+
+    .footer-project strong {
+
+      display: block;
+
+      margin-bottom: 8px;
+
+      font-size: 14px;
+
+    }
+
+
+    .footer-project p {
+
+      max-width: 520px;
+
+      color: #b7cdd8;
+
+      font-size: 11px;
+
+      line-height: 1.65;
+
+    }
+
+
+    .footer-links {
+
+      display: flex;
+
+      flex-wrap: wrap;
+
+      justify-content: flex-end;
+
+      gap:
+        9px 18px;
+
+    }
+
+
+    .footer-links a {
+
+      color: #c3d7df;
+
+      font-size: 11px;
+
+      font-weight: 700;
+
+    }
+
+
+    .footer-links a:hover {
+
+      color: #7ce0e5;
+
+    }
+
+
+    .copyright {
+
+      margin-top: 30px;
+
+      padding-top: 18px;
+
+      border-top:
+        1px solid
+        rgba(255, 255, 255, 0.09);
+
+      color: #829eac;
+
+      font-size: 10px;
+
+    }
+
+
+    /* =========================================================
+       RESPONSIVE
+    ========================================================= */
+
+
+    @media(max-width: 1200px) {
+
+      .desktop-nav,
+      .language {
+
+        display: none;
+
+      }
+
+
+      .mobile-toggle {
+
+        display: block;
+
+      }
+
+    }
+
+
+    @media(max-width: 950px) {
+
+      .page-hero-inner {
+
+        grid-template-columns: 1fr;
+
+      }
+
+
+      .leader-card {
+
+        grid-template-columns:
+          240px 1fr;
+
+        gap: 28px;
+
+      }
+
+
+      .leader-photo-wrap,
+      .leader-photo {
+
+        min-height: 320px;
+
+      }
+
+
+      .team-grid {
+
+        grid-template-columns: 1fr;
+
+      }
+
+
+      .team-card.young-researcher {
+
+        grid-column: auto;
+
+        width: 82%;
+
+        justify-self: center;
+
+      }
+
+
+      .roles-grid {
+
+        grid-template-columns:
+          repeat(2, 1fr);
+
+      }
+
+
+      .footer-grid {
+
+        grid-template-columns: 1fr;
+
+      }
+
+
+      .footer-links {
+
+        justify-content:
+          flex-start;
+
+      }
+
+    }
+
+
+    @media(max-width: 700px) {
+
+      .brand-text small {
+
+        display: none;
+
+      }
+
+
+      .page-hero h1 {
+
+        font-size: 42px;
+
+      }
+
+
+      .leader-card {
+
+        grid-template-columns: 1fr;
+
+        padding: 24px;
+
+      }
+
+
+      .leader-photo-wrap {
+
+        min-height: 0;
+
+        max-width: 300px;
+
+      }
+
+
+      .leader-photo {
+
+        height: auto;
+        min-height: 0;
+
+      }
+
+
+      .team-card {
+
+        grid-template-columns:
+          90px 1fr;
+
+        gap: 17px;
+
+        padding: 20px;
+
+      }
+
+
+      .member-photo {
+
+        width: 90px;
+        height: 108px;
+
+      }
+
+
+      .team-card.young-researcher {
+
+        width: 100%;
+
+        grid-template-columns:
+          90px 1fr;
+
+        gap: 17px;
+
+        padding: 20px;
+
+      }
+
+
+      .young-researcher .member-photo {
+
+        width: 90px;
+        height: 108px;
+
+      }
+
+
+      .roles-grid {
+
+        grid-template-columns: 1fr;
+
+      }
+
+
+      .standard-section {
+
+        padding:
+          62px 0;
+
+      }
+
+    }
+
+  
+    /* Компактно оформление на страницата на научния екип */
+    .page-hero-inner { min-height: 0; padding: 38px 0; gap: 42px; grid-template-columns: 1.65fr 0.85fr; }
+    .hero-eyebrow { margin-bottom: 10px; }
+    .page-hero h1 { font-size: clamp(36px, 4vw, 51px); margin-bottom: 10px; letter-spacing: -1px; }
+    .hero-description { font-size: 15px; line-height: 1.65; }
+    .hero-panel { padding: 20px 24px; }
+    .hero-panel-label { font-size: 11px; margin-bottom: 8px; }
+    .hero-panel strong { font-size: 40px; }
+    .hero-panel p { margin-top: 9px; font-size: 13px; }
+    .standard-section { padding: 38px 0; }
+    .section-label { font-size: 11px; }
+    .section-title { font-size: clamp(25px, 2.5vw, 34px); }
+    .section-description { margin-top: 10px; font-size: 14px; }
+    .leader-card { grid-template-columns: 220px minmax(0,1fr); gap: 28px; padding: 24px; margin-top: 20px; align-items: start; }
+    .leader-photo-wrap { min-height: 0; width: 100%; aspect-ratio: 4 / 5; }
+    .leader-photo { min-height: 0; height: 100%; width: 100%; object-fit: cover; object-position: center top; }
+    .leader-label { margin-bottom: 8px; font-size: 10px; }
+    .leader-content h2 { font-size: 26px; }
+    .leader-institution { font-size: 13px; }
+    .leader-divider { margin: 15px 0; }
+    .leader-bio { max-width: none; font-size: 14px; line-height: 1.6; }
+    .info-block { margin-top: 16px; }
+    .info-block h3 { margin-bottom: 6px; }
+    .tag { font-size: 11px; padding: 4px 9px; }
+    .leader-links { margin-top: 15px; }
+    .profile-link { font-size: 11px; min-height: 34px; }
+    .team-grid { margin-top: 20px; gap: 16px; }
+    .team-card { grid-template-columns: 132px minmax(0,1fr); gap: 19px; padding: 21px; align-items: start; }
+    .member-photo { width: 132px; height: 164px; }
+    .member-role { font-size: 10px; margin-bottom: 6px; }
+    .member-content h3 { font-size: 19px; }
+    .member-position, .member-institution { font-size: 12px; }
+    .member-description, .member-focus { font-size: 13px; line-height: 1.55; margin-top: 10px; }
+    .member-links { padding-top: 12px; }
+    .team-card.young-researcher { width: min(100%, 780px); padding: 20px 24px; align-items: start; }
+    .roles-grid { margin-top: 18px; }
+    .role-card { min-height: 0; padding: 18px; }
+    .role-number { margin-bottom: 6px; }
+    .role-card p { font-size: 13px; }
+    .portrait-wrap { position: relative; }
+    .portrait-initials { position: absolute; inset: 0; display: grid; place-items: center; font-size: 29px; font-weight: 800; color: #38778e; }
+    .portrait-wrap img { position: relative; z-index: 1; background: #eaf2f6; }
+    .portrait-wrap img[hidden] { display: none; }
+    .brand { min-width: 0; }
+    .brand-text { min-width: 0; }
+    .mobile-toggle { flex-shrink: 0; }
+    .profile-link:focus-visible, .mobile-toggle:focus-visible, a:focus-visible { outline: 2px solid #2499c2; outline-offset: 3px; }
+    @media (max-width: 950px) {
+      .page-hero-inner { grid-template-columns: 1fr 0.65fr; gap: 20px; }
+      .leader-card { grid-template-columns: 180px minmax(0,1fr); gap: 20px; }
+      .team-card.young-researcher { width: 100%; }
+    }
+    @media (max-width: 700px) {
+      .navbar { gap: 10px; min-height: 68px; }
+      .brand { gap: 8px; flex-shrink: 1; }
+      .brand-text strong { font-size: clamp(10px, 3.2vw, 14px); }
+      .logo-mark { flex-shrink: 0; }
+      .logo-mark span { width: 6px; }
+      .page-hero-inner { grid-template-columns: 1fr; padding: 25px 0; gap: 16px; }
+      .hero-panel { padding: 16px; }
+      .standard-section { padding: 26px 0; }
+      .leader-card { grid-template-columns: 1fr; padding: 18px; }
+      .leader-photo-wrap { max-width: 180px; }
+      .leader-content h2 { font-size: 23px; }
+      .team-card, .team-card.young-researcher { grid-template-columns: 90px minmax(0,1fr); gap: 14px; padding: 15px; }
+      .member-photo, .young-researcher .member-photo { width: 90px; height: 112px; }
+      .member-content h3 { font-size: 17px; }
+      .member-institution, .member-description, .member-focus { overflow-wrap: anywhere; }
+      .footer-grid { gap: 20px; }
+    }
+    @media (max-width: 390px) {
+      .team-card, .team-card.young-researcher { grid-template-columns: 1fr; }
+    }
+
+  </style>
+<link href="https://sabrinakalinkova.github.io/digital-competitiveness-bulgaria/team.html" hreflang="bg" rel="alternate"/><link href="https://sabrinakalinkova.github.io/digital-competitiveness-bulgaria/en/team.html" hreflang="en" rel="alternate"/><link href="https://sabrinakalinkova.github.io/digital-competitiveness-bulgaria/en/team.html" rel="canonical"/><style id="bilingual-language-style">
+.language {display:flex !important;align-items:center;gap:4px;flex-shrink:0;white-space:nowrap;font-size:12px;font-weight:700;}
+.language a {display:inline-flex;align-items:center;justify-content:center;padding:5px 8px;border-radius:5px;color:var(--muted);text-decoration:none;}
+.language a:hover {background:#eef5f9;color:var(--blue);}
+.language a[aria-current="page"] {background:var(--navy);color:white;}
+@media(max-width:1200px){.language{margin-left:auto}.mobile-menu{max-height:calc(100dvh - 82px);overflow:auto}}
+@media(max-width:700px){.navbar{gap:7px}.brand{min-width:0;flex-shrink:1}.brand-text strong{overflow-wrap:anywhere}.language a{padding:4px}.logo-mark,.mobile-toggle{flex-shrink:0}.mobile-menu{max-height:calc(100dvh - 68px)}}
+</style></head>
+<body>
+<!-- =========================================================
+     HEADER
+========================================================= -->
+<header>
+<div class="container navbar">
+<a aria-label="Home" class="brand" href="index.html">
+<div aria-hidden="true" class="logo-mark">
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+</div>
+<div class="brand-text">
+<strong>
+          Digital<br/>
+          Competitiveness
+        </strong>
+<small>
+          of Bulgaria's socio-economic system
+        </small>
+</div>
+</a>
+<nav aria-label="Main navigation" class="desktop-nav">
+<a href="index.html">
+        Home
+      </a>
+<a href="about.html">
+        About the Project
+      </a>
+<a href="methodology.html">
+        Methodology
+      </a>
+<div class="nav-dropdown">
+<button aria-haspopup="true" type="button">
+
+          Data &amp; Analysis
+
+          <span class="dropdown-arrow">
+            ▼
+          </span>
+</button>
+<div class="dropdown-menu">
+<a href="data-indices.html">
+            Data and Indicators
+          </a>
+<a href="national.html">
+            National Analysis
+          </a>
+<a href="regions.html">
+            Regional Analysis
+          </a>
+<a href="sectors.html">
+            Sectoral Analysis
+          </a>
+<a href="organizations.html">
+            Organizational Analysis
+          </a>
+<a href="benchmark.html">
+            European Benchmark
+          </a>
+</div>
+</div>
+<a href="results.html">
+        Results
+      </a>
+<a href="publications.html">
+        Publications
+      </a>
+<a aria-current="page" class="active" href="team.html">
+        Team
+      </a>
+</nav>
+<div aria-label="Language" class="language" role="group"><a aria-label="Български" href="https://sabrinakalinkova.github.io/digital-competitiveness-bulgaria/team.html" hreflang="bg" lang="bg">BG</a><span aria-hidden="true">|</span><a aria-current="page" aria-label="English" href="https://sabrinakalinkova.github.io/digital-competitiveness-bulgaria/en/team.html" hreflang="en" lang="en">EN</a></div>
+<button aria-controls="mobileMenu" aria-expanded="false" aria-label="Open menu" class="mobile-toggle" id="mobileToggle" type="button">
+      ☰
+    </button>
+</div>
+<div class="mobile-menu" id="mobileMenu">
+<a href="index.html">
+      Home
+    </a>
+<a href="about.html">
+      About the Project
+    </a>
+<a href="methodology.html">
+      Methodology
+    </a>
+<div class="mobile-group-label">
+      Data &amp; Analysis
+    </div>
+<a class="mobile-sub" href="data-indices.html">
+      Data and Indicators
+    </a>
+<a class="mobile-sub" href="national.html">
+      National Analysis
+    </a>
+<a class="mobile-sub" href="regions.html">
+      Regional Analysis
+    </a>
+<a class="mobile-sub" href="sectors.html">
+      Sectoral Analysis
+    </a>
+<a class="mobile-sub" href="organizations.html">
+      Organizational Analysis
+    </a>
+<a class="mobile-sub" href="benchmark.html">
+      European Benchmark
+    </a>
+<a href="results.html">
+      Results
+    </a>
+<a href="publications.html">
+      Publications
+    </a>
+<a aria-current="page" class="active" href="team.html">
+      Team
+    </a>
+</div>
+</header>
+<main>
+<!-- =========================================================
+     HERO
+========================================================= -->
+<section class="page-hero">
+<div class="container page-hero-inner">
+<div>
+<div class="hero-eyebrow">
+        Research Project No. 6/2024
+      </div>
+<h1>
+        Team
+      </h1>
+<p class="hero-description">
+        The project brings together researchers with expertise in strategic planning, digital transformation, economic analysis, human capital, public administration, media, healthcare and competitiveness.
+      </p>
+</div>
+<aside class="hero-panel">
+<div class="hero-panel-label">
+        Project Team
+      </div>
+<strong>
+        6
+      </strong>
+<p>
+        A project leader, four researchers and a student researcher working on interrelated research areas of the project.
+      </p>
+</aside>
+</div>
+</section>
+<!-- =========================================================
+     PROJECT LEADER
+========================================================= -->
+<section class="standard-section">
+<div class="container">
+<div class="section-label">
+      Project Leader
+    </div>
+<h2 class="section-title">
+      Scientific Leadership
+    </h2>
+<div class="leader-card">
+<div class="leader-photo-wrap portrait-wrap">
+<span aria-hidden="true" class="portrait-initials">SK</span>
+<img alt="Chief Assistant Professor Sabrina Kalinkova, PhD" class="leader-photo" data-existing-portrait="true" src="../images/team/sabrina-kalinkova.png"/>
+</div>
+<div class="leader-content">
+<div class="leader-label">
+          Project Leader
+        </div>
+<h2>
+          Chief Assistant Professor Sabrina Kalinkova, PhD
+        </h2>
+<div class="leader-position">
+          Chief Assistant Professor
+        </div>
+<div class="leader-institution">
+          University of National and World Economy
+          <br/>
+          Department of Marketing and Strategic Planning
+        </div>
+<div class="leader-divider"></div>
+<p class="leader-bio">
+          She holds a PhD in Economics. Her research interests include strategic planning, digital transformation, competitiveness, sustainable development and economic policy. Her research focuses on the interaction between technological change, economic structures and the strategic management of socio-economic systems.
+        </p>
+<div class="info-block">
+<h3>
+            Research Interests
+          </h3>
+<div class="tags">
+<span class="tag">
+              Strategic Planning
+            </span>
+<span class="tag">
+              Digital Transformation
+            </span>
+<span class="tag">
+              Competitiveness
+            </span>
+<span class="tag">
+              Sustainable Development
+            </span>
+<span class="tag">
+              Economic Policy
+            </span>
+</div>
+</div>
+<div class="info-block">
+<h3>
+            Contribution to the Project
+          </h3>
+<p class="leader-bio">
+            Scientific leadership and coordination of the overall project implementation. Development of the concept of digital competitiveness as a systemic capability and of the overarching methodological framework. Design of the multi-level approach linking national, regional, sectoral and organizational levels, together with the European comparative dimension. Contribution to the development of indicator systems, the structuring and integration of datasets, national and sectoral analysis, enterprise research and the interpretation of empirical findings. Coordination of the individual research areas, synthesis of results within a common analytical framework and formulation of conclusions for strategic planning and managerial decision-making. Contribution to the scientific presentation, publication activities and dissemination of project results.
+          </p>
+</div>
+<div class="leader-links">
+<a class="profile-link" href="https://orcid.org/0000-0001-7984-5441" rel="noopener noreferrer" target="_blank">
+            ORCID
+          </a>
+<a class="profile-link" href="https://www.researchgate.net/profile/Sabrina-Kalinkova/research" rel="noopener noreferrer" target="_blank">
+            ResearchGate
+          </a>
+<a class="profile-link" href="https://www.linkedin.com/in/sabrina-kalinkova-60536518b/" rel="noopener noreferrer" target="_blank">
+            LinkedIn
+          </a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- =========================================================
+     TEAM MEMBERS
+========================================================= -->
+<section class="standard-section section-alt">
+<div class="container">
+<div class="section-label">
+      Team Members
+    </div>
+<h2 class="section-title">
+      Research Team
+    </h2>
+<p class="section-description">
+      The expertise of the team enables digital competitiveness to be examined through its economic, organizational, educational, healthcare, communication and societal dimensions.
+    </p>
+<div class="team-grid">
+<!-- =====================================================
+           VIOLETA TONCHEVA-ZLATKOVA
+      ====================================================== -->
+<article class="team-card">
+<div class="member-photo portrait-wrap">
+<span aria-hidden="true" class="portrait-initials">VT</span>
+<img alt="Chief Assistant Professor Violeta Toncheva-Zlatkova, PhD" data-existing-portrait="true" src="../images/team/violeta-tzlatkova.jpg"/>
+</div>
+<div class="member-content">
+<div class="member-role">
+            Team Member
+          </div>
+<h3>
+            Chief Assistant Professor Violeta Toncheva-Zlatkova, PhD
+          </h3>
+<div class="member-position">
+            Chief Assistant Professor
+          </div>
+<div class="member-institution">
+            University of National and World Economy
+            <br/>
+            Department of Public Administration
+          </div>
+<p class="member-description">
+            Lecturer and researcher with research interests in public administration, social responsibility, volunteering and the digital transformation of societal systems.
+          </p>
+<div class="member-focus">
+<strong>
+              Contribution to the project:
+            </strong>
+
+            design and analysis of the empirical study of digitalization in education, examination of regional differences and digital gaps, and analysis of digital transformation in civil society, volunteering and the use of digital tools for civic participation.
+
+          </div>
+<div class="member-links">
+<a class="profile-link" href="https://orcid.org/0000-0002-8940-8808" rel="noopener noreferrer" target="_blank">
+              ORCID
+            </a>
+<a class="profile-link" href="https://www.researchgate.net/profile/Violeta_Toncheva-Zlatkova" rel="noopener noreferrer" target="_blank">
+              ResearchGate
+            </a>
+<a class="profile-link" href="https://www.linkedin.com/in/violeta-toncheva-zlatkova-phd-3aaa9918/" rel="noopener noreferrer" target="_blank">
+              LinkedIn
+            </a>
+</div>
+</div>
+</article>
+<!-- =====================================================
+           IVAN VALCHANOV
+      ====================================================== -->
+<article class="team-card">
+<div class="member-photo portrait-wrap">
+<span aria-hidden="true" class="portrait-initials">IV</span>
+<img alt="Chief Assistant Professor Ivan Valchanov, PhD" data-existing-portrait="true" src="../images/team/ivan-valchanov.jpg"/>
+</div>
+<div class="member-content">
+<div class="member-role">
+            Team Member
+          </div>
+<h3>
+            Chief Assistant Professor Ivan Valchanov, PhD
+          </h3>
+<div class="member-position">
+            Chief Assistant Professor
+          </div>
+<div class="member-institution">
+            University of National and World Economy
+            <br/>
+            Department of Media and Public Communications
+            <br/>
+            UNESCO Chair on Media and Information Literacy and Cultural Policies for Sustainable Development
+          </div>
+<p class="member-description">
+            Lecturer and researcher with research interests in digital media, communication management, and media and information literacy.
+          </p>
+<div class="member-focus">
+<strong>
+              Contribution to the project:
+            </strong>
+
+            examination of the intersections between digital competitiveness and digital skills, as well as their links to media literacy and media freedom. His interdisciplinary contribution extends the analysis to the communication and societal dimensions of digital transformation.
+
+          </div>
+<div class="member-links">
+<a class="profile-link" href="https://orcid.org/0000-0003-1899-9003" rel="noopener noreferrer" target="_blank">
+              ORCID
+            </a>
+<a class="profile-link" href="https://www.researchgate.net/profile/Ivan-Valchanov" rel="noopener noreferrer" target="_blank">
+              ResearchGate
+            </a>
+<a class="profile-link" href="https://www.linkedin.com/in/ivan-valchanov-0aa63877/" rel="noopener noreferrer" target="_blank">
+              LinkedIn
+            </a>
+</div>
+</div>
+</article>
+<!-- =====================================================
+           KRISTIAN ZHELEV
+      ====================================================== -->
+<article class="team-card">
+<div class="member-photo portrait-wrap">
+<span aria-hidden="true" class="portrait-initials">CZ</span>
+<img alt="Chief Assistant Professor Christian Zhelev, PhD" data-portrait="christian_zhelev" decoding="async" src="../teams/christian_zhelev.jpg"/>
+</div>
+<div class="member-content">
+<div class="member-role">
+            Team Member
+          </div>
+<h3>
+            Chief Assistant Professor Christian Zhelev, PhD
+          </h3>
+<div class="member-position">
+            Chief Assistant Professor
+          </div>
+<div class="member-institution">
+            University of National and World Economy
+            <br/>
+            Department of International Economic Relations and Business
+          </div>
+<p class="member-description">
+            Lecturer and researcher with research interests in international business, international marketing, corporate governance and sustainable development.
+          </p>
+<div class="member-focus">
+<strong>
+              Contribution to the project:
+            </strong>
+
+            contribution to the economic and comparative analysis of digital competitiveness and the interpretation of the international dimensions of digital transformation.
+
+          </div>
+<div class="member-links">
+<a class="profile-link" href="https://www.researchgate.net/profile/Christian-Zhelev" rel="noopener noreferrer" target="_blank">ResearchGate</a>
+<a class="profile-link" href="https://www.linkedin.com/in/christian-zhelev-ph-d-720a4837/" rel="noopener noreferrer" target="_blank">LinkedIn</a>
+</div>
+</div>
+</article>
+<!-- =====================================================
+           HRISTO IVANOV
+      ====================================================== -->
+<article class="team-card">
+<div class="member-photo portrait-wrap">
+<span aria-hidden="true" class="portrait-initials">CI</span>
+<img alt="Chief Assistant Professor Christo Ivanov, PhD" data-portrait="christo_ivanov" decoding="async" src="../teams/christo_ivanov.jpg"/>
+</div>
+<div class="member-content">
+<div class="member-role">
+            Team Member
+          </div>
+<h3>
+            Chief Assistant Professor Christo Ivanov, PhD
+          </h3>
+<div class="member-position">
+            Chief Assistant Professor
+          </div>
+<div class="member-institution">
+            University of National and World Economy
+            <br/>
+            Department of Marketing and Strategic Planning
+          </div>
+<p class="member-description">
+            Lecturer and researcher with research interests in strategic planning, economic analysis, and issues relating to the development and sustainability of the healthcare system.
+          </p>
+<div class="member-focus">
+<strong>
+              Contribution to the project:
+            </strong>
+
+            examination of digital competitiveness in healthcare, the financial sustainability of the system and constraints on the adoption of digital technologies in healthcare organizations. Analysis of the interaction between technological infrastructure, human capital, organizational readiness and digitalization outcomes.
+
+          </div>
+<div class="member-links">
+<a class="profile-link" href="https://orcid.org/0000-0002-0206-7132" rel="noopener noreferrer" target="_blank">ORCID</a>
+<a class="profile-link" href="https://www.linkedin.com/in/christo-ivanov-ph-d-bba901125/" rel="noopener noreferrer" target="_blank">LinkedIn</a>
+</div>
+</div>
+</article>
+<!-- =====================================================
+           PAOLINA PETROVA
+      ====================================================== -->
+<article class="team-card young-researcher">
+<div class="member-photo placeholder-photo">
+<strong>
+            PP
+          </strong>
+<span>
+            Young Researcher
+          </span>
+</div>
+<div class="member-content">
+<div class="member-role">
+            Student Researcher
+          </div>
+<h3>
+            Paolina Milenova Petrova
+          </h3>
+<div class="member-position">
+            Student
+          </div>
+<div class="member-institution">
+            University of National and World Economy
+            <br/>
+            Degree programme in Marketing and Strategic Planning (taught in English)
+          </div>
+<p class="member-description">
+            Participates in the project as a young researcher, supporting the preparation and processing of empirical information.
+          </p>
+<div class="member-focus">
+<strong>
+              Contribution to the project:
+            </strong>
+
+            collection, structuring and processing of data, preparation of analytical materials and support for the research tasks of the project team.
+
+          </div>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- =========================================================
+     RESEARCH COLLABORATION
+========================================================= -->
+<section class="standard-section">
+<div class="container">
+<div class="section-label">
+      Project Activities
+    </div>
+<h2 class="section-title">
+      From Specialized Studies to an Integrated Analytical Outcome
+    </h2>
+<p class="section-description">
+      The work of the team is organized to integrate individual thematic studies into a common analytical framework for the digital competitiveness of the socio-economic system of Bulgaria.
+    </p>
+<div class="roles-grid">
+<article class="role-card">
+<div class="role-number">
+          01
+        </div>
+<h3>
+          Empirical Research
+        </h3>
+<p>
+          Development and application of research instruments, collection, structuring and analysis of primary data across different societal and economic systems.
+        </p>
+</article>
+<article class="role-card">
+<div class="role-number">
+          02
+        </div>
+<h3>
+          Multi-Level Analysis
+        </h3>
+<p>
+          Linking the national, regional, sectoral and organizational levels and placing the findings in a European comparative context.
+        </p>
+</article>
+<article class="role-card">
+<div class="role-number">
+          03
+        </div>
+<h3>
+          Research Outputs
+        </h3>
+<p>
+          Preparation of scientific publications, conference papers, comparative analyses and analytical materials, and public presentation of project findings.
+        </p>
+</article>
+</div>
+</div>
+</section>
+</main>
+<!-- =========================================================
+     FOOTER
+========================================================= -->
+<footer>
+<div class="container">
+<div class="footer-grid">
+<div class="footer-project">
+<strong>
+          University of National and World Economy
+        </strong>
+<p>
+          Research Project No. 6/2024
+          <br/>
+          Digital Competitiveness of the Socio-Economic System of Bulgaria
+        </p>
+</div>
+<div class="footer-links">
+<a href="index.html">
+          Home
+        </a>
+<a href="about.html">
+          About the Project
+        </a>
+<a href="methodology.html">
+          Methodology
+        </a>
+<a href="data-indices.html">
+          Data and Indicators
+        </a>
+<a href="national.html">
+          National Analysis
+        </a>
+<a href="regions.html">
+          Regional Analysis
+        </a>
+<a href="sectors.html">
+          Sectoral Analysis
+        </a>
+<a href="organizations.html">
+          Organizational Analysis
+        </a>
+<a href="benchmark.html">
+          European Benchmark
+        </a>
+<a href="results.html">
+          Results
+        </a>
+<a href="publications.html">
+          Publications
+        </a>
+<a href="team.html">
+          Team
+        </a>
+</div>
+</div>
+<div class="copyright">
+      © 2026 Digital Competitiveness of the Socio-Economic System of Bulgaria
+    </div>
+</div>
+</footer>
+<script>
+
+(function(){
+
+  "use strict";
+
+
+  const mobileToggle =
+    document.getElementById(
+      "mobileToggle"
+    );
+
+
+  const mobileMenu =
+    document.getElementById(
+      "mobileMenu"
+    );
+
+
+  mobileToggle.addEventListener(
+    "click",
+    function(){
+
+      const open =
+        mobileMenu.style.display ===
+        "block";
+
+
+      mobileMenu.style.display =
+        open
+        ? "none"
+        : "block";
+
+
+      mobileToggle.setAttribute(
+        "aria-expanded",
+        String(!open)
+      );
+
+    }
+  );
+
+
+  window.addEventListener(
+    "resize",
+    function(){
+
+      if(
+        window.innerWidth > 1200
+      ){
+
+        mobileMenu.style.display =
+          "none";
+
+
+        mobileToggle.setAttribute(
+          "aria-expanded",
+          "false"
+        );
+
+      }
+
+    }
+  );
+
+
+
+  /* Снимки: поддържаме папка teams и съществуващата images/team. */
+  document.querySelectorAll('img[data-portrait], img[data-existing-portrait]').forEach(function(img) {
+    const stem = img.dataset.portrait;
+    const first = img.getAttribute('src');
+    const candidates = stem ? Array.from(new Set([first,
+      ...['teams','images/team','images/teams','team'].flatMap(function(dir) {
+        return ['jpg','png','jpeg','webp','JPG','PNG','JPEG','WEBP',''].map(function(ext) {
+          return '../' + dir + '/' + stem + (ext ? '.' + ext : '');
+        });
+      })
+    ])) : [first];
+    let index = 0;
+    function nextPhoto() {
+      if (++index < candidates.length) {
+        img.src = candidates[index];
+      } else {
+        img.hidden = true;
+      }
+    }
+    img.addEventListener('error', nextPhoto);
+    img.addEventListener('load', function() { img.hidden = false; });
+    if (img.complete && !img.naturalWidth) nextPhoto();
+  });
+
+  mobileMenu.querySelectorAll('a').forEach(function(link) {
+    link.addEventListener('click', function() {
+      mobileMenu.style.display = 'none';
+      mobileToggle.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+})();
+
+</script>
+<script>(function(){const t=document.getElementById('mobileToggle'),m=document.getElementById('mobileMenu');function label(){t.setAttribute('aria-label',t.getAttribute('aria-expanded')==='true'?'Close menu':'Open menu')}new MutationObserver(label).observe(t,{attributes:true,attributeFilter:['aria-expanded']});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&t.getAttribute('aria-expanded')==='true'){m.style.display='none';t.setAttribute('aria-expanded','false');t.focus()}});label()})();</script></body>
+</html>
